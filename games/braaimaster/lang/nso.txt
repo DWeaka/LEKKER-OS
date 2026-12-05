@@ -1,0 +1,164 @@
+Tšhopo ya kwana
+Dijo tša matšhiša ka Mokibelo
+Letšatši 1
+Letšatši 2
+Letšatši 3
+Letšatši 4
+Letšatši 5
+Wors le ditšhopo tša lapa.\nGabotse gabotse!
+Braai ya lapa ka Sontaga
+Mpsha: mafela a retollwa gane gomme\npitša ya bogobe e swanetše go fudungwa!
+Moletlo wa go bogela rakbi
+Bathekgi ba nyaka disosatie!\nPula e ka tima mollo...
+Braai ya Labohlano bošego
+Dibraaibroodjie ka fase ga dinaledi.\nMohlagase o a timwa bošegong bjo!
+Moletlo wa Letšatši la Bohwa
+Braai ye kgolo kudu ya ngwaga!\nSelo le ge e le sefe se ka direga.
+Mokgwa wa moletlo
+Ga e fele
+Tšwela pele ka moletlo nako\nye telele ka mo o ka kgonago!
+Yoh, go bose!
+Bjale re a bolela!
+Go phethagetše, buti!
+Thipi ya ka pela!
+Khombo x%d
+Thobela!
+Heyi bru!
+Eish, ke swerwe ke tlala!
+Akgofa, buti!
+Na go butšwitše?
+Aowa monna, tla!
+Mpa ya ka e a lla!
+Eish! Ke ya gae!
+Go sa le tala!
+Go swele! Fa mpša
+Boto e tletše!
+Go phethagetše!
+Go butšwitše kudu
+Mpša ye botse!
+Dijo tša mpša!
+Whoosh!
+Bogobe bo butšwitše!
+Jakkals o tšere %s!
+wors
+seneke
+Jakkals o utswitše mo graleng!
+Ga go selo sa go utswa... *o a fofonela*
+Eish, pula e a na!
+Boloka mollo woo o tuka!
+Pula e emile
+Sharp, re boela braai!
+MOHLAGASE O TIMILWE!
+Apea ka seetša sa magala!
+Mohlagase o boile!
+Go swele!
+Go notletšwe
+Aowa lehono
+Grala e tletše!
+Ga go dikgong
+MOLETLO Lg%d
+LETŠATŠI %d
+Goga BOEREWORS go tšwa trheing o e bee graleng!
+Ke ka fase fela mo go butšwago. Ge bara ya ka fase e eba GAUTA, E KGOTLE o e retolle!
+Lekker! Bjale apea lehlakore le lengwe go fihlela le eba gauta...
+Mahlakore ka moka a gauta! E goge o e iše botong ya GO HLATLAGANYA.
+Sharp! Boloka mollo o fiša: goga kota go magala goba o sohle magala ka pela.
+Oops, go swele! Go goge o go iše sekotlelong sa mpša o leke gape.
+RETOLLA!
+GO BUTŠWITŠE
+FUDUA
+ema...
+Mollo o fase! Tsenya kota / sohla magala
+Go fiša kudu!
+Kgotla o e raka!
+MOKGWA WA MOLETLO
+Nepo: R%d
+Dipelo tše 3 - o ka kgotlelela nako ye kae?
+Legato %d!
+Baeng ba bantši ba tlala ba a fihla
+Letšatši le a sobela...
+Thobela mesong!
+Mabone a tšhuma!
+Moletlo o a tšwela pele
+Diodara tša mafelelo!
+Go šetše metsotswana ye 20
+Nako e fedile!
+Braai ye bose, mong!
+Moletlo o fedile!
+Baeng ba boetše gae ba swerwe ke tlala!
+Kgotla go thoma!
+E EMIŠITŠWE
+Nama e a go letela, buti
+Tšwela pele
+Thoma gape
+Boela mathomong
+Bapala
+Tsela ya go bapala
+Dintlha tša godimo
+Tšwa
+v1.0  -  Ka boikgantšho bja Afrika Borwa
+FASE
+GO LOKILE
+GO FIŠA
+Fa baeng ka moka ba tlala dijo
+pele ba felelwa ke kgotlelelo
+Fenya nepo ya letšatši
+Goga nama o e bee graleng
+go tšwa trheing ka go le letshadi
+tšea + bea
+Tala
+Gare
+GAUTA!
+Kudu
+Swele
+Kgotla o retolle ge e le gauta
+Mahlakore ka moka a gauta = GO PHETHAGETŠE!
+retolla
+lehlakore 2
+lehlakore 1
+GO PHETHAGETŠE!
+Goga dijo tše di butšwitšego go HLATLAGANYA
+Go swele? Fa mpša
+Mollo o fase? Goga kota
+goba o sohle magala ka pela
+kota
+sohla
+WHOOSH!
+sohla sohla sohla!
+lehlakore 1 > 2 > 3 > 4
+Mafela: retolla mahlakore ka moka a 4
+Bogobe: sohla pitša go fudua
+fudua
+go a fudungwa...
+BOGOBE BO BUTŠWITŠE! Diripa tše 3
+Pula e tonya mollo
+apea ka seetša sa magala
+Kgotla mpša o e rake!
+E utswa nama ya gago!
+Mokgwa wa moletlo
+Letšatši %d
+DINTLHA TŠA GODIMO
+Bammabraai ba 5 ba godimo
+Ga go na dintlha ga bjale!
+Gotša braai o bee ya gago.
+Morago
+Nepo R%d   -   %d:%02d
+Hwetša naledi letšatšing la pele!
+Ga go na sešupanako - moletlo o a tšwela pele! Mosegare o fetoga bošego, pula le go timwa ga mohlagase di a tla di a ya. Lahlegelwa ke baeng ba 3 moletlo o a fela.
+Bula: hwetša naledi go Letšatši 3
+KGETHA BRAAI YA GAGO
+Letšatši le le latelago
+Bapala gape
+Menyu ye kgolo
+Eish! Ga se gwa fihlela...
+Letšatši le phethilwe!
+Moletlo o tšere %d:%02d
+%s - nepo R%d
+Baeng ba fepilwego: %d
+Dijo tše di phethagetšego: %d    Dithipi: R%d
+Baeng ba befetšwego: %d
+DINTLHA TŠE DIFSA TŠA GODIMO!
+Ayoba! Braai ye kgolo!
+Mmabraai! Sharp sharp!
+Leka gape, o a kgona!
+Ke jol ye bjang!

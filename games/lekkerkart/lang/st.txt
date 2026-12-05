@@ -1,0 +1,117 @@
+Tsela ya Jacaranda Pretoria
+Potoloho ya toropo ya Joburg
+Lebopo la lewatle Durban
+Ho kganna bosiu Soweto
+Tsela ya lebopo Kapa
+Tsela ya safari Kruger
+Tsela ya lerole Karoo
+Tsela ya dithaba Drakensberg
+Kopi ya Biltong
+Kopi ya Boerewors
+Leeto la Sontaha
+Nako ya tshubuhlellano
+Mokgwa wa tekesi
+Ho bonolo le ho iketla
+Dikara tse lebelo, bahanyetsi ba bohlale
+Ka lebelo lohle, ha ho mohau!
+=
+Sethuthuthu
+Tekesi
+=
+=
+Terekere
+Sekuta
+=
+Matla a Biltong
+Biltong ha tharo
+Poone
+Poone ha tharo
+=
+Lesoba
+=
+Thebe ya Protea
+Tshwene
+Ho tima motlakase
+Lebelo la lengau
+Lebelo
+Ho potlakisa
+Boima
+Taolo
+Kantle ho tsela
+POTOLOHO
+TSAMAYA!
+MOTLAKASE O TIMILE!
+QETELLO!
+=
+POTOLOHO YA HO QETELA!
+START: emisa
+Tswela pele
+Qala peiso hape
+Tswa
+E EMISITSWE
+Qalo ya rokete! Lekker!
+E emile! Eish!
+TSELA E FOSAHETSENG!
+Phatshi! Sesa, bru!
+Eina! Lesoba!
+=
+Poone!
+Tekesi! Hlokomela!
+Eish! Diphoofolo di a tshela!
+Tshwene e utswitse ntho ya hao!
+Tshwene e fumane: %s
+E a kenya...
+A: kgetha   B: morao
+Kgetha mokganni wa hao
+Kgetha tsela
+Nako e ntle
+Potoloho e ntle
+=
+Teko ya nako
+Peiso e lokolohileng
+Mokgwa wa ho bapala
+Direkoto
+Kgetha kopi
+Matha hape
+Lenane le leholo
+Tsela e latelang
+REKOTO E NTJHA!
+TEKO YA NAKO
+Nako
+Peiso %d ho 4
+Lekker! O hapile!
+Ho kganna ho hotle!
+Sethaleng!
+Tswela pele o leka, bru!
+Maemo
+Mpheti! Kopi ya kgauta!
+Kopi ya silefera!
+Kopi ya koporo!
+Ha ho kopi lekgetlong lena
+Dintlha: %d
+Dikopi
+Dinako tse ntle
+Ka boikgantsho ba Afrika Borwa
+Dipotoloho tse 3. Eba wa pele!
+Ditlhase tse putswa...
+Ditlhase tsa lamunu!
+Mabokose a Lekker
+Dintho tsa Afrika Borwa
+Masoba!
+Diphoofolo di a tshela
+10 8 6 5 4 3 2 1 dintlha
+peterole
+bereki
+kganna
+A = peterole, B = bereki
+D-pad letshehadi/letona ho kganna
+Tshwara R o kganne ho thella
+Tlohela ka ditlhase tsa lamunu = MATLA
+Kganna ka mabokose o fumane dintho
+L kapa X ho sebedisa. Tshwara TLASE ho lahlela morao
+O ka morao? O fumana dintho tse betere!
+Lebelo la lengau le o kgannela
+Masoba, mabota le diphoofolo di o diehisa
+Ho tima motlakase = kganna lefifing!
+Dipeiso tse 4 kopong. Dintlha tse ngata di a hlola
+Ba 3 ba pele = kopi. Lekker!

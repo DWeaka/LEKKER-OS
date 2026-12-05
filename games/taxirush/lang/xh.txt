@@ -1,0 +1,110 @@
+Molo mqhubi! EKHOHLO/EKUNENE tshintsha imizila, PHEZULU = khawuleza, EZANTSI = bhuleka.
+Abakhweli babonisa IIMPAWU ZESANDLA. Thatha kuphela abo bahambelana nebhodi yakho YENDLELA!
+Ngena kumzila OSECALENI ecaleni kwabo uze ubambe EZANTSI ukuze ucothe.
+SHORT LEFT! Ngena kumzila WASEKHOHLO, cotha uze ucofe u-X / HLISA.
+Irobhothi elibomvu! Yima PHAMBI komgca omhlophe okanye uza kuhlawuliswa.
+Betha ihutha ngo-A (okanye uchukumise IHUTHA) ukukhawulezisa abakhweli nezilwanyana!
+Umngxuma! Uwubetha ngesantya uza konakalisa iteksi. Eish!
+KONAKELE! %d/3
+PHOO PHOO!
+IKHOMBO x%d
+EISH! INDLELA ENGALUNGANGA
+ITEKSI IZELE! +R50
+Hayi ngoku - emva kwerobhothi!
+Akukho mntu ufuna ukuhla, mqhubi
+Ngena kumzila WASEKHOHLO!
+Cotha kuqala!
++R%d SHARP SHARP!
+IXESHA LASEKUSENI
+IROBHOTHI ELIBOMVU! ISOHLWAYO -R50
+Apha! Emva kwerobhothi!
+Eish, izele!
+HAYIBO! LUMKA!
+EISH! ITEKSI ENGUKHUPHISWANO!
+EISH! IBHAKKIE!
+EISH! INGOZI!
+EISH! IZITHUTHI EZINQUMLAYO!
+EISH! UMNGXUMA!
+Ouch! Umqolo wam!
+EISH! UMSEBENZI WENDLELA!
+EISH! LUMKELA IBHOKHWE!
+EISH! LUMKELA INKOMO!
+Short left!
+Emva kwerobhothi!
+EISH! ISITISHI SAM!
+EMINI
+IXESHA LANGOKUHLWA
+ISHIFTI IPHELILE! 20:00
+INDLELA ENTSHA: %s
+X = HLISA
+SHARP! HAMBA!
+IZIHLALO %d/15
+IMOTO
+SHORT LEFT!
+KUMISIWE
+Phumla kancinci, mqhubi
+Qhubeka
+Qala kwakhona
+Buyela ekuqaleni
+Emva
+IIMPAWU ZESANDLA ZETEKSI
+khomba phezulu
+khomba ezantsi
+jikeleza
+IBHODI yakho
+YENDLELA ibonisa:
+COTHA
+ecaleni kwabo!
+cofa u-X
+YIMA kwiirobhothi ezibomvu!
+IMALI YOKUKHWELA
+Qhuba iteksi, ufumane iiRandi
+Ishifti iphela ngo-20:00
+imizila / isantya
+misa
+D-pad ekhohlo/ekunene: tshintsha umzila
+PHEZULU = khawuleza, EZANTSI = bhuleka
+INDLELA yakho
+umkhweli
+KUYAFANA! Mthathe
+Thatha iimpawu zesandla ezifanayo
+Jonga ibhodi yakho YENDLELA
+cotha
+PHOO!
+Umzila osecaleni, uze ucothe
+Betha ihutha ngo-A ukubabiza
+\"Short left!\"  Yima ngasekhohlo
+Cofa u-X okanye uchukumise HLISA
+Bomvu = YIMA
+okanye uhlawule isohlwayo se-R50
+Imingxuma emi-3 = KLAAR
+Yima kwiirobhothi ezibomvu!
+Phepha imingxuma, iimoto, iibhokhwe
+AMANQAKU APHEZULU
+Akukabikho manqaku!
+Hamba uyofumana iiRandi, mqhubi.
+ABAQHUBI ABAPHEZULU
+Iholo loDumo leLekker Lines
+IGAMA LAKHO, MQHUBI?
+D-pad + A, okanye uchukumise
+ISHIFTI IPHELILE!
+Eish, imingxuma emithathu. Buyela erenki.
+Ukuqhuba okumnandi! Uphuma ngo-20:00.
+AMANQAKU AMATSHA APHEZULU!
+INGENISO YANAMHLANJE
+Imali yokukhwela neethiphu
+Ibhonasi yodumo (iinkwenkwezi ezi-%d)
+Ibhonasi yeshifti epheleleyo
+IYONKE
+Abakhweli %d   Abahlisiweyo %d   Iiteksi ezizeleyo %d
+Ikhombo elingcono x%d   Izohlwayo %d   Iingozi %d
+Qhuba kwakhona
+Ekuqaleni
+A: qhubeka
+Dlala
+Indlela yokudlala
+Amanqaku aphezulu
+Phuma
+EYONA: %s (%s)
+Molo! Ukulungele ukuqhuba?
+Lekker Studios - Ngokuzingca saseMzantsi Afrika

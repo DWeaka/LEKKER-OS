@@ -1,0 +1,206 @@
+Morning Drive
+Afternoon Drive
+Night Drive
+Lion
+Leopard
+Elephant
+Buffalo
+Rhino
+Giraffe
+Zebra
+Hippo
+Cheetah
+African Wild Dog
+Wild Dog
+Kudu
+Impala
+Warthog
+Yellow-billed Hornbill
+Hornbill
+African Fish Eagle
+Eagle
+Yawning!
+Posing!
+Trumpeting!
+Drinking!
+Sprinting!
+On the run!
+On alert!
+Leaping!
+In flight!
+The king sleeps up to 20 hours a day. A roar carries 8 km across the bush!
+Shy and secretive - the rarest of the Big Five to spot. Eish, lucky you!
+The biggest land animal. Drinks up to 200 litres of water a day.
+Cape buffalo travel in big herds. Rangers call old bulls 'dagga boys'.
+White rhinos graze with their wide square lips. Precious - protect them!
+To drink, a giraffe must splay its long legs - a sight to snap!
+No two zebras have the same stripes - like a barcode of the bush.
+A hippo 'yawn' is really a warning. Those teeth are huge, hey!
+Fastest land animal: 0 to 100 km/h in about three seconds!
+Painted wolves hunt as a team. Endangered and very special to see.
+Greater kudu bulls grow spiral horns with two and a half twists.
+Impala can leap 3 m high and 10 m far - real bushveld athletes!
+Warthogs trot with tails straight up like little radio antennas.
+The 'flying banana' of the bushveld. Loves a lekker braai scrap.
+Its haunting call is the true voice of Africa's rivers and waterholes.
+Radio: \"%s sighting up ahead, keep your eyes open!\"
+Eish! Too fast - you scared them off!
+Ag shame, sleepy boy! Lekker yawn.
+Eye contact with a leopard - eish!
+Hear that trumpet! Ayoba!
+Splayed legs at the water - classic!
+Those teeth, yoh! What a yawn.
+Look at him go! Sharp sharp!
+The painted pack on the hunt!
+Those ears and horns, hey!
+Pronking! Beautiful leap!
+The flying banana! Lekker.
+The voice of Africa in flight!
+At the waterhole
+Eish, just grass and sky!
+Lekker view... but where's the animal?
+Nice bush. No animals though, boet.
+No animal in frame
+ - 1st spot!
+Too dark, eish! Aim the spotlight on it.
+Blurry! Stop the bakkie for sharp shots.
+Eish, it's hiding behind a bush!
+Eish, just a tail!
+Too far, my china. Zoom in!
+Too close - you cut it off!
+Centre it next time, boet.
+Ayoba, what a shot!
+Sharp sharp! That's for the lodge wall!
+Hayibo! Magazine cover material!
+Lekker shot, hey!
+Now that's a proper sighting!
+Nice one! Not bad at all.
+Good shot - frame it bigger for more!
+The whole family! Get closer, hey.
+Ja, it's a start... keep trying!
+ Bonus animal in shot too!
+NEW: %s!
+BIG FIVE COMPLETE!
+Ayoba!! You've photographed the whole Big Five! Badge earned!
+Howzit! I'm Ranger Thabo. Spot animals up top as we drive.
+Drag on the viewfinder or use the D-pad to aim.
+Tap SNAP or press A to shoot. 24 shots on the roll!
+Press L to slow down or STOP - moving shots blur!
+B zooms 3x for far animals. Fill the frame!
+Bonus for action shots - and for spotting first!
+pts
+REV
+SLOW
+DRIVE
+FAST
+II PAUSE
+AF LOCK
+SPOTLIGHT
+SHAKY! STOP
+ZOOM %dx
+A: next
+Resume
+Restart drive
+Quit to title
+PAUSED
+Night drive! The spotlight follows your camera - look for glowing eyes.
+Morning! The bush is waking up. Let's find some animals.
+Golden hour, my china. Perfect light for photos!
+Eish, out of film! Back to camp for a cold drink.
+Out of film!
+Time's up - back to camp. What a night!
+That's the drive done - back to camp!
+THE GOAL
+AIM
+SCORE BIG
+NIGHT DRIVE
+RANGER TIPS
+Snap lekker animal photos
+Drag on the viewfinder
+Tap SNAP or press A
+L / R or tap the gears
+Big, centred, in action!
+The spotlight follows you
+Find all 15 species
+24 shots - best photos win
+or use the D-pad to aim
+B zooms in: 2x or 3x
+STOP for sharp photos
+Rare animals score most
+Look for glowing eyes!
+Big Five = a badge!
+= points!
+or
+zoom
+SHAKY = blurry!
+a bit shaky
+steady = sharp
+Leaping!  x1.6
+Spotted first!  x1.5
+RARE!
+common
+SIGHTINGS ALBUM
+Stop the bakkie and
+wait - they come!
+< Prev
+Back
+Next >
+Done
+Best photo
+Seen - no photo yet
+Not yet spotted
+BIG FIVE
+RARE SIGHTING
+Value: %d
+Best: %d pts
+Photograph this animal on a game drive to unlock its page.
+Big Five
+SIGHTINGS ALBUM  %d/%d
+Back (B)
+= Big Five
+HIGH SCORES
+No scores yet!
+Go snap some animals, ranger!
+RANGER'S LOGBOOK
+Game drives: %d
+Photos taken: %d
+Album: %d of %d species
+Big Five: COMPLETE!
+Big Five: still searching...
+06:00  Easy - lots of grazers
+15:30  Golden light, rare cats
+19:30  Spotlight only - hard!
+Best score: %d
+No score yet - be the first!
+CHOOSE YOUR GAME DRIVE
+NEW HIGH SCORE!
+%d points
+Rank #%d of 5
+Enter your initials, ranger!
+YOUR INITIALS
+Again
+Title
+OUT OF FILM!
+DRIVE COMPLETE
+Photos: %d
+Species: %d x 50 = +%d
+BIG FIVE DRIVE: +1000!
+Big Five drive: -
+New in album: %d
+TOTAL
+Eish, tough day
+Keep at it!
+Not bad!
+Lekker drive!
+Ayoba ranger!
+BUSH LEGEND!
+No animal photos this time.
+Tip: stop the bakkie and fill the frame!
+BEST SHOTS OF THE DRIVE
+a Lekker Studios game
+Proudly South African
+Play
+How to Play
+Album
+High Scores
+Exit

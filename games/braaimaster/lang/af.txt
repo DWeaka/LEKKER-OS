@@ -1,0 +1,164 @@
+Lamstjop
+Saterdagmiddag
+Dag 1
+Dag 2
+Dag 3
+Dag 4
+Dag 5
+Wors en tjops vir die familie.\nMaklik soos koek!
+Sondag-familiebraai
+Nuut: mielies moet 4 keer draai\nen die pap moet geroer word!
+Rugby-kykpartytjie
+Die fans wil sosaties hê!\nReën kan die vuur afkoel...
+Vrydagaand-braai
+Braaibroodjies onder die sterre.\nBeurtkrag vanaand!
+Erfenisdag-jol
+Die grootste braai van die jaar!\nEnigiets kan gebeur.
+Partytjiemodus
+Eindeloos
+Hou die partytjie aan die gang\nso lank as wat jy kan!
+Yoh, so lekker!
+Nou praat ons!
+Perfek, boet!
+Vinnige fooitjie!
+Kombo x%d
+Hoesit!
+Haai bru!
+Eish, ek is uitgehonger!
+Maak gou, boet!
+Is dit al klaar?
+Ag man, kom nou!
+My maag grom!
+Eish! Ek gaan huis toe!
+Nog rou!
+Verbrand! Gee vir die hond
+Bord vol!
+Perfek!
+Te gaar
+Goeie hond!
+Hond se kos!
+Woesj!
+Pap is gaar!
+Jakkals het 'n %s gevat!
+wors
+happie
+Jakkals het van die rooster gesteel!
+Niks om te steel nie... *snuif*
+Eish, dit reën!
+Hou daai vuur aan die brand!
+Die reën het opgehou
+Sharp, terug na die braai!
+BEURTKRAG!
+Braai by die gloed van die kole!
+Die krag is terug!
+Verbrand!
+Gesluit
+Nie vandag nie
+Rooster is vol!
+Geen hout
+PARTY Vl%d
+DAG %d
+Sleep 'n BOEREWORS van die skinkbord op die rooster!
+Net die onderkant word gaar. As die balkie onder dit GOUD word, TIK om te draai!
+Lekker! Braai nou die ander kant ook tot goudbruin...
+Albei kante goudbruin! Sleep dit na die BEDIEN-bord.
+Sharp! Hou die vuur warm: sleep 'n stomp op die kole of vryf die kole vinnig.
+Oeps, dit het verbrand! Sleep dit na die hond se bak en probeer weer.
+DRAAI!
+GAAR
+ROER
+wag...
+Vuur laag! Gooi hout op / vryf kole
+Baie warm!
+Tik om te jaag!
+PARTYTJIEMODUS
+Teiken: R%d
+3 harte - hoe lank kan jy hou?
+Vlak %d!
+Nog honger gaste kom aan
+Die son sak...
+Goeiemôre!
+Liggies aan!
+Die partytjie gaan aan
+Laaste bestellings!
+Nog 20 sekondes
+Tyd is verby!
+Lekker braai, meester!
+Partytjie is verby!
+Die gaste is honger huis toe!
+Tik om te begin!
+POUSE
+Die vleis wag vir jou, boet
+Gaan voort
+Begin oor
+Terug na begin
+Speel
+Hoe om te speel
+Hoogste tellings
+Verlaat
+v1.0  -  Trots Suid-Afrikaans
+LAAG
+GOED
+WARM
+Bedien elke honger gas
+voor hulle geduld opraak
+Haal die dag se teiken
+Sleep vleis op die rooster
+van die skinkbord links
+vat + sit
+Rou
+Halfrou
+GOUD!
+Oorgaar
+Verbrand
+Tik om te draai as dit GOUD is
+Albei kante goud = PERFEK!
+draai
+kant 2
+kant 1
+PERFEK!
+Sleep gaar kos na BEDIEN
+Verbrand? Gee dit vir die hond
+Vuur laag? Sleep hout op
+of vryf die kole vinnig
+hout
+vryf
+WOESJ!
+vryf vryf vryf!
+kant 1 > 2 > 3 > 4
+Mielies: draai al 4 kante
+Pap: vryf die pot om te roer
+roer
+roer...
+PAP GAAR! 3 porsies
+Reën koel die vuur af
+braai by die gloed van die kole
+Tik die hond om hom weg te jaag!
+Hy steel jou vleis!
+Partytjiemodus
+Dag %d
+HOOGSTE TELLINGS
+Top 5 braaimeesters
+Nog geen tellings nie!
+Steek die vuur aan en stel een op.
+Terug
+Teiken R%d   -   %d:%02d
+Verdien 'n ster op die vorige dag!
+Geen horlosie nie - die partytjie gaan net aan! Dag word nag, reën en beurtkrag kom en gaan. Verloor 3 gaste en die partytjie is verby.
+Ontsluit: verdien 'n ster op Dag 3
+KIES JOU BRAAI
+Volgende dag
+Speel weer
+Hoofkieslys
+Eish! Amper...
+Dag voltooi!
+Partytjie het %d:%02d geduur
+%s - teiken R%d
+Gaste bedien: %d
+Perfekte kos: %d    Fooitjies: R%d
+Kwaai gaste: %d
+NUWE REKORD!
+Ayoba! Wonderlike braai!
+Braaimeester! Sharp sharp!
+Probeer weer, jy kan dit doen!
+Wat 'n jol!

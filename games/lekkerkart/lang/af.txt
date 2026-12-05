@@ -1,0 +1,117 @@
+Pretoria Jakarandalaan
+Joburg Stadslus
+Durban Strandfront
+Soweto Nagrit
+Kaapstad Kusweg
+Kruger Safaripad
+Karoo Grondpad
+Drakensberg-pas
+Biltongbeker
+Boereworsbeker
+Sondagrit
+Spitsuur
+Taximodus
+Maklik en ontspanne
+Vinniger karts, slimmer teenstanders
+Volspoed, geen genade nie!
+=
+Motorfiets
+=
+Luikrug
+=
+Trekker
+Bromponie
+=
+Biltong-hupstoot
+Driedubbel Biltong
+=
+Driedubbel Mielie
+=
+Slaggat
+=
+Protea-skild
+Bobbejaan
+Beurtkrag
+Jagluiperd-naelloop
+Spoed
+Versnelling
+Gewig
+Hantering
+Veldry
+RONDTE
+RY!
+BEURTKRAG!
+KLAAR!
+=
+LAASTE RONDTE!
+START: pouse
+Gaan voort
+Herbegin wedren
+Verlaat
+GEPOUSEER
+Vuurpylwegspring! Lekker!
+Gestaak! Eish!
+VERKEERDE KANT!
+Plons! Swem, bru!
+Eina! Slaggat!
+=
+Gemielie!
+Taxi! Pasop!
+Eish! Diere steek oor!
+'n Bobbejaan het jou item gesteel!
+Bobbejaan kry: %s
+Laai tans...
+A: kies   B: terug
+Kies jou bestuurder
+Kies 'n baan
+Beste tyd
+Beste rondte
+=
+Tydtoets
+Vrye wedren
+Hoe om te speel
+Rekords
+Kies 'n beker
+Jaag weer
+Hoofkieslys
+Volgende baan
+NUWE REKORD!
+TYDTOETS
+Tyd
+Wedren %d van 4
+Lekker! Jy het gewen!
+Wonderlike rit!
+Op die podium!
+Hou aan probeer, bru!
+Puntelys
+Kampioen! Goue trofee!
+Silwer trofee!
+Brons trofee!
+Geen trofee hierdie keer nie
+Punte: %d
+Trofeë
+Beste tye
+Trots Suid-Afrikaans
+3 rondtes. Wees eerste!
+Blou vonke...
+Oranje vonke!
+Lekker-bokse
+Trots Suid-Afrikaanse items
+Slaggate!
+Diere steek oor
+10 8 6 5 4 3 2 1 punte
+petrol
+rem
+stuur
+A = petrol, B = rem
+D-pad links/regs om te stuur
+Hou R en stuur om te gly
+Los op oranje vonke = HUPSTOOT
+Ry deur bokse vir items
+L of X om te gebruik. Hou AF om terug te gooi
+Agter? Jy kry beter items!
+Jagluiperd-naelloop bestuur vir jou
+Slaggate, mure en diere vertraag jou
+Beurtkrag = ry in die donker!
+4 wedrenne per beker. Meeste punte wen
+Top 3 = trofee. Lekker!

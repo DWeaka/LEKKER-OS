@@ -1,0 +1,110 @@
+Howzit driver! LEFT/RIGHT change lanes, UP = faster, DOWN = brake.
+Passengers show HAND SIGNS. Only pick up ones matching your ROUTE board!
+Pull into the KERB LANE next to them and hold DOWN to slow right down.
+SHORT LEFT! Get into the LEFT lane, slow down and press X / DROP OFF.
+Red robot! Stop BEFORE the white line or you'll get a fine.
+Hoot with A (or tap HOOTER) to hurry passengers and animals along!
+Pothole! Hit it fast and you'll dent the taxi. Eish!
+DENTED! %d/3
+HOOT HOOT!
+COMBO x%d
+EISH! WRONG ROUTE
+FULL TAXI! +R50
+Not yet - after the robot!
+Nobody wants out, driver
+Pull into the LEFT lane!
+Slow down first!
++R%d SHARP SHARP!
+MORNING RUSH
+RED ROBOT! FINE -R50
+Here! After robot!
+Eish, it's full!
+HAYIBO! WATCH IT!
+EISH! RIVAL TAXI!
+EISH! BAKKIE!
+EISH! CRASH!
+EISH! CROSS TRAFFIC!
+EISH! POTHOLE!
+Ouch! My back!
+EISH! ROADWORKS!
+EISH! MIND THE GOAT!
+EISH! MIND THE COW!
+Short left!
+After robot!
+EISH! MY STOP!
+MIDDAY
+EVENING RUSH
+SHIFT OVER! 20:00
+NEW ROUTE: %s
+X = DROP OFF
+SHARP! GO!
+SEATS %d/15
+CAR
+SHORT LEFT!
+PAUSED
+Take a breather, driver
+Resume
+Restart
+Quit to title
+Back
+TAXI HAND SIGNS
+point up
+point down
+twirl
+Your ROUTE
+board shows:
+SLOW DOWN
+next to them!
+press X
+STOP at red robots!
+FARE
+Drive the taxi, earn Rands
+The shift ends at 20:00
+lanes / speed
+pause
+D-pad left/right: change lane
+UP = faster, DOWN = brake
+your ROUTE
+passenger
+MATCH! Pick up
+Pick up matching hand signs
+Check your ROUTE board
+slow down
+HOOT!
+Kerb lane, then slow down
+Hoot with A to call them
+\"Short left!\"  Pull over left
+Press X or tap DROP OFF
+Red = STOP
+or pay a R50 fine
+3 dents = KLAAR
+Stop at red robots!
+Dodge potholes, cars, goats
+HIGH SCORES
+No scores yet!
+Go earn some Rands, driver.
+TOP DRIVERS
+Lekker Lines Hall of Fame
+YOUR NAME, DRIVER?
+D-pad + A, or tap
+SHIFT OVER!
+Eish, three dents. Back to the rank.
+Lekker driving! Clocking out at 20:00.
+NEW HIGH SCORE!
+TODAY'S TAKINGS
+Fares & tips
+Rep bonus (%d stars)
+Full shift bonus
+TOTAL
+Passengers %d   Drop-offs %d   Full taxis %d
+Best combo x%d   Fines %d   Crashes %d
+Drive again
+Title
+A: continue
+Play
+How to Play
+High Scores
+Exit
+BEST: %s (%s)
+Howzit! Ready to drive?
+Lekker Studios - Proudly South African

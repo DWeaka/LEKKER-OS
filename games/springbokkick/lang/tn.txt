@@ -1,0 +1,186 @@
+Lekker Studios  -  Ka boikgantsho jwa Aforika Borwa
+GOLI!
+Makgaolakgang a Kopi ya Lefatshe
+Kgwetlho ya go raga
+Katiso
+Diraga di le 5. Ya bofelo e fenya tsotlhe.
+Ga e fele. O tlhaela gararo o tswile.
+Tlhopha lefelo lepe fela, phefo epe fela.
+Metsotso e le 20 ya bofelo kgatlhanong le All Blacks. Diraga di le tlhano go tswa mafelong a a thata - ya bofelo tshupanako e le khibidu!
+Tswelela o tsenya fa diraga di nna kgakala, di nna bophara le go nna le phefo. Tatelano e fa go fitlha go x5. Go tlhaela gararo = o a tswa.
+Katiso e e gololesegileng. Ama mmapa kgotsa o dirise d-pad go baya kgwele, tlhopha phefo ka X, raga letsatsi lotlhe.
+Dikopi tse di fentsweng: %d
+Dintlha tse di botoka: %d
+Goli e e telele go gaisa: %dm
+TLHOPHA MOTSHAMEKO WA GAGO
+Morago
+Fa gare ga dipale
+DINTLHA DI LE 3!
+RAGA!
+Swaepa KWA GODIMO ka kgwele
+Go swaepa go go telele = maatla a mantsi
+lebisa
+tshwara...
+e tlogele!
+D-pad e a lebisa, tshwara A go bona maatla
+Tlogela A go raga!
+lebisa fa
+Phefo e kgarametsa kgwele
+Lebisa MO PHEFONG!
+Fa godimo ga bara = GOLI
+E iteile pale? 50/50!
+START = emisa
+Feta bara e e kgabaganyang
+mme o tsene fa gare ga dipale
+Diraga di le 5 go fenya kopi
+Ga e fele - go tlhaela ga 3 o tswile
+Lefelo lepe fela, phefo epe fela
+Ditsela di le tharo tsa go tshameka
+HOLO YA TUMO
+Kopi ya Lefatshe ga e ise e fenngwe
+Dikopi tsa Lefatshe tse di fentsweng: %d
+Makgaolakgang a a tshamekilweng: %d
+Tatelano e e botoka: %d   Goli e telele: %dm
+KGWETLHO YA GO RAGA - BA 5 BA GODIMO
+Ga go na dintlha jaanong!
+Tswela kwa ntle o simolole go raga, bru.
+Dikgoli: %d
+=
+DUMELA, MORAGI!
+Tshameka
+Tsela ya go tshameka
+Dintlha tse di kwa godimo
+Tswa
+Ayoba! Fa gare ga dipale tota!
+Lekker! E a feta!
+Sharp sharp! E tlhamaletse!
+Ke go raga! Bontsi bo a gakgamala!
+Tlhamalala fa gare, bru!
+Dumela! Eo e ntle!
+Bokgoni jo bo phepa!
+Bam! Tlhamalala godimo ga ntlha e ntsho!
+Ooh, e iteile pale... mme E TSENE!
+Doink! E nyelela godimo! Lesego!
+E iteile pale ya feta - jislaaik!
+E ama bara... mme ya feta!
+E iteile bara YA FETA! Phew!
+Ooh, e iteile pale!
+Doink! Eish, gaufi thata!
+E iteile pale! Nnyaa!
+E iteile bara! Ga go a siama.
+E iteile bara ya boela morago. Eish!
+Eish, e tswile ka fa molemeng.
+E gogetswe kwa molemeng, maswabi.
+E kgelogela kwa molemeng. Nnyaa!
+Eish, e tswile ka fa mojeng.
+E kgarameditswe kwa mojeng, nnyaa.
+E kgelogela kwa mojeng. Maswabi, monna.
+Eish, ga e a fitlha!
+Maatla ga a a lekana, bru.
+Go ne go se na maatla a a lekaneng mo go eo.
+Ka fa tlase ga bara! Ga go a siama.
+E kwa tlase thata - ka fa tlase ga bara!
+Naga yotlhe e tshwere mowa...
+Go didimetse mo lebaleng...
+O leba kwa godimo kwa dipaleng...
+Ka iketlo jaanong, sentle...
+Hema thata... tsamaiso...
+DINTLHA
+TATELANO %d  x%d
+KATISO
+SEKHUTLO %d
+E EMISITSWE
+Ema go le gonnye, motsamaisi!
+START / B: boela kwa motshamekong
+Tswelela
+Simolola gape
+Boela kwa tshimologong
+MAATLA
+KGOPAMO
+Swaepa KWA GODIMO ka kgwele  -  kgotsa o tshware A
+LEBISA %s%d.%d
+THATA!
+Swaepa KWA GODIMO
+go raga!
+Swaepa KWA GODIMO thata!
+Swaepa KA kgwele!
+PHEFO
+BOTELELE
+A: raga gape   B: suthisa lefelo
+A / ama: tswelela
+O TLHAETSE
+Go raga ka kgatelelo: e tsene!
+O tlhaetse ka kgatelelo...
++%d dintlha tsa Bokke!
+Ga go na dintlha. Eish.
++%d (x%d)  Tlhamalala fa gare +50!
++%d (x%d)  Go tlola ga lesego +100
++%d dintlha  (x%d)
+Go tlhaela ga boraro - ke hutara!
+O tlhaetse %d go 3
+%d go %d mo katisong
+O e ragile ka maatla thata!
+DINTLHA TSA BOFELO
+Ayoba! Kgosi ya go raga!
+Ba 5 ba godimo! O wa #%d
+Go raga go go monate, bru!
+Ga se dintlha tsa ba 5 ba godimo
+Eish. Boela kwa lebaleng la katiso!
+DINTLHA TSE DINTŠHA TSA GODIMO!
+NAKO E FEDILE
+Dikgoli: %d
+Tatelano e e botoka: %d
+Goli e telele: %dm
+Tshameka gape
+Boela kwa tshimologong
+NAKO E FEDILE - MAKGAOLAKGANG A KOPI YA LEFATSHE
+E fentswe ka diraga tsa loso lwa ka bonako!
+Diraga tse di tsenang: %d go %d
+DITSHAMPIONE TSA LEFATSHE!
+Bokke ba Lekker ba fenya Kopi ya Lefatshe!
+Mzansi e a bina mo mebileng!
+GAUFI THATA...
+All Blacks ba fenya Kopi ya Lefatshe
+Tsholetsa tlhogo, bru. Go nna go na le nako e nngwe.
+Leka gape
+RAGA 1/5: KHONFESHENE - DINTLHA 2
+RAGA 2/5: KOTLHAO - DINTLHA 3
+RAGA 3/5: KHONFESHENE E BOPHARA - 2
+RAGA 4/5: KOTLHAO - DINTLHA 3
+RAGA 5/5: KOTLHAO GO FENYA!
+60'  THERAE BOKKE!
+Lephakwe le tsena mo sekhutlong! Bokke 15, All Blacks 20. Jaanong oketsa dintlha...
+64'  KOTLHAO YA ALL BLACKS
+All Blacks ba tsenya kotlhao. Eish, ba oketsa go eteletsa pele.
+70'  THERAE YA ALL BLACKS
+All Blacks ba bona therae ka fa tlase ga dipale mme ba e fetole. Dintlha di le supa. Jislaaik!
+72'  THERAE BOKKE!
+Ayoba! Bokke ba busetsa ka therae ka fa thoko. Khonfeshene e e thata e a tla...
+79'  ALL BLACKS BA TSHWARELELA
+All Blacks ba tshwara kgwele... tshupanako e a tsamaya. Eish.
+79'  DROP GOAL?
+All Blacks ba leka drop goal... E TSWILE! Phew! Motsamaisi o naya Bokke kotlhao...
+Nako ya Bokke e fedile.
+Go lekana! Raga e o fenye Kopi ya Lefatshe!
+Kwa morago ka 2 - go raga mono go fenya Kopi!
+Kwa morago ka 3 - raga go bona loso lwa ka bonako!
+All Blacks ba tshwarelela ba fenya.
+LOSO LWA KA BONAKO - MODIKOLOGO %d
+Go lekana kwa bofelong! Kgaisano ya go raga ya loso lwa ka bonako, modikologo %d. Tsenya o solofele gore All Blacks ba tla tlhaela!
+LOSO LWA KA BONAKO
+Moragi wa All Blacks o a atamela... %s
+mme E TSENE.
+mme O A TLHAELA! Eish go bone!
+GO RAGA GA ALL BLACKS
+All Blacks ba fenya kgaisano ya go raga ya loso lwa ka bonako.
+RAGA %d  -  GO TLHAELA %d/3
+E TIMILWE
+GO LE GONNYE
+MAATLA
+EPE FELA
+LEFELO
+X: Phefo
+A: Raga!
+Ama mmapa kgotsa o dirise d-pad
+Tlhopha lefelo: d-pad kgotsa o ame mmapa
+KATISO  -  B: suthisa kgwele

@@ -1,0 +1,117 @@
+Ndlela ya Jacaranda ePitori
+Doroba ra Joburg
+Ribuwa ra lwandle eThekwini
+Ku chayela nivusiku eSoweto
+Gondzo ra ribuwa eKapa
+Ndlela ya safari eKruger
+Gondzo ra ntshuri eKaroo
+Ndlela ya tintshava Drakensberg
+Komichi ya Biltong
+Komichi ya Boerewors
+Ku chayela ka Sonto
+Nkarhi wa ku tsutsuma
+Ndlela ya xitekisi
+Swi olova naswona swi rhula
+Tikara to hatlisa, vaphikizani vo tlhariha
+Hi rivilo hinkwaro, a ku na tintswalo!
+=
+Xithuthuthu
+Xitekisi
+=
+=
+Xitirekere
+Xikuta
+=
+Matimba ya Biltong
+Biltong kanharhu
+Xifake
+Xifake kanharhu
+=
+Mugodi
+=
+Xitlhangu xa Protea
+Mfenhe
+Ku tima gezi
+Ku tsutsuma ka ndloti
+Rivilo
+Ku hatlisa
+Ntiko
+Vulawuri
+Ehandle ka gondzo
+RHENDZELEKO
+FAMBA!
+GEZI RI TIMILE!
+MAHETELELO!
+=
+RHENDZELEKO RO HETELELA!
+START: yimisa
+Yisa emahlweni
+Sungula mphikizano nakambe
+Huma
+YIMISIWILE
+Ku sungula ka rokete! Lekker!
+Yi yimile! Eish!
+NDLELA LEYI HOXEKE!
+Phatsa! Hlambela, bru!
+Eina! Mugodi!
+=
+Xifake!
+Xitekisi! Tivonele!
+Eish! Swiharhi swa tsemakanya!
+Mfenhe yi yive nchumu wa wena!
+Mfenhe yi kumile: %s
+Swa layicha...
+A: hlawula   B: endzhaku
+Hlawula muchayeri wa wena
+Hlawula ndlela
+Nkarhi wo antswa
+Rhendzeleko ro antswa
+=
+Ndzingo wa nkarhi
+Mphikizano wo ntshunxeka
+Ndlela yo tlanga
+Tirhekhodo
+Hlawula komichi
+Tsutsuma nakambe
+Menyu leyikulu
+Ndlela leyi landzelaka
+RHEKHODO LERINTSHWA!
+NDZINGO WA NKARHI
+Nkarhi
+Mphikizano %d eka 4
+Lekker! U hlurile!
+Ku chayela lokunene!
+Eka xitejini!
+Yisa emahlweni u ringeta, bru!
+Swiyimo
+Nhenha! Komichi ya nsuku!
+Komichi ya silivhere!
+Komichi ya koporo!
+A ku na komichi sweswi
+Tinhlayo: %d
+Tikomichi
+Minkarhi yo antswa
+Hi ku tinyungubyisa hi Afrika-Dzonga
+Swirhendzeleko swa 3. Va wo sungula!
+Swihatsi swa wasi...
+Swihatsi swa lamula!
+Mabokisi ya Lekker
+Swilo swa Afrika-Dzonga
+Migodi!
+Swiharhi swa tsemakanya
+10 8 6 5 4 3 2 1 tinhlayo
+petirolo
+buriki
+chayela
+A = petirolo, B = buriki
+D-pad ximatsi/xinene ku chayela
+Khoma R u chayela ku rhetela
+Tshika eka swihatsi swa lamula = MATIMBA
+Chayela hi le mabokisini u kuma swilo
+L kumbe X ku tirhisa. Khoma EHANSI u hoxa endzhaku
+U le ndzhaku? U kuma swilo swo antswa!
+Ku tsutsuma ka ndloti ku ku chayelela
+Migodi, marhangu ni swiharhi swi ku nonokisa
+Ku tima gezi = chayela emunyameni!
+Mimphikizano ya 4 eka komichi. Tinhlayo to tala ti hlula
+Va 3 vo sungula = komichi. Lekker!

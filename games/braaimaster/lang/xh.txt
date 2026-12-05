@@ -1,0 +1,164 @@
+Itshop yemvana
+Isidlo sasemini ngoMgqibelo
+Usuku 1
+Usuku 2
+Usuku 3
+Usuku 4
+Usuku 5
+Iwors neetshop zosapho.\nKancinci kancinci!
+Ibraai yosapho ngeCawa
+Okutsha: umbona ujikwa kane kwaye\nimbiza yesidudu kufuneka ixutywe!
+Itheko lokubukela umbhoxo
+Abalandeli bafuna iisosatie!\nImvula ingacima umlilo...
+Ibraai yangoLwesihlanu ebusuku
+Iibraaibroodjie phantsi kweenkwenkwezi.\nUmbane uyacinywa namhlanje ebusuku!
+Umbhiyozo woSuku lweLifa
+Eyona braai inkulu yonyaka!\nNantoni na inokwenzeka.
+Imo yetheko
+Ayipheli
+Qhubeka netheko ixesha\nelide kangangoko unakho!
+Yoh, kumnandi!
+Ngoku siyathetha!
+Kugqibelele, bhuti!
+Ithiphu ekhawulezayo!
+Ikhombo x%d
+Molo!
+Heyi bru!
+Eish, ndilambile kakhulu!
+Khawuleza, bhuti!
+Sele kuvuthiwe na?
+Hayi bo, yiza!
+Isisu sam siyakhala!
+Eish! Ndiya ekhaya!
+Kusekrwada!
+Kutshile! Nika inja
+Ibhodi izele!
+Kugqibelele!
+Kuvuthwe kakhulu
+Inja entle!
+Ukutya kwenja!
+Whoosh!
+Isidudu sivuthiwe!
+UJakkals uthathe i-%s!
+iwors
+isinekhi
+UJakkals ubile kwigrili!
+Akukho nto yokuba... *uyarhogela*
+Eish, liyanetha!
+Gcina loo mlilo uvutha!
+Imvula iyekile
+Sharp, sibuyela kwibraai!
+UMBANE UCINYIWE!
+Pheka ngokukhanya kwamalahle!
+Umbane ubuyile!
+Kutshile!
+Kutshixiwe
+Hayi namhlanje
+Igrili izele!
+Azikho iinkuni
+ITHEKO Inq%d
+USUKU %d
+Rhuqa IBOEREWORS kwitreyi uyibeke kwigrili!
+Kuvuthwa ezantsi kuphela. Xa ibha engezantsi iba GOLIDE, YICOFE uyijike!
+Lekker! Ngoku pheka elinye icala lide libe golide...
+Omabini amacala agolide! Yirhuqele kwibhodi YOKUPHAKA.
+Sharp! Gcina umlilo ushushu: rhuqa isiqu emalahleni okanye uhlikihle amalahle ngokukhawuleza.
+Hayi, kutshile! Kurhuqele kwisitya senja uzame kwakhona.
+JIKA!
+KUVUTHIWE
+XUBA
+linda...
+Umlilo uphantsi! Faka isiqu / hlikihla amalahle
+Kushushu kakhulu!
+Cofa uyigxothe!
+IMO YETHEKO
+Injongo: R%d
+Iintliziyo ezi-3 - unganyamezela ixesha elingakanani?
+Inqanaba %d!
+Kufika iindwendwe ezilambileyo ezininzi
+Ilanga liyatshona...
+Molo kusasa!
+Izibane zikhanyisiwe!
+Itheko liyaqhubeka
+Ii-odolo zokugqibela!
+Kusele imizuzwana engama-20
+Ixesha liphelile!
+Ibraai emnandi, ntshatsheli!
+Itheko liphelile!
+Iindwendwe zigoduke zilambile!
+Cofa ukuze uqalise!
+KUMISIWE
+Inyama iyakulinda, bhuti
+Qhubeka
+Qala kwakhona
+Buyela ekuqaleni
+Dlala
+Indlela yokudlala
+Amanqaku aphezulu
+Phuma
+v1.0  -  Ngokuzingca saseMzantsi Afrika
+PHANTSI
+KULUNGILE
+KUSHUSHU
+Phaka zonke iindwendwe ezilambileyo
+phambi kokuba ziphelelwe ngumonde
+Betha injongo yosuku
+Rhuqa inyama uyibeke kwigrili
+usuka kwitreyi ngasekhohlo
+thatha + beka
+Krwada
+Phakathi
+GOLIDE!
+Kakhulu
+Kutshile
+Cofa ujike xa kugolide
+Omabini amacala agolide = KUGQIBELELE!
+jika
+icala 2
+icala 1
+KUGQIBELELE!
+Rhuqa ukutya okuvuthiweyo uye EKUPHAKENI
+Kutshile? Nika inja
+Umlilo uphantsi? Rhuqa isiqu
+okanye uhlikihle amalahle ngokukhawuleza
+isiqu
+hlikihla
+WHOOSH!
+hlikihla hlikihla hlikihla!
+icala 1 > 2 > 3 > 4
+Umbona: jika onke amacala ama-4
+Isidudu: hlikihla imbiza ukuze uxube
+xuba
+kuyaxutywa...
+ISIDUDU SIVUTHIWE! Iinxalenye ezi-3
+Imvula ipholisa umlilo
+pheka ngokukhanya kwamalahle
+Cofa inja uyigxothe!
+Iba inyama yakho!
+Imo yetheko
+Usuku %d
+AMANQAKU APHEZULU
+Iintshatsheli zebraai ezintlanu eziphezulu
+Akukabikho manqaku!
+Basa ibraai usete elakho.
+Emva
+Injongo R%d   -   %d:%02d
+Fumana inkwenkwezi kusuku olungaphambili!
+Akukho wotshi - itheko liyaqhubeka! Imini iba bubusuku, imvula nokucinywa kombane kuyeza kuhambe. Lahlekelwa ziindwendwe ezi-3 itheko liphele.
+Vula: fumana inkwenkwezi kuSuku 3
+KHETHA IBRAAI YAKHO
+Usuku olulandelayo
+Dlala kwakhona
+Imenyu enkulu
+Eish! Akukafiki...
+Usuku lugqityiwe!
+Itheko lithathe %d:%02d
+%s - injongo R%d
+Iindwendwe eziphakiweyo: %d
+Ukutya okugqibeleleyo: %d    Iithiphu: R%d
+Iindwendwe ezinomsindo: %d
+AMANQAKU AMATSHA APHEZULU!
+Ayoba! Ibraai entle kakhulu!
+Ntshatsheli yeBraai! Sharp sharp!
+Zama kwakhona, uyakwazi!
+Hayi ijol!

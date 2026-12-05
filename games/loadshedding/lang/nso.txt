@@ -1,0 +1,141 @@
+Go fifetše! Thotšhe ya mogala wa gago e bonešetša tsela, eupša e fediša betri ka pela.
+Mohlagase o timilwe bjale. Dula seetšeng, bru!
++%d O PHONYOKILE!
+Swara menwana!
+Tšhaja dilo ka moka!
+Gotša dikerese!
+Eish, go thoma go ba thata.
+Hayibo! Legato 6!
+Legato 7?! Sjoe...
+LEGATO 8! Kitima, bru, KITIMA!
+PowerCo e ya Legatong %d go tloga bjale. %s
+Go sa le Legato 8. PowerCo e re 'ka maswabi ka tšhitišo'.
+Mohlagase o tla tima ka metsotswana ye 10! Tšhaja bjale-bjale.
++25 BOOF!
+Aowa!
+Mokoti!
+JENERETHA!
+INFETHA!
+KERESE!
+LETŠATŠI!
+Jenereitha! Ga o emišwe + makenete. Vroom vroom!
+Infetha! Betri ya gago e ka se fele nakwana.
+Kerese! Sedikologo se segolo sa seetša leswiswing.
+Phanele ya letšatši! E a go tšhaja ge o kitima.
+Maatla a tlaleletšo
+Betri
+Betri e šetše 20%. Tšea di-power bank le dibetri!
+10%! Mogala wa gago o kgauswi le go hwa, bru!
+Thipi
+Kgotla TLOLA (goba o tobetše A, B goba Godimo) go tlola moqomo!
+TLOLA!
+Kgotla TLOLA gape o le moyeng go TLOLA GABEDI. Tšea tšhelete ya godimo!
+TLOLA GABEDI!
+Swara THELELA (goba o tobetše Fase) go inama ka fase ga kgoro!
+THELELA!
+Hlokomela! Mpša ye e lokologilego! Dimpša di kitimela go wena - tlola e sa le ka pela.
+Mekoti gohle! Go thula gatee papadi e fedile.
++35% E TŠHAJILWE!
+Lefelo la go tšhaja
+O tšhajile lebenkeleng! +35% betri le dintlha tše 250.
+LEFELO LA GO TŠHAJA pele! Le fete pele mohlagase o tima go hwetša +35%.
+LEGATO %d
+BETRI E FASE!
+DIBONE DI TIMA KA
+MOHLAGASE O BOA KA %d
+LEGATO %d!
+GO TIMWA GO GO LATELAGO
+MOHLAGASE O BOA KA
+MOHLAGASE O TIMILE!
+MOHLAGASE O BOILE!
+LEGATO
+INFETHA
+THOTŠHE E TŠHUMILE
+BETRI
+DINTLHA
+DINTLHA
+LEFELO LA GO TŠHAJA: %d m
+O tla fihla!
+Kgole kudu...
+Thotšhe e tšhumile - betri e fela ka pela!
+O tšhajilwe! Sharp sharp.
+Tšwela pele o kitima, mmampodi!
+Tšwela pele
+Thoma gape
+Boela mathomong
+E EMIŠITŠWE
+Le mokitimi o nyaka go khutša.
+Shedule e emišitšwe
+Eish! Mogala o hwile!
+Eish! Papadi e fedile!
+Papadi e fedile
+PAPADI E FEDILE!
+Eish, go thula gatee gwa fela!
+Betri e fedile
+Go timwa ga mohlagase ga Legato 1 lehono. Fihla gae pele mogala wa gago o hwa!
+Go timwa ga mohlagase ga Legato 1 go thoma kgauswi. Kitima, bru!
+Thobela!
+Boloka mogala wa gago o phela!
+Kgotla TLOLA goba o tobetše A
+Swara THELELA goba o tobetše Fase
+Mohlagase o timile? Dula seetšeng
+Tšea maatla a tlaleletšo a a phadimago
+Fihla lebenkeleng la go tšhaja!
+0% betri = papadi e fedile
+Kgotla gape o le moyeng: tlola gabedi
+Inama ka fase ga dikgoro le dithapo
+Magato 1 go fihla 8 a a akgofa
+O mongwe le o mongwe o phološa go kitima ga gago
+Go thula gatee = papadi e fedile!
+Thula selo sefe goba sefe = papadi e fedile!
+Thotšhe e tšhumile = betri e fela ka pela
+Jeni
+Infetha
+Kerese
+Letšatši
+Pšhatla!
+Ga e fele
+Seetša
+Tšhaja
+Dintlha = dimetara + Diranta + dibonase
+DINTLHA TŠA GODIMO
+Ga go na dintlha ga bjale!
+Eya o kitime pele mohlagase o tima, bru.
+%dm  Lg.%d
+Dipalopalo tša gago
+Bokgole bjo bokaone: %d m
+Legato la godimo leo o phonyokilego go lona: %d
+Go kitima: %d
+Dintlha di bolokwa go SD.
+(Ga go na karata ya SD: dintlha ga di bolokwe)
+Morago
+DINTLHA TŠA BA 5 BA GODIMO!
+Tsenya ditlhaka tša gago tša mathomo
+O phonyokile Legato 8! O mmampodi!
+O phonyokile Legato %d!
+Mmampodi wa lefelo la go tšhaja (%dx)!
+Ga go na le lengwalo!
+O humile! R%d ka potleng ya gago
+Mokgobi wa maatla a tlaleletšo!
+O kitimile leswiswing la %d
+=
+Eish, mogala o hwile e sa le ka pela. Gape!
+Kitima gape
+Mathomong
+DINTLHA TŠE DIFSA TŠA GODIMO!
+MOGALA O HWILE!
+Bokgole  %d m
+Diranta  R%d
+O fihlile  Legatong %d
+Ye kaone  %d m
+Kakaretšo ya go kitima
+Mafelo a go tšhaja: %d   Go thula: %d
+Maatla a tlaleletšo: %d   Leswiswi: %d
+Bapala
+Tsela ya go bapala
+Dintlha tša godimo
+Tšwa
+YE KAONE %d
+bjale
+TLOLA
+THELELA

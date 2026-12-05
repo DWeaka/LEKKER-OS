@@ -1,0 +1,117 @@
+Indlela yeJacaranda ePitori
+Ijikelezo ledorobha leJozi
+Ilwandle laseThekwini
+Ukukhwela kwebusuku eSoweto
+Umgwaqo wegodu eKapa
+Indlela yesafari eKruger
+Umgwaqo wehlabathi eKaroo
+Umgwaqo weentaba zeDrakensberg
+Ikomitjhi yeBiltong
+Ikomitjhi yeBoerewors
+Ukukhwela kweSonto
+Isikhathi sokuphithizela
+Indlela yetekisi
+Kulula begodu kuphumulile
+Amakharti arhabako, iimbangi ezihlakaniphileko
+Ngejubane elipheleleko, akunasihawu!
+Ibhakgi
+Isithuthuthu
+Itekisi
+=
+=
+Itrekere
+Isikuta
+=
+Amandla weBiltong
+IBiltong kathathu
+Umbila
+Umbila kathathu
+=
+Umgodi
+=
+Isihlangu seProtea
+Imfene
+Ukucinywa kwegezi
+Ukugijima kwengulule
+Ijubane
+Ukurhabisa
+Ubudisi
+Ukuphatha
+Ngaphandle kwendlela
+IJIKO
+KHAMBA!
+UKUCINYWA KWEGEZI!
+KUPHELILE!
+=
+IJIKO LOKUGCINA!
+START: misa
+Ragela phambili
+Thoma umjaho kabutjha
+Phuma
+KUMISIWE
+Ukuthoma kwerokhethi! Lekker!
+Kumile! Eish!
+INDLELA ENGASILO!
+Plontsi! Ntjhuma, bru!
+Eina! Umgodi!
+=
+Umbila!
+Itekisi! Qaphela!
+Eish! Iinlwana ziyaqabula!
+Imfene yebe into yakho!
+Imfene ifumene: %s
+Iyalayitha...
+A: khetha   B: emva
+Khetha umtjhayeli wakho
+Khetha indlela
+Isikhathi esihle
+Ijiko elihle
+=
+Ilingo lesikhathi
+Umjaho okhululekileko
+Indlela yokudlala
+Amarekhodi
+Khetha ikomitjhi
+Jaha godu
+Imenyu enqophileko
+Indlela elandelako
+IREKHODI ELITHA!
+ILINGO LESIKHATHI
+Isikhathi
+Umjaho %d ku-4
+Lekker! Uthumile!
+Ukutjhayela okuhle!
+Esiteji sabathumi!
+Ragela phambili ulinga, bru!
+Amaphuzu
+Umpetha! Ikomitjhi yegolide!
+Ikomitjhi yesiliva!
+Ikomitjhi yethusi!
+Akunakomitjhi kwanje
+Amaphuzu: %d
+Iinkomitjhi
+Iinkhathi ezihle
+Ngokuziqhenya ngeSewula Afrika
+Amajiko ama-3. Iba ngowokuthoma!
+Iinhlasi ezihlaza...
+Iinhlasi ezisawolintjhi!
+Amabhokisi weLekker
+Izinto zeSewula Afrika
+Imigodi!
+Iinlwana ziyaqabula
+10 8 6 5 4 3 2 1 amaphuzu
+igesi
+ibhreki
+jikisa
+A = igesi, B = ibhreki
+D-pad kesancele/kesudla ukujika
+Bamba u-R ujike bona utjhelele
+Yeka eenhlasini ezisawolintjhi = AMANDLA
+Tjhayela ngamabhokisi ufumane izinto
+L namkha X ukusebenzisa. Bamba PHASI ujikijele emuva
+Ungemva? Uthola izinto ezingcono!
+Ukugijima kwengulule kukutjhayelela
+Imigodi, iintangu neenlwana zikwehlisa
+Ukucinywa kwegezi = tjhayela ebumnyameni!
+Imijaho emi-4 ekomitjhini. Amaphuzu amanengi ayathumba
+Aba-3 bokuthoma = ikomitjhi. Lekker!

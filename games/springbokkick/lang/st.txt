@@ -1,0 +1,186 @@
+Lekker Studios  -  Ka boikgohomoso ba Afrika Borwa
+GOLI!
+Makgaolakgang a Mohope wa Lefatshe
+Phephetso ya ho raha
+Boikwetliso
+Diraha tse 5. Ya ho qetela e hlola tsohle.
+Ha e fele. O hloleha hararo o tswile.
+Kgetha sebaka sefe kapa sefe, moya ofe kapa ofe.
+Metsotso e 20 ya ho qetela kgahlanong le All Blacks. Diraha tse hlano ho tswa dibakeng tse thata - ya ho qetela tshupanako e le kgubedu!
+Tswela pele o kenya ha diraha di eba hole, di eba bophara le ho ba le moya. Tatellano e fa ho fihla ho x5. Ho hloleha hararo = o a tswa.
+Boikwetliso bo lokolohileng. Ama mmapa kapa o sebedise d-pad ho beha bolo, kgetha moya ka X, raha letsatsi lohle.
+Mehope e hlotsweng: %d
+Dintlha tse ntle: %d
+Goli e telele ka ho fetisisa: %dm
+KGETHA PAPADI YA HAO
+Morao
+Pakeng tsa dipale
+DINTLHA TSE 3!
+RAHA!
+Swaepa HODIMO ka bolo
+Ho swaepa ho hoholo = matla a mangata
+lebisa
+tshwara...
+e tlohele!
+D-pad e a lebisa, tshwara A ho fumana matla
+Tlohela A ho raha!
+lebisa mona
+Moya o sutumetsa bolo
+Lebisa MOYENG!
+Hodima bara = GOLI
+E otlile pale? 50/50!
+START = emisa
+Feta bara e tshelang
+mme o kene pakeng tsa dipale
+Diraha tse 5 ho hlola mohope
+Ha e fele - ho hloleha ha 3 o tswile
+Sebaka sefe kapa sefe, moya ofe kapa ofe
+Ditsela tse tharo tsa ho bapala
+HOLO YA TUMO
+Mohope wa Lefatshe ha o eso hlolwe
+Mehope ya Lefatshe e hlotsweng: %d
+Makgaolakgang a bapetsweng: %d
+Tatellano e ntle: %d   Goli e telele: %dm
+PHEPHETSO YA HO RAHA - BA 5 BA HODIMO
+Ha ho dintlha hajwale!
+Tswela ka ntle o qale ho raha, bru.
+Dikgoli: %d
+=
+DUMELA, MORAHI!
+Bapala
+Mokgwa wa ho bapala
+Dintlha tse phahameng
+Tswa
+Ayoba! Pakeng tsa dipale ruri!
+Lekker! E a feta!
+Sharp sharp! E otlolohile!
+Ke ho raha! Bongata bo a hlanya!
+Ka kotloloho bohareng, bru!
+Dumela! Eo e ntle!
+Bokgoni bo hlwekileng!
+Bam! Ka kotloloho hodima letheba le letsho!
+Ooh, e otlile pale... mme E KENE!
+Doink! E nyenyelepa hodimo! Lehlohonolo!
+E otlile pale ya feta - jislaaik!
+E ama bara... mme ya feta!
+E otlile bara YA FETA! Phew!
+Ooh, e otlile pale!
+Doink! Eish, haufi haholo!
+E otlile pale! Tjhe!
+E otlile bara! Ha ho a loka.
+E otlile bara ya kgutlela morao. Eish!
+Eish, e tswile ka ho le letshehadi.
+E huletswe ho le letshehadi, maswabi.
+E kgelohela ho le letshehadi. Tjhe!
+Eish, e tswile ka ho le letona.
+E sutumeditswe ho le letona, tjhe.
+E kgelohela ho le letona. Maswabi, monna.
+Eish, ha e a fihla!
+Matla ha a a lekana, bru.
+Ho ne ho se na matla a lekaneng ho eo.
+Ka tlasa bara! Ha ho a loka.
+E tlase haholo - ka tlasa bara!
+Naha yohle e tshwere moya...
+Ho kgutsitse lebaleng...
+O sheba hodimo dipaleng...
+Butle hona jwale, hantle...
+Hema haholo... tlwaelo...
+DINTLHA
+TATELLANO %d  x%d
+BOIKWETLISO
+SEKHUTLO %d
+E EMISITSWE
+Ema hanyane, mohlaodi!
+START / B: kgutlela papading
+Tswela pele
+Qala hape
+Kgutlela qalong
+MATLA
+KGOPAMO
+Swaepa HODIMO ka bolo  -  kapa o tshware A
+LEBISA %s%d.%d
+HAHOLO!
+Swaepa HODIMO
+ho raha!
+Swaepa HODIMO haholo!
+Swaepa KA bolo!
+MOYA
+BOLELELE
+A: raha hape   B: suthisa sebaka
+A / ama: tswela pele
+O HLOLEHILE
+Ho raha ka kgatello: e kene!
+O hlolehile ka kgatello...
++%d dintlha tsa Bokke!
+Ha ho dintlha. Eish.
++%d (x%d)  Bohareng ka kotloloho +50!
++%d (x%d)  Ho tlola ha lehlohonolo +100
++%d dintlha  (x%d)
+Ho hloleha ha boraro - ke hutara!
+O hlolehile %d ho 3
+%d ho %d boikwetlisong
+O e rahile ka matla haholo!
+DINTLHA TSA HO QETELA
+Ayoba! Morena wa ho raha!
+Ba 5 ba hodimo! O wa #%d
+Ho raha ho hotle, bru!
+Hase dintlha tsa ba 5 ba hodimo
+Eish. Kgutlela lebaleng la boikwetliso!
+DINTLHA TSE NTJHA TSE PHAHAMENG!
+NAKO E FEDILE
+Dikgoli: %d
+Tatellano e ntle: %d
+Goli e telele: %dm
+Bapala hape
+Kgutlela qalong
+NAKO E FEDILE - MAKGAOLAKGANG A MOHOPE WA LEFATSHE
+E hlotswe ka diraha tsa lefu la kapele!
+Diraha tse keneng: %d ho %d
+DIKGATHATSO TSA LEFATSHE!
+Bokke ba Lekker ba hlola Mohope wa Lefatshe!
+Mzansi e a tantsha diterateng!
+HAUFI HAHOLO...
+All Blacks ba hlola Mohope wa Lefatshe
+Phahamisa hlooho, bru. Ho dula ho na le nako e nngwe.
+Leka hape
+RAHA 1/5: KHONFESHENE - DINTLHA 2
+RAHA 2/5: KOTLO - DINTLHA 3
+RAHA 3/5: KHONFESHENE E BOPHARA - 2
+RAHA 4/5: KOTLO - DINTLHA 3
+RAHA 5/5: KOTLO HO HLOLA!
+60'  TRAE BOKKE!
+Lepheo le kena hukung! Bokke 15, All Blacks 20. Jwale eketsa dintlha...
+64'  KOTLO YA ALL BLACKS
+All Blacks ba kenya kotlo. Eish, ba eketsa ho etella pele.
+70'  TRAE YA ALL BLACKS
+All Blacks ba fumana trae ka tlasa dipale mme ba e fetole. Dintlha tse supileng. Jislaaik!
+72'  TRAE BOKKE!
+Ayoba! Bokke ba kgutlisa ka trae ka lehlakoreng. Khonfeshene e thata e a tla...
+79'  ALL BLACKS BA TSHWARELLA
+All Blacks ba tshwara bolo... tshupanako e a tsamaya. Eish.
+79'  DROP GOAL?
+All Blacks ba leka drop goal... E TSWILE! Phew! Mohlaodi o fa Bokke kotlo...
+Nako ya Bokke e fedile.
+Ho lekana! Raha ena o hlole Mohope wa Lefatshe!
+Morao ka 2 - ho raha hona ho hlola Mohope!
+Morao ka 3 - raha ho fumana lefu la kapele!
+All Blacks ba tshwarella ba hlola.
+LEFU LA KAPELE - MOKGAHLELO %d
+Ho lekana qetellong! Tlhodisano ya ho raha ya lefu la kapele, mokgahlelo %d. Kenya o tshepe hore All Blacks ba tla hloleha!
+LEFU LA KAPELE
+Morahi wa All Blacks o a atamela... %s
+mme E KENE.
+mme O A HLOLEHA! Eish ho bona!
+HO RAHA HA ALL BLACKS
+All Blacks ba hlola tlhodisano ya ho raha ya lefu la kapele.
+RAHA %d  -  HO HLOLEHA %d/3
+E TIMILWE
+HANYANE
+MATLA
+OFE KAPA OFE
+SEBAKA
+X: Moya
+A: Raha!
+Ama mmapa kapa o sebedise d-pad
+Kgetha sebaka: d-pad kapa o ame mmapa
+BOIKWETLISO  -  B: suthisa bolo

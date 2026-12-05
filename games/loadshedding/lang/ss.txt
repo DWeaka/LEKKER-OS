@@ -1,0 +1,141 @@
+Kumnyama! Ithoshi yelucingo lwakho ikhanyisa indlela, kodvwa icedza libhethri ngekushesha.
+Gesi ucinyiwe nyalo. Hlala ekukhanyeni, bru!
++%d USINDZILE!
+Bamba titsupha!
+Shaja tonkhe tintfo!
+Basa emakhandlela!
+Eish, sekuba matima.
+Hayibo! Sigaba 6!
+Sigaba 7?! Sjoe...
+SIGABA 8! Gijima, bru, GIJIMA!
+I-PowerCo iya eSigabeni %d kusukela nyalo. %s
+Kusesigabeni 8. I-PowerCo itsi 'siyacolisa ngekuphazamisa'.
+Gesi utawucima emizuzwaneni lengu-10! Shaja nyalo-nyalo.
++25 BOOF!
+Hhayi bo!
+Umgodzi!
+IJENERETHA!
+I-INVERTER!
+LIKHANDLELA!
+LILANGA!
+Ijenereytha! Akumiseki + umandzalela. Vroom vroom!
+I-inverter! Libhethri lakho ngeke liphele isikhashana.
+Likhandlela! Indzingiliti yekukhanya lenkhulu ebumnyameni.
+Iphaneli yelilanga! Ikushaja njengoba ugijima.
+Emandla lengetiwe
+Libhethri
+Libhethri lisele ku-20%. Tsatsa ema-power bank nemabhethri!
+10%! Lucingo lwakho lusetawufa, bru!
+Lithiphu
+Thinta GCUMA (nome ucindzetele A, B nome Etulu) weca ligogo!
+GCUMA!
+Thinta GCUMA futsi usemoyeni kute UGCUME KABILI. Tsatsa luhlavu lolusetulu!
+GCUMA KABILI!
+Bamba SHELELA (nome ucindzetele Phansi) ugobe ngaphansi kwesango!
+SHELELA!
+Caphela! Inja lekhululekile! Tinja tigijimela kuwe - gcuma kusesekuseni.
+Imigodzi yonkhe indzawo! Kushayisa kwakanye umdlalo uphelile.
++35% KUSHAJIWE!
+Indzawo yekushaja
+Ushaje esitolo! Libhethri +35% nemaphuzu langu-250.
+INDZAWO YEKUSHAJA embili! Yendlule gesi ungakacimi kute utfole +35%.
+SIGABA %d
+LIBHETHRI LIPHANSI!
+GESI UCIMA EMVA KWA
+GESI UBUYA EMVA KWA %d
+SIGABA %d!
+KUCINYWA LOKULANDZELAKO
+GESI UBUYA EMVA KWA
+GESI UCIMILE!
+GESI UBUYILE!
+SIGABA
+I-INVERTER
+ITHOSHI IKHANYA
+LIBHETHRI
+EMAPHUZU
+EMAPHUZU
+INDZAWO YEKUSHAJA: %d m
+Utawufika!
+Khashane kakhulu...
+Ithoshi ikhanya - libhethri liphela ngekushesha!
+Ushajiwe! Sharp sharp.
+Chubeka ugijima, mphetsa!
+Chubeka
+Cala kabusha
+Buyela ekucaleni
+KUMISIWE
+Ngisho nemgijimi udzinga kuphumula.
+I-Shedule imisiwe
+Eish! Lucingo lufile!
+Eish! Umdlalo uphelile!
+Umdlalo uphelile
+UMDLALO UPHELILE!
+Eish, kushayisa kwakanye kwaphela!
+Libhethri liphelile
+Kucinywa kwagesi kweSigaba 1 lamuhla. Fika ekhaya lucingo lwakho lungakafi!
+Kucinywa kwagesi kweSigaba 1 kucala masinyane. Gijima, bru!
+Sawubona!
+Gcina lucingo lwakho luphila!
+Thinta GCUMA nome ucindzetele A
+Bamba SHELELA nome ucindzetele Phansi
+Gesi ucimile? Hlala ekukhanyeni
+Tsatsa emandla lengetiwe lakhanyako
+Fika esitolo sekushaja!
+Libhethri 0% = umdlalo uphelile
+Thinta futsi usemoyeni: gcuma kabili
+Goba ngaphansi kwemasango netintsambo
+Tigaba 1 kuya ku-8 tiyashesha
+Ngamunye usindzisa kugijima kwakho
+Kushayisa kwakanye = umdlalo uphelile!
+Shayisa nome yini = umdlalo uphelile!
+Ithoshi ikhanya = libhethri liphela ngekushesha
+Ijeni
+I-inverter
+Likhandlela
+Lilanga
+Phihlita!
+Akupheli
+Kukhanya
+Shaja
+Emaphuzu = emamitha + emaRandi + emabhonasi
+EMAPHUZU LAPHAKEME
+Kute emaphuzu kwanyalo!
+Hamba ugijime gesi ungakacimi, bru.
+%dm  Sg.%d
+Tinombolo takho
+Libanga lelihle: %d m
+Sigaba lesiphakeme losindze kuso: %d
+Kugijima: %d
+Emaphuzu agcinwa ku-SD.
+(Kute likhadi le-SD: emaphuzu awagcinwa)
+Emuva
+EMAPHUZU ALABA-5 LABAPHEZULU!
+Faka tinhlavu takho tekucala
+Usindze eSigabeni 8! Uyinganekwane!
+Usindze eSigabeni %d!
+Mphetsa wendzawo yekushaja (%dx)!
+Kute ngisho nemdvwebo!
+Ucebile! R%d ephaketheni lakho
+Umcoci wemandla lengetiwe!
+Ugijime ebumnyameni lobungu-%d
+=
+Eish, lucingo lufe kusesekuseni. Futsi!
+Gijima futsi
+Ekucaleni
+EMAPHUZU LAMASHA LAPHAKEME!
+LUCINGO LUFILE!
+Libanga  %d m
+EmaRandi  R%d
+Ufike  eSigabeni %d
+Lokuhle  %d m
+Sifinyeto sekugijima
+Tindzawo tekushaja: %d   Kushayisa: %d
+Emandla lengetiwe: %d   Bumnyama: %d
+Dlala
+Indlela yekudlala
+Emaphuzu laphakeme
+Phuma
+LOKUHLE %d
+nyalo
+GCUMA
+SHELELA

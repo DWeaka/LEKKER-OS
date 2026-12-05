@@ -1,0 +1,8 @@
+TROTS SUID-AFRIKAANS
+bied aan
+SPEELGIDS  %d/%d
+of
+< Vorige
+Verder >
+Klaar
+B: terug

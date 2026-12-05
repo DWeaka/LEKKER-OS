@@ -1,0 +1,147 @@
+// ---------------------------------------------------------------- languages
+// The 11 official languages of South Africa, alphabetical. English is built in; the others are loaded
+// from /_nds/lekker/lang/<code>/engine.txt and <game>.txt ("English<TAB>translation" per line, \n = new line).
+int lk_lang = LK_EN;
+static bool lk_fat(void);
+static const char *const LK_LANG_CODE[LK_NLANG] = {"af", "en", "nr", "xh", "zu", "nso", "st", "tn", "ss", "ve", "ts"};
+static const char *const LK_LANG_NAME[LK_NLANG] = {"Afrikaans", "English", "isiNdebele", "isiXhosa", "isiZulu", "Sepedi",
+                                                  "Sesotho", "Setswana", "siSwati", "Tshivenḓa", "Xitsonga"};
+static const char *const LK_LANG_TITLE[LK_NLANG] = {"Kies jou taal", "Choose your language", "Khetha ilimi lakho",
+    "Khetha ulwimi lwakho", "Khetha ulimi lwakho", "Kgetha polelo ya gago", "Kgetha puo ya hao", "Tlhopha puo ya gago",
+    "Khetsa lulwimi lwakho", "Nanga luambo lwaṋu", "Hlawula ririmi ra wena"};
+static const char *const LK_LANG_HINT[LK_NLANG] = {"Druk A of tik om te kies", "Press A or tap to choose",
+    "Cindezela u-A namkha uthinte", "Cofa u-A okanye uchukumise", "Cindezela u-A noma uthinte", "Tobetša A goba o kgome",
+    "Tobetsa A kapa o ame", "Tobetsa A kgotsa o ame", "Cindzetela A nobe uthintse", "Kwamani A kana ni kwame",
+    "Tshikilela A kumbe u khumba"};
+
+typedef struct { u32 h; const char *s; } LkTr;
+static LkTr *trTab;
+static int trCap;
+static const char *trCacheK[512], *trCacheV[512];
+
+static u32 lk_hash(const char *s) {
+    u32 h = 2166136261u;
+    while (*s) { h ^= (u8)*s++; h *= 16777619u; }
+    return h ? h : 1;
+}
+
+const char *lk_tr(const char *en) {
+    if (!trTab || !en) return en;
+    u32 i = ((u32)en >> 2) & 511;
+    if (trCacheK[i] == en) return trCacheV[i];
+    u32 h = lk_hash(en);
+    const char *r = en;
+    for (u32 k = h & (trCap - 1); trTab[k].h; k = (k + 1) & (trCap - 1))
+        if (trTab[k].h == h) { r = trTab[k].s; break; }
+    trCacheK[i] = en;
+    trCacheV[i] = r;
+    return r;
+}
+
+// unescape "\n" in place, return the length
+static int lk_unescape(char *s) {
+    char *d = s, *p = s;
+    while (*p) {
+        if (p[0] == '\\' && p[1] == 'n') { *d++ = '\n'; p += 2; }
+        else *d++ = *p++;
+    }
+    *d = 0;
+    return d - s;
+}
+
+// pass 0: count lines and bytes; pass 1: fill the table (only the translations are kept in memory)
+static void lk_lang_file(const char *path, int pass, int *n, int *bytes, char **pool) {
+    FILE *f = fopen(path, "rb");
+    if (!f) return;
+    static char line[640];
+    while (fgets(line, sizeof line, f)) {
+        int L = strlen(line);
+        while (L && (line[L - 1] == '\n' || line[L - 1] == '\r')) line[--L] = 0;
+        char *tab = strchr(line, '\t');
+        if (!tab || tab == line || !tab[1]) continue;
+        *tab = 0;
+        char *val = tab + 1;
+        lk_unescape(line);
+        int vl = lk_unescape(val);
+        if (pass == 0) { (*n)++; *bytes += vl + 1; continue; }
+        u32 h = lk_hash(line);
+        u32 k = h & (trCap - 1);
+        while (trTab[k].h && trTab[k].h != h) k = (k + 1) & (trCap - 1);
+        memcpy(*pool, val, vl + 1);
+        trTab[k].h = h;
+        trTab[k].s = *pool;
+        *pool += vl + 1;
+    }
+    fclose(f);
+}
+
+#ifndef LK_GAME
+#define LK_GAME "game"
+#endif
+void lk_game_lang(void) __attribute__((weak));
+
+static void lk_lang_apply(void) {
+    memset(trCacheK, 0, sizeof trCacheK);
+    if (lk_lang == LK_EN || !lk_fat()) return;
+    char p1[64], p2[64];
+    snprintf(p1, sizeof p1, "/_nds/lekker/lang/%s/engine.txt", LK_LANG_CODE[lk_lang]);
+    snprintf(p2, sizeof p2, "/_nds/lekker/lang/%s/%s.txt", LK_LANG_CODE[lk_lang], LK_GAME);
+    int n = 0, bytes = 0;
+    lk_lang_file(p1, 0, &n, &bytes, NULL);
+    lk_lang_file(p2, 0, &n, &bytes, NULL);
+    if (!n) return;
+    trCap = 64;
+    while (trCap < n * 2) trCap <<= 1;
+    trTab = (LkTr *)calloc(trCap, sizeof(LkTr));
+    char *pool = (char *)malloc(bytes);
+    if (!trTab || !pool) { free(trTab); free(pool); trTab = NULL; return; }
+    lk_lang_file(p1, 1, &n, &bytes, &pool);
+    lk_lang_file(p2, 1, &n, &bytes, &pool);
+    if (lk_game_lang) lk_game_lang();
+}
+
+void lk_language_select(void) {
+    LkImage top = lk_img(intro_top_bin), bot = lk_img(intro_bot_bin), mascot = lk_img(wink4_bin);
+    int sel = LK_EN, chosen = -1, out = 0;
+    const int bw = 120, bh = 26, rows = 6;
+    for (int f = 0; ; f++) {
+        lk_input();
+        if (chosen < 0) {
+            int col = sel / rows, row = sel % rows, old = sel;
+            if (lk_down & KEY_UP) row = (row + (col ? 4 : 5)) % (col ? 5 : 6);
+            if (lk_down & KEY_DOWN) row = (row + 1) % (col ? 5 : 6);
+            if (lk_down & (KEY_LEFT | KEY_RIGHT)) { col ^= 1; if (col && row > 4) row = 4; }
+            sel = col * rows + row;
+            if (sel != old) lk_ui_move();
+            if (lk_down & (KEY_A | KEY_START)) chosen = sel;
+            for (int i = 0; i < LK_NLANG; i++)
+                if (lk_tap_in(i < rows ? 6 : 130, 8 + (i % rows) * 30, bw, bh)) { sel = i; chosen = i; }
+            if (chosen >= 0) { lk_lang = chosen; lk_ui_select(); }
+        }
+        // top: mascot + "choose your language" in the highlighted language
+        lk_copy(lk_top, &top);
+        int mw = mascot.w * 3 / 4, mh = mascot.h * 3 / 4;
+        int bob = lk_isin((f * 40) & 4095) * 3 / 4096;
+        lk_blit_scaled(lk_top, &mascot, 0, 0, mascot.w, mascot.h, 128 - mw / 2, 56 - mh / 2 + bob, mw, mh, 0);
+        lk_text_csh(lk_top, LK_FONT_L, 128, 112, LK_LANG_TITLE[sel], LK_GOLD_L, LK_RGB(0, 30, 18));
+        if (sel != LK_EN) lk_text_c(lk_top, LK_FONT_S, 128, 140, "Choose your language", LK_RGB(170, 200, 180));
+        lk_fill(lk_top, 78, 158, 100, 2, LK_GOLD);
+        lk_text_c(lk_top, LK_FONT_S, 128, 166, LK_LANG_HINT[sel], LK_RGB(170, 200, 180));
+        // bottom: 11 languages in two columns
+        lk_copy(lk_bot, &bot);
+        for (int i = 0; i < LK_NLANG; i++) {
+            bool on = i == sel;
+            int pulse = (on && chosen < 0) ? (lk_isin((f * 90) & 4095) > 0 ? 1 : 0) : 0;
+            int x = i < rows ? 6 : 130, y = 8 + (i % rows) * 30;
+            lk_button(lk_bot, x - pulse, y - pulse, bw + pulse * 2, bh + pulse * 2, LK_LANG_NAME[i], on);
+        }
+        if (f < 12) lk_brightness(-16 + (f * 16) / 12);
+        else if (chosen >= 0) { out++; lk_brightness(-(out * 16) / 12); }
+        else lk_brightness(0);
+        lk_present();
+        if (out >= 12) break;
+    }
+    lk_brightness(-16);
+    lk_lang_apply();
+}
+

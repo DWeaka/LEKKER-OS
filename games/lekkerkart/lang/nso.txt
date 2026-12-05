@@ -1,0 +1,117 @@
+Tsela ya Jacaranda Pretoria
+Modikologo wa toropo ya Joburg
+Lebopo la lewatle Durban
+Go otlela bošego Soweto
+Tsela ya lebopo Kapa
+Tsela ya safari Kruger
+Tsela ya lerole Karoo
+Tsela ya dithaba Drakensberg
+Senwelo sa Biltong
+Senwelo sa Boerewors
+Leeto la Sontaga
+Nako ya kitimo
+Mokgwa wa thekisi
+Go bonolo le go iketla
+Dikara tša lebelo, baphenkgišani ba bohlale
+Ka lebelo ka moka, ga go kgaugelo!
+=
+Sethuthuthu
+Thekisi
+=
+=
+Terekere
+Sekuta
+=
+Maatla a Biltong
+Biltong ga tharo
+Lefela
+Lefela ga tharo
+=
+Molete
+=
+Kotse ya Protea
+Tšhwene
+Go tima mohlagase
+Lebelo la lengau
+Lebelo
+Go akgofiša
+Boima
+Taolo
+Ka ntle ga tsela
+MODIKO
+SEPELA!
+MOHLAGASE O TIMILE!
+MAFELELO!
+=
+MODIKO WA MAFELELO!
+START: emiša
+Tšwela pele
+Thoma lebelo gape
+Tšwa
+E EMIŠITŠWE
+Go thoma ga rokete! Lekker!
+E emile! Eish!
+TSELA E FOŠAGANEGO!
+Phlatšhi! Rutha, bru!
+Eina! Molete!
+=
+Lefela!
+Thekisi! Hlokomela!
+Eish! Diphoofolo di a tshela!
+Tšhwene e utswitše selo sa gago!
+Tšhwene e hweditše: %s
+E a laiša...
+A: kgetha   B: morago
+Kgetha mootledi wa gago
+Kgetha tsela
+Nako ye kaone
+Modiko wo mokaone
+=
+Teko ya nako
+Lebelo la go lokologa
+Tsela ya go bapala
+Direkhoto
+Kgetha senwelo
+Kitima gape
+Lelokelelo le legolo
+Tsela ye e latelago
+REKHOTO YE MPSHA!
+TEKO YA NAKO
+Nako
+Lebelo %d go 4
+Lekker! O fentše!
+Go otlela go gobotse!
+Sefaleng!
+Tšwela pele o leka, bru!
+Maemo
+Mmampodi! Senwelo sa gauta!
+Senwelo sa silibera!
+Senwelo sa koporo!
+Ga go senwelo lekgetlong le
+Dintlha: %d
+Dinwelo
+Dinako tše kaone
+Ka boikgantšho bja Afrika Borwa
+Modiko e 3. Eba wa pele!
+Ditlhase tše tala...
+Ditlhase tša namune!
+Mapokisi a Lekker
+Dilo tša Afrika Borwa
+Melete!
+Diphoofolo di a tshela
+10 8 6 5 4 3 2 1 dintlha
+peterole
+poreki
+sokologa
+A = peterole, B = poreki
+D-pad nngele/ngele go sokologa
+Swara R o sokologe go thelela
+Tlogela ka ditlhase tša namune = MAATLA
+Otlela ka mapokisi o hwetše dilo
+L goba X go šomiša. Swara FASE go lahlela morago
+O ka morago? O hwetša dilo tše kaone!
+Lebelo la lengau le go otlela
+Melete, maboto le diphoofolo di go diegiša
+Go tima mohlagase = otlela leswiswing!
+Mabelo a 4 senwelong. Dintlha tše dintši di a fenya
+Ba 3 ba pele = senwelo. Lekker!

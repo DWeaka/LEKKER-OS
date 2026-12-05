@@ -1,0 +1,117 @@
+Umgwaqo weJacaranda ePitoli
+Ukujikeleza kweDolobha laseGoli
+Ugu lolwandle eThekwini
+Ukushayela ebusuku eSoweto
+Umgwaqo wogu eKapa
+Umzila wesafari eKruger
+Umgwaqo wothuli eKaroo
+Umgwaqo wezintaba uKhahlamba
+Indebe yeBiltong
+Indebe yeBoerewors
+Ukushayela kwangeSonto
+Isikhathi esiphithizelayo
+Imodi yethekisi
+Kulula futhi kuphumulile
+Amakhathi ashesha, izimbangi ezibukhali
+Ngejubane eligcwele, akukho sihawu!
+Ibhakkie
+Isithuthuthu
+Ithekisi
+=
+=
+Ugandaganda
+Isikuta
+=
+Amandla eBiltong
+IBiltong kathathu
+Umbila
+Umbila kathathu
+INkankane
+Umgodi
+=
+Isihlangu seProtea
+Imfene
+Ukucishwa kukagesi
+Ukugijima kwengulule
+Ijubane
+Ukusheshisa
+Isisindo
+Ukuphatha
+Ngaphandle komgwaqo
+UMJIKELEZO
+HAMBA!
+UGESI UCIMILE!
+KUPHELILE!
+=
+UMJIKELEZO WOKUGCINA!
+START: misa
+Qhubeka
+Qala umjaho kabusha
+Phuma
+KUMISIWE
+Ukuqala kwerokhethi! Lekker!
+Kumile! Eish!
+INDLELA ENGALUNGILE!
+Plontsi! Bhukuda, bru!
+Eina! Umgodi!
+=
+Umbila!
+Ithekisi! Qaphela!
+Eish! Izilwane ziyawela!
+Imfene intshontshe into yakho!
+Imfene ithole: %s
+Iyalayisha...
+A: khetha   B: emuva
+Khetha umshayeli wakho
+Khetha umzila
+Isikhathi esihle
+Umjikelezo omuhle
+=
+Ukuhlolwa kwesikhathi
+Umjaho okhululekile
+Indlela yokudlala
+Amarekhodi
+Khetha indebe
+Jaha futhi
+Imenyu enkulu
+Umzila olandelayo
+IREKHODI ELISHA!
+UKUHLOLWA KWESIKHATHI
+Isikhathi
+Umjaho %d kwezi-4
+Lekker! Unqobile!
+Ukushayela okuhle!
+Esiteji sabanqobi!
+Qhubeka uzama, bru!
+Ukuma kwamaphuzu
+Umpetha! Indebe yegolide!
+Indebe yesiliva!
+Indebe yethusi!
+Ayikho indebe kulokhu
+Amaphuzu: %d
+Izindebe
+Izikhathi ezihle
+Ngokuziqhenya ngeNingizimu Afrika
+Imijikelezo emi-3. Yiba ngowokuqala!
+Izinhlansi eziluhlaza...
+Izinhlansi ezisawolintshi!
+Amabhokisi eLekker
+Izinto zaseNingizimu Afrika
+Imigodi!
+Izilwane ziyawela
+10 8 6 5 4 3 2 1 amaphuzu
+uphethiloli
+ibhuleki
+jika
+A = uphethiloli, B = ibhuleki
+D-pad kwesokunxele/kwesokudla ukujika
+Bamba u-R ujike ukuze ushelele
+Yekela ezinhlansini ezisawolintshi = AMANDLA
+Shayela emabhokisini uthole izinto
+L noma X ukusebenzisa. Bamba PHANSI ujikijele emuva
+Ungemuva? Uthola izinto ezingcono!
+Ukugijima kwengulule kuyakushayelela
+Imigodi, izindonga nezilwane zikwehlisa
+Ukucishwa kukagesi = shayela ebumnyameni!
+Imijaho emi-4 endebeni. Amaphuzu amaningi ayanqoba
+Aba-3 bokuqala = indebe. Lekker!

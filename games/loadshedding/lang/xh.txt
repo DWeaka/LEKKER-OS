@@ -1,0 +1,141 @@
+Kumnyama! Itotshi yefowuni yakho ikhanyisa indlela, kodwa igqiba ibhetri ngokukhawuleza.
+Umbane ucinyiwe ngoku. Hlala ekukhanyeni, bru!
++%d USINDILE!
+Bamba izithupha!
+Tshaja yonke into!
+Layita amakhandlela!
+Eish, kuba nzima ngoku.
+Hayibo! Inqanaba 6!
+Inqanaba 7?! Sjoe...
+INQANABA 8! Baleka, bru, BALEKA!
+I-PowerCo iya kwiNqanaba %d ukusukela ngoku. %s
+Kusesenqanabeni 8. I-PowerCo ithi 'siyaxolisa ngokuphazamisa'.
+Umbane uza kucima kwimizuzwana eli-10! Tshaja ngoku-ngoku.
++25 BOOF!
+Hayi bo!
+Umngxuma!
+IJENERETHA!
+I-INVERTER!
+IKHANDLELA!
+ILANGA!
+Ijenereyitha! Akumiseki + umazibuthe. Vroom vroom!
+I-inverter! Ibhetri yakho ayizukuphela okwexeshana.
+Ikhandlela! Isangqa sokukhanya esikhulu ebumnyameni.
+Iphaneli yelanga! Ikutshaja njengoko ubaleka.
+Amandla ongezelelweyo
+Ibhetri
+Ibhetri ishiyeke kwi-20%. Thatha ii-power bank neebhetri!
+10%! Ifowuni yakho iza kufa, bru!
+Ithiphu
+Cofa TSIBA (okanye ucofe A, B okanye Phezulu) utsibe umgqomo!
+TSIBA!
+Cofa TSIBA kwakhona usemoyeni ukuze UTSIBE KABINI. Thatha ingqekembe ephezulu!
+TSIBA KABINI!
+Bamba TYIBILIKA (okanye ucofe Ezantsi) uqubude phantsi kwesango!
+TYIBILIKA!
+Lumka! Inja ekhululekileyo! Izinja zibalekela kuwe - tsiba kwangoko.
+Imingxuma kuyo yonke indawo! Ukungqubana okukodwa umdlalo uphelile.
++35% KUTSHAJIWE!
+Indawo yokutshaja
+Utshaje evenkileni! Ibhetri +35% kunye namanqaku angama-250.
+INDAWO YOKUTSHAJA phambili! Yidlule phambi kokuba umbane ucime ufumane +35%.
+INQANABA %d
+IBHETRI IPHANTSI!
+UMBANE UCIMA EMVA KWE
+UMBANE UBUYA EMVA KWE %d
+INQANABA %d!
+UKUCINYWA OKULANDELAYO
+UMBANE UBUYA EMVA KWE
+UMBANE UCIMILE!
+UMBANE UBUYILE!
+INQANABA
+I-INVERTER
+ITOTSHI ILAYITIWE
+IBHETRI
+AMANQAKU
+AMANQAKU
+INDAWO YOKUTSHAJA: %d m
+Uza kufika!
+Kude kakhulu...
+Itotshi ilayitiwe - ibhetri iphela ngokukhawuleza!
+Utshajiwe! Sharp sharp.
+Qhubeka ubaleka, ntshatsheli!
+Qhubeka
+Qala kwakhona
+Buyela ekuqaleni
+KUMISIWE
+Nombaleki ufuna ukuphumla.
+I-Shedule imisiwe
+Eish! Ifowuni ifile!
+Eish! Umdlalo uphelile!
+Umdlalo uphelile
+UMDLALO UPHELILE!
+Eish, ukungqubana okukodwa kwaphela!
+Ibhetri iphelile
+Ukucinywa kombane kweNqanaba 1 namhlanje. Fika ekhaya phambi kokuba ifowuni yakho ife!
+Ukucinywa kombane kweNqanaba 1 kuqala kungekudala. Baleka, bru!
+Molo!
+Gcina ifowuni yakho iphila!
+Cofa TSIBA okanye ucofe A
+Bamba TYIBILIKA okanye ucofe Ezantsi
+Umbane ucimile? Hlala ekukhanyeni
+Thatha amandla ongezelelweyo akhanyayo
+Fika evenkileni yokutshaja!
+Ibhetri 0% = umdlalo uphelile
+Cofa kwakhona usemoyeni: tsiba kabini
+Qubuda phantsi kwamasango neentambo
+Amanqanaba 1 ukuya ku-8 ayakhawuleza
+Ngamnye usindisa ukubaleka kwakho
+Ukungqubana okukodwa = umdlalo uphelile!
+Ngqubana nantoni na = umdlalo uphelile!
+Itotshi ilayitiwe = ibhetri iphela ngokukhawuleza
+Ijeni
+I-inverter
+Ikhandlela
+Ilanga
+Qhekeza!
+Ayipheli
+Ukukhanya
+Tshaja
+Amanqaku = iimitha + iiRandi + iibhonasi
+AMANQAKU APHEZULU
+Akukabikho manqaku!
+Hamba ubaleke phambi kokuba umbane ucime, bru.
+%dm  Inq.%d
+Amanani akho
+Owona mgama: %d m
+Elona nqanaba liphezulu osinde kulo: %d
+Ukubaleka: %d
+Amanqaku agcinwa kwi-SD.
+(Akukho khadi le-SD: amanqaku akagcinwa)
+Emva
+AMANQAKU ABA-5 ABAPHEZULU!
+Faka oonobumba bakho bokuqala
+Usinde kwiNqanaba 8! Uyintsomi!
+Usinde kwiNqanaba %d!
+Intshatsheli yendawo yokutshaja (%dx)!
+Akukho nomkrwelo!
+Usisityebi! R%d epokothweni yakho
+Umqokeleli wamandla ongezelelweyo!
+Ubaleke ebumnyameni obu-%d
+=
+Eish, ifowuni ife kwangoko. Kwakhona!
+Baleka kwakhona
+Ekuqaleni
+AMANQAKU AMATSHA APHEZULU!
+IFOWUNI IFILE!
+Umgama  %d m
+IiRandi  R%d
+Ufikile  kwiNqanaba %d
+Eyona  %d m
+Isishwankathelo sokubaleka
+Iindawo zokutshaja: %d   Ukungqubana: %d
+Amandla ongezelelweyo: %d   Ubumnyama: %d
+Dlala
+Indlela yokudlala
+Amanqaku aphezulu
+Phuma
+EYONA %d
+ngoku
+TSIBA
+TYIBILIKA

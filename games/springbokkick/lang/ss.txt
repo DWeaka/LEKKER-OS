@@ -1,0 +1,186 @@
+Lekker Studios  -  Ngekutigcabha kweNingizimu Afrika
+LIGOLI!
+Lokugcina kweNdzebe yeMhlaba
+Inselelo yekukhahlela
+Kutijwayeta
+Kukhahlela kwa-5. Kwekugcina kuwina konkhe.
+Akupheli. Uphutse katsatfu uphumile.
+Khetsa nome nyiphi indzawo, nome nguwuphi umoya.
+Imizuzu lengu-20 yekugcina nibhekene nema-All Blacks. Kukhahlela kwesihlanu etindzaweni letimatima - kwekugcina liwashi selibovu!
+Chubeka ufaka njengoba kukhahlela kuba khashane, kube banzi futsi kube nemoya. Kulandzelana kunika kufika ku-x5. Kuphutsa katsatfu = uyaphuma.
+Kutijwayeta lokukhululekile. Thinta imephu nome usebentise i-d-pad kubeka libhola, khetsa umoya nga-X, khahlela lilanga lonkhe.
+Tindzebe letiwiniwe: %d
+Emaphuzu lamahle: %d
+Ligoli lelidze kakhulu: %dm
+KHETSA UMDLALO WAKHO
+Emuva
+Emkhatsini wetinsika
+EMAPHUZU LA-3!
+KHAHLELA!
+Swayipha UYE ETULU ngelibhola
+Kuswayipha lokudze = emandla lamanyenti
+khomba
+bamba...
+liyekele!
+I-D-pad iyakhomba, bamba A kutfola emandla
+Yekela A kute ukhahlele!
+khomba lapha
+Umoya usunduta libhola
+Khomba UBHEKE emoyeni!
+Ngetulu kwebha = LIGOLI
+Lishaye insika? 50/50!
+START = misa
+Yeca libha leliphambanako
+bese ungena emkhatsini wetinsika
+Kukhahlela kwa-5 kuwina indzebe
+Akupheli - kuphutsa kwa-3 uphumile
+Nome nyiphi indzawo, nome nguwuphi umoya
+Tindlela letintsatfu tekudlala
+LIHHOLO LELIDUMO
+Indzebe yeMhlaba ayikawiniwa
+Tindzebe teMhlaba letiwiniwe: %d
+Lokugcina lokudlaliwe: %d
+Kulandzelana lokuhle: %d   Ligoli lelidze: %dm
+INSELELO YEKUKHAHLELA - LABA-5 LABAPHEZULU
+Kute emaphuzu kwanyalo!
+Phuma lapho ucale kukhahlela, bru.
+Emagoli: %d
+=
+SAWUBONA, MKHAHLELI!
+Dlala
+Indlela yekudlala
+Emaphuzu laphakeme
+Phuma
+Ayoba! Emkhatsini wetinsika impela!
+Lekker! Liyeca!
+Sharp sharp! Licondze ngco!
+Yeka kukhahlela! Sicumbi siyahlanya!
+Ngco emkhatsini, bru!
+Sawubona! Lelo lihle!
+Likilasi lelihlantekile!
+Bam! Ngco ngetulu kwelichashatana lelimnyama!
+Ooh, lishaye insika... futsi LINGENILE!
+Doink! Liyanyonyoba liyece! Inhlanhla!
+Lishaye insika ladlula - jislaaik!
+Lithinta libha... futsi liyeca!
+Lishaye libha LAYECA! Phew!
+Ooh, lishaye insika!
+Doink! Eish, eduze kakhulu!
+Lishaye insika! Hhayi bo!
+Lishaye libha! Akukahle.
+Lishaye libha labuyela emuva. Eish!
+Eish, liphume ngesencele.
+Ladvonselwa ngesencele, shame.
+Laphambuka ngesencele. Cha!
+Eish, liphume ngesekudla.
+Lasundvutelwa ngesekudla, hhayi.
+Laphambuka ngesekudla. Shame, ndvodza.
+Eish, alifikanga!
+Emandla abengakaneli, bru.
+Bekute emandla lanele kulelo.
+Ngaphansi kwebha! Akukahle.
+Liphansi kakhulu - ngaphansi kwebha!
+Live lonkhe libambe umoya...
+Kuthule enkhundleni...
+Ubuka etulu etinsikeni...
+Kancane nyalo, kahle...
+Phefumula kakhulu... indlela...
+EMAPHUZU
+KULANDZELANA %d  x%d
+KUTIJWAYETA
+I-ENGELI %d
+KUMISIWE
+Misa kancane, nompempe!
+START / B: buyela emdlalweni
+Chubeka
+Cala kabusha
+Buyela ekucaleni
+EMANDLA
+LIJIKA
+Swayipha UYE ETULU ngelibhola  -  nome ubambe A
+KHOMBA %s%d.%d
+KAKHULU!
+Swayipha ETULU
+kute ukhahlele!
+Swayipha uye ETULU kakhulu!
+Swayipha NGELIBHOLA!
+UMOYA
+KUPHAKAMA
+A: khahlela futsi   B: shintja indzawo
+A / thinta: chubeka
+KUPHUTSIWE
+Kukhahlela ngekucindzetelwa: kungenile!
+Kuphutsiwe ngekucindzetelwa...
++%d emaphuzu emaBokke!
+Kute emaphuzu. Eish.
++%d (x%d)  Ngco emkhatsini +50!
++%d (x%d)  Kugcuma kwenhlanhla +100
++%d emaphuzu  (x%d)
+Kuphutsa kwesitsatfu - nayi ihutha!
+Uphutse %d kwa-3
+%d kwa-%d ekutijwayeteni
+Ulikhahlele ngemandla lamakhulu!
+EMAPHUZU EKUGCINA
+Ayoba! Inkhosi yekukhahlela!
+Laba-5 labaphezulu! Ungwe-#%d
+Kukhahlela lokumnandzi, bru!
+Akusiwo emaphuzu alaba-5 labaphezulu
+Eish. Buyela enkhundleni yekutijwayeta!
+EMAPHUZU LAMASHA LAPHAKEME!
+SIKHATSI SIPHELILE
+Emagoli: %d
+Kulandzelana lokuhle: %d
+Ligoli lelidze: %dm
+Dlala futsi
+Buyela ekucaleni
+SIKHATSI SIPHELILE - LOKUGCINA KWENDZEBE YEMHLABA
+Kuwiniwe ngekukhahlela kwekufa lokusheshako!
+Kukhahlela lokungenile: %d kwa-%d
+BOMPHETSA BEMHLABA!
+EmaBokke aLekker awina iNdzebe yeMhlaba!
+IMzansi iyadansa emigwacweni!
+EDUZE KAKHULU...
+Ema-All Blacks awina iNdzebe yeMhlaba
+Phakamisa likhanda, bru. Kuhlala kukhona lesinye sikhatsi.
+Zama futsi
+KUKHAHLELA 1/5: IKHONVESHINI - EMAPHUZU 2
+KUKHAHLELA 2/5: LIPHENATHI - EMAPHUZU 3
+KUKHAHLELA 3/5: IKHONVESHINI LEBANZI - 2
+KUKHAHLELA 4/5: LIPHENATHI - EMAPHUZU 3
+KUKHAHLELA 5/5: LIPHENATHI KUWINA!
+60'  ITHRAYI EMABOKKE!
+Liphiko ligcumela ekhoneni! EmaBokke 15, ema-All Blacks 20. Nyalo engeta emaphuzu...
+64'  LIPHENATHI LEMA-ALL BLACKS
+Ema-All Blacks afaka liphenathi. Eish, andzisa kuhola.
+70'  ITHRAYI YEMA-ALL BLACKS
+Ema-All Blacks atfola ithrayi ngaphansi kwetinsika futsi ayiguckule. Emaphuzu lasikhombisa. Jislaaik!
+72'  ITHRAYI EMABOKKE!
+Ayoba! EmaBokke ashaya emuva ngethrayi eceleni. Kuta ikhonveshini lematima...
+79'  EMA-ALL BLACKS ABAMBELELA
+Ema-All Blacks agcina libhola... liwashi liyahamba. Eish.
+79'  I-DROP GOAL?
+Ema-All Blacks atama i-drop goal... LIPHUMILE! Phew! Nompempe unika emaBokke liphenathi...
+Sikhatsi semaBokke siphelile.
+Kuyalingana! Khahlela loku uwine iNdzebe yeMhlaba!
+Emuva nga-2 - loku kukhahlela kuwina iNdzebe!
+Emuva nga-3 - khahlela kute kube nekufa lokusheshako!
+Ema-All Blacks abambelela awine.
+KUFA LOKUSHESHAKO - UMJIKELETO %d
+Kuyalingana ekugcineni! Umncintiswano wekukhahlela wekufa lokusheshako, umjikeleto %d. Faka bese utsemba kutsi ema-All Blacks atawuphutsa!
+KUFA LOKUSHESHAKO
+Umkhahleli wema-All Blacks uyasondzela... %s
+futsi LINGENILE.
+futsi UYAPHUTSA! Eish kubo!
+KUKHAHLELA KWEMA-ALL BLACKS
+Ema-All Blacks awina umncintiswano wekukhahlela wekufa lokusheshako.
+KUKHAHLELA %d  -  KUPHUTSA %d/3
+KUCIMILE
+KANCANE
+NEMANDLA
+NOME NGUYIPHI
+INDZAWO
+X: Umoya
+A: Khahlela!
+Thinta imephu nome usebentise i-d-pad
+Khetsa indzawo: d-pad nome uthinte imephu
+KUTIJWAYETA  -  B: hambisa libhola

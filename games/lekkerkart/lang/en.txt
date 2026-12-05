@@ -1,0 +1,117 @@
+Pretoria Jacaranda Lane
+Joburg City Loop
+Durban Beachfront
+Soweto Night Ride
+Cape Town Coast Road
+Kruger Safari Trail
+Karoo Dust Road
+Drakensberg Pass
+Biltong Cup
+Boerewors Cup
+Sunday Drive
+Rush Hour
+Taxi Mode
+Easy and relaxed
+Faster karts, sharper rivals
+Full speed, no mercy!
+Bakkie
+Motorbike
+Taxi
+Hatchback
+Spinner
+Tractor
+Scooter
+Tuk-tuk
+Biltong Boost
+Triple Biltong
+Mielie
+Triple Mielie
+Hadeda
+Pothole
+Vuvuzela
+Protea Shield
+Baboon
+Load Shedding
+Cheetah Sprint
+Speed
+Acceleration
+Weight
+Handling
+Off-road
+LAP
+GO!
+LOAD SHEDDING!
+FINISH!
+OK
+FINAL LAP!
+START: pause
+Continue
+Restart race
+Quit
+PAUSED
+Rocket start! Lekker!
+Stalled! Eish!
+WRONG WAY!
+Splash! Swim, bru!
+Eina! Pothole!
+HA-HA-HADEDA!
+Mielie'd!
+Taxi! Watch out!
+Eish! Animals crossing!
+A baboon stole your item!
+Baboon got: %s
+Loading...
+A: choose   B: back
+Choose your driver
+Choose a track
+Best time
+Best lap
+Grand Prix
+Time Trial
+Free Race
+How to Play
+Records
+Choose a cup
+Race again
+Main menu
+Next track
+NEW RECORD!
+TIME TRIAL
+Time
+Race %d of 4
+Lekker! You won!
+Great drive!
+On the podium!
+Keep trying, bru!
+Standings
+Champion! Gold trophy!
+Silver trophy!
+Bronze trophy!
+No trophy this time
+Points: %d
+Trophies
+Best times
+Proudly South African
+3 laps. Be first!
+Blue sparks...
+Orange sparks!
+Lekker boxes
+Proudly South African items
+Potholes!
+Animals crossing
+10 8 6 5 4 3 2 1 points
+gas
+brake
+steer
+A = gas, B = brake
+D-pad left/right to steer
+Hold R and steer to drift
+Let go on orange sparks = BOOST
+Drive through boxes for items
+L or X to use. Hold DOWN to throw back
+Behind? You get better items!
+Cheetah Sprint drives for you
+Potholes, walls and animals slow you
+Load shedding = drive in the dark!
+4 races in a cup. Most points wins
+Top 3 = trophy. Lekker!

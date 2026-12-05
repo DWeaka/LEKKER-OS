@@ -1,0 +1,164 @@
+Tšhopo ya kwana
+Dijo tsa motshegare ka Matlhatso
+Letsatsi 1
+Letsatsi 2
+Letsatsi 3
+Letsatsi 4
+Letsatsi 5
+Wors le ditšhopo tsa lelwapa.\nKa iketlo!
+Braai ya lelwapa ka Sontaga
+Ntšha: mmidi o dikologwa gane mme\npitsa ya bogobe e tshwanetse go fudiwa!
+Mokete wa go lebelela rakabi
+Baemaledi ba batla disosatie!\nPula e ka tima molelo...
+Braai ya Labotlhano bosigo
+Dibraaibroodjie ka fa tlase ga dinaledi.\nMotlakase o a tingwa bosigo jono!
+Mokete wa Letsatsi la Ngwao
+Braai e kgolo go gaisa ya ngwaga!\nSepe fela se ka diragala.
+Mokgwa wa mokete
+Ga e fele
+Tswelela ka mokete nako\ne telele jaaka o kgona!
+Yoh, go monate!
+Jaanong re a bua!
+Go itekanetse, buti!
+Thipi ya ka bonako!
+Khombo x%d
+Dumela!
+Heyi bru!
+Eish, ke bolawa ke tlala!
+Itlhaganele, buti!
+A go butswitse?
+Nnyaa monna, tla!
+Mpa ya me e a lela!
+Eish! Ke ya gae!
+Go sa ntse go tala!
+Go šele! Naya ntšwa
+Boto e tletse!
+Go itekanetse!
+Go butswitse thata
+Ntšwa e e siameng!
+Dijo tsa ntšwa!
+Whoosh!
+Bogobe bo butswitse!
+Jakkals o tsere %s!
+wors
+seneke
+Jakkals o utswitse mo gerileng!
+Ga go sepe sa go utswa... *o a dupa*
+Eish, pula e a na!
+Boloka molelo oo o tuka!
+Pula e emile
+Sharp, re boela kwa braai!
+MOTLAKASE O TINGWA!
+Apaya ka lesedi la magala!
+Motlakase o boile!
+Go šele!
+Go notleletswe
+Nnyaa gompieno
+Gerile e tletse!
+Ga go dikgong
+MOKETE Lm%d
+LETSATSI %d
+Goga BOEREWORS go tswa mo tereing o e beye mo gerileng!
+Ke fa tlase fela go butswang. Fa bara ya fa tlase e nna GAUTA, E TOBETSE o e dikolose!
+Lekker! Jaanong apaya letlhakore le lengwe go fitlha le nna gauta...
+Matlhakore otlhe a gauta! E goge o e ise kwa botong ya GO TSHOLA.
+Sharp! Boloka molelo o le mogote: goga kgong mo magaleng kgotsa o sutlhe magala ka bonako.
+Oops, go šele! Go goge o go ise mo sejaneng sa ntšwa o leke gape.
+DIKOLOSA!
+GO BUTSWITSE
+FUDUA
+ema...
+Molelo o kwa tlase! Tsenya kgong / sutlha magala
+Go mogote thata!
+Tobetsa o e kgarameletse kwa ntle!
+MOKGWA WA MOKETE
+Maikaelelo: R%d
+Dipelo di le 3 - o ka itshoka lobaka lo lo kae?
+Legato %d!
+Baeng ba bantsi ba ba tshwerweng ke tlala ba a goroga
+Letsatsi le a phirima...
+Dumela mo mosong!
+Mabone a a tuka!
+Mokete o a tswelela
+Diodara tsa bofelo!
+Go setse metsotswana e le 20
+Nako e fedile!
+Braai e monate, mong!
+Mokete o fedile!
+Baeng ba boetse gae ba tshwerwe ke tlala!
+Tobetsa go simolola!
+E EMISITSWE
+Nama e a go emela, buti
+Tswelela
+Simolola gape
+Boela kwa tshimologong
+Tshameka
+Tsela ya go tshameka
+Dintlha tse di kwa godimo
+Tswa
+v1.0  -  Ka boikgantsho jwa Aforika Borwa
+KWA TLASE
+GO SIAME
+GO MOGOTE
+Naya baeng botlhe ba ba tshwerweng ke tlala
+pele ba felelwa ke bopelotelele
+Fenya maikaelelo a letsatsi
+Goga nama o e beye mo gerileng
+go tswa mo tereing kwa molemeng
+tsaya + baya
+Tala
+Gare
+GAUTA!
+Thata
+Šele
+Tobetsa o dikolose fa e le gauta
+Matlhakore otlhe a gauta = GO ITEKANETSE!
+dikolosa
+letlhakore 2
+letlhakore 1
+GO ITEKANETSE!
+Goga dijo tse di butswitseng go TSHOLA
+Go šele? Naya ntšwa
+Molelo o kwa tlase? Goga kgong
+kgotsa o sutlhe magala ka bonako
+kgong
+sutlha
+WHOOSH!
+sutlha sutlha sutlha!
+letlhakore 1 > 2 > 3 > 4
+Mmidi: dikolosa matlhakore otlhe a le 4
+Bogobe: sutlha pitsa go fudua
+fudua
+go a fudiwa...
+BOGOBE BO BUTSWITSE! Dikarolo di le 3
+Pula e tsidifatsa molelo
+apaya ka lesedi la magala
+Tobetsa ntšwa o e lelekise!
+E utswa nama ya gago!
+Mokgwa wa mokete
+Letsatsi %d
+DINTLHA TSE DI KWA GODIMO
+Beng ba braai ba le 5 ba ba kwa godimo
+Ga go na dintlha jaanong!
+Gotsa braai o tlhome ya gago.
+Morago
+Maikaelelo R%d   -   %d:%02d
+Bona naledi mo letsatsing le le fetileng!
+Ga go na tshupanako - mokete o a tswelela! Motshegare o fetoga bosigo, pula le go tingwa ga motlakase di a tla di a tsamaya. Latlhegelwa ke baeng ba le 3 mme mokete o a fela.
+Bula: bona naledi mo Letsatsing 3
+TLHOPHA BRAAI YA GAGO
+Letsatsi le le latelang
+Tshameka gape
+Menyu e kgolo
+Eish! Ga go a fitlhelwa...
+Letsatsi le weditswe!
+Mokete o tsere %d:%02d
+%s - maikaelelo R%d
+Baeng ba ba fepilweng: %d
+Dijo tse di itekanetseng: %d    Dithipi: R%d
+Baeng ba ba galefileng: %d
+DINTLHA TSE DINTŠHA TSA GODIMO!
+Ayoba! Braai e kgolo!
+Mong wa Braai! Sharp sharp!
+Leka gape, o a kgona!
+Ke jol e kgolo!

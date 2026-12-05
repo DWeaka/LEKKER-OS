@@ -1,0 +1,141 @@
+Blackout! Your phone torch lights the way, but it drains more battery.
+Load shedding in progress. Stay in the light, bru!
++%d SURVIVED!
+Hold thumbs!
+Charge everything!
+Light the candles!
+Eish, it's getting serious.
+Hayibo! Stage 6!
+Stage 7?! Sjoe...
+STAGE 8! Run, bru, RUN!
+PowerCo moves to Stage %d from now. %s
+Still Stage 8. PowerCo says 'sorry for the inconvenience'.
+Power goes off in 10 seconds! Charge up now-now.
++25 BOOF!
+Ag no!
+Pothole!
+GENERATOR!
+INVERTER!
+CANDLE!
+SOLAR!
+Generator! Unstoppable + magnet. Vroom vroom!
+Inverter! Your battery won't drain for a bit.
+Candle! Bigger light circle in the dark.
+Solar panel! Charging you up as you run.
+Power-up
+Battery
+20% battery remaining. Grab power banks & batteries!
+10%! Your phone is about to die, bru!
+Tip
+Tap JUMP (or press A, B or Up) to hop over the bin!
+JUMP!
+Tap JUMP again while in the air for a DOUBLE JUMP. Grab the high coin!
+DOUBLE JUMP!
+Hold SLIDE (or press Down) to duck under the boom gate!
+SLIDE!
+Pasop! Loose dog! Dogs run at you - jump early.
+Potholes everywhere! One bump and it's game over.
++35% CHARGED!
+Charge point
+Topped up at the spaza! +35% battery and +250 points.
+CHARGE POINT ahead! Run past it before the power goes off for +35%.
+STAGE %d
+LOW BATTERY!
+LIGHTS OUT IN
+POWER BACK IN %d
+STAGE %d!
+NEXT OUTAGE IN
+POWER BACK IN
+POWER OFF!
+POWER BACK!
+STAGE
+INVERTER
+TORCH ON
+BATTERY
+SCORE 
+SCORE
+CHARGE POINT: %d m
+Make it!
+Too far...
+Torch on - battery drains faster!
+Charged up! Sharp sharp.
+Keep running, champ!
+Resume
+Restart
+Quit to title
+PAUSED
+Even the runner needs a breather.
+Shedule is paused
+Eish! Phone's dead!
+Eish! Game over!
+Game over
+GAME OVER!
+Eish, one bump and it's over!
+Battery empty
+Stage 1 load shedding today. Get home before your phone dies!
+Stage 1 load shedding starts soon. Run, bru!
+Howzit!
+Keep your phone alive!
+Tap JUMP or press A
+Hold SLIDE or press Down
+Power cut? Stay in the light
+Grab glowing power-ups
+Reach the charge spaza!
+0% battery = game over
+Tap again in the air: double jump
+Duck under booms & cables
+Stages 1 to 8 get faster
+Each one saves your run
+One bump = game over!
+Hit anything = game over!
+Torch on = battery drains faster
+Genny
+Inverter
+Candle
+Solar
+Smash!
+No drain
+Big light
+Charge
+Score = metres + Rands + bonuses
+HIGH SCORES
+No scores yet!
+Go run before the power goes, bru.
+%dm  St.%d
+Your stats
+Best distance: %d m
+Highest stage survived: %d
+Runs: %d
+Scores are saved to SD.
+(No SD card: scores not saved)
+Back
+TOP 5 SCORE!
+Enter your initials
+Survived Stage 8! Absolute legend!
+Survived Stage %d!
+Charge-point champion (%dx)!
+Not a scratch!
+Rich! R%d in your pocket
+Power-up collector!
+Ran through %d blackout%s
+s
+Eish, the phone died early. Again!
+Run again
+Title
+NEW HIGH SCORE!
+PHONE DIED!
+Distance  %d m
+Rands  R%d
+Reached  Stage %d
+Best  %d m
+Run summary
+Charge points: %d   Hits: %d
+Power-ups: %d   Blackouts: %d
+Play
+How to Play
+High Scores
+Exit
+BEST %d
+now
+JUMP
+SLIDE

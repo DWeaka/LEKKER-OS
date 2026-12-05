@@ -1,0 +1,164 @@
+Xitshopo xa xinyimpfana
+Swakudya swa ninhlikanhi hi Mugqivela
+Siku 1
+Siku 2
+Siku 3
+Siku 4
+Siku 5
+Wors ni switshopo swa ndyangu.\nHi ku olova!
+Braai ya ndyangu hi Sonto
+Swintshwa: mavele ma hundzuluxiwa kamune naswona\nmbita ya vuswa yi fanele ku kandziwa!
+Nkhuvo wo languta rhagubi
+Vaseketeri va lava tisosatie!\nMpfula yi nga tima ndzilo...
+Braai ya Ravuntlhanu nivusiku
+Tibraaibroodjie ehansi ka tinyeleti.\nGezi ri timiwa vusiku byebya!
+Nkhuvo wa Siku ra Ndzhaka
+Braai leyikulu swinene ya lembe!\nXin'wana na xin'wana xi nga humelela.
+Fambiselo ra nkhuvo
+A yi heli
+Yisa nkhuvo emahlweni nkarhi\nwo leha hilaha u kotaka hakona!
+Yoh, swa nandziha!
+Sweswi hi a vulavula!
+Swi hetisekile, buti!
+Xithipi xa hatlisa!
+Khombo x%d
+Avuxeni!
+Heyi bru!
+Eish, ndzi fa hi ndlala!
+Hatlisa, buti!
+Xana swi vupfile?
+Ag wanuna, tana!
+Khwiri ra mina ra rila!
+Eish! Ndzi ya ekaya!
+Swa ha tsakama!
+Swi tshwile! Nyika mbyana
+Bodo ri tele!
+Swi hetisekile!
+Swi vupfe ngopfu
+Mbyana leyinene!
+Swakudya swa mbyana!
+Whoosh!
+Vuswa byi vupfile!
+Jakkals u teke %s!
+wors
+xinekhi
+Jakkals u yive egirilini!
+Ku hava xo yiva... *wa nun'hwela*
+Eish, mpfula ya na!
+Hlayisa ndzilo wolowo wu pfurha!
+Mpfula yi yimile
+Sharp, hi tlhelela eka braai!
+GEZI RI TIMIWILE!
+Sweka hi ku vonakala ka makala!
+Gezi ri vuyile!
+Swi tshwile!
+Swi lotlelwe
+E-e namuntlha
+Girili ri tele!
+Ku hava tihunyi
+NKHUVO Ms%d
+SIKU %d
+Koka BOEREWORS ku suka eka threyi u yi veka egirilini!
+Ku vupfa ehansi ntsena. Loko bara ya le hansi yi va NSUKU, YI THINTE u yi hundzuluxa!
+Lekker! Sweswi sweka tlhelo rin'wana ku fikela ri va nsuku...
+Matlhelo hinkwawo i nsuku! Yi koke u yi yisa eka bodo ro PHAMELA.
+Sharp! Hlayisa ndzilo wu hisa: koka ntsandza eka makala kumbe u kwecha makala hi ku hatlisa.
+Oops, swi tshwile! Swi koke u swi yisa eka ndzhelo wa mbyana u ringeta nakambe.
+HUNDZULUXA!
+SWI VUPFILE
+KANDZA
+yima...
+Ndzilo wu le hansi! Engetela ntsandza / kwecha makala
+Swa hisa ngopfu!
+Thinta u yi hlongola!
+FAMBISELO RA NKHUVO
+Xikongomelo: R%d
+Timbilu ta 3 - u nga tiyisela nkarhi wo tani hi kwihi?
+Xiyimo %d!
+Vaendzi vo tala lava nga ni ndlala va fika
+Dyambu ri pela...
+Avuxeni!
+Mavoni ya vonakala!
+Nkhuvo wa ya emahlweni
+Tioda to hetelela!
+Ku sale tisekoni ta 20
+Nkarhi wu herile!
+Braai yo nandziha, n'wini!
+Nkhuvo wu herile!
+Vaendzi va tlhelele ekaya na va ri ni ndlala!
+Thinta ku sungula!
+YIMISIWILE
+Nyama ya ku rindza, buti
+Yisa emahlweni
+Sungula nakambe
+Tlhelela eku sunguleni
+Tlanga
+Ndlela yo tlanga
+Tinhlayo ta le henhla
+Huma
+v1.0  -  Hi ku tinyungubyisa ka Afrika Dzonga
+EHANSI
+SWI LULAMILE
+SWA HISA
+Phamela vaendzi hinkwavo lava nga ni ndlala
+va nga si hela hi mbilu yo leha
+Hlula xikongomelo xa siku
+Koka nyama u yi veka egirilini
+ku suka eka threyi exineneni xa ximatsi
+teka + veka
+Tsakama
+Exikarhi
+NSUKU!
+Ngopfu
+Tshwile
+Thinta u hundzuluxa loko swi ri nsuku
+Matlhelo hinkwawo nsuku = SWI HETISEKILE!
+hundzuluxa
+tlhelo 2
+tlhelo 1
+SWI HETISEKILE!
+Koka swakudya leswi vupfeke u swi yisa eKU PHAMELA
+Swi tshwile? Nyika mbyana
+Ndzilo wu le hansi? Koka ntsandza
+kumbe u kwecha makala hi ku hatlisa
+ntsandza
+kwecha
+WHOOSH!
+kwecha kwecha kwecha!
+tlhelo 1 > 2 > 3 > 4
+Mavele: hundzuluxa matlhelo hinkwawo ya 4
+Vuswa: kwecha mbita ku kandza
+kandza
+swa kandziwa...
+VUSWA BYI VUPFILE! Swiphemu swa 3
+Mpfula yi titimeta ndzilo
+sweka hi ku vonakala ka makala
+Thinta mbyana u yi hlongola!
+Yi yiva nyama ya wena!
+Fambiselo ra nkhuvo
+Siku %d
+TINHLAYO TA LE HENHLA
+Tinhenha ta braai ta 5 ta le henhla
+Ka ha ri hava tinhlayo!
+Hlanganisa braai u veka ya wena.
+Endzhaku
+Xikongomelo R%d   -   %d:%02d
+Kuma nyeleti eka siku leri hundzeke!
+Ku hava wachi - nkhuvo wa ya emahlweni! Nhlikanhi yi va vusiku, mpfula ni ku timiwa ka gezi swa ta swi famba. Lahlekeriwa hi vaendzi va 3 kutani nkhuvo wu hela.
+Pfula: kuma nyeleti eka Siku 3
+HLAWULA BRAAI YA WENA
+Siku leri landzelaka
+Tlanga nakambe
+Menyu leyikulu
+Eish! A swi si fika...
+Siku ri herile!
+Nkhuvo wu teke %d:%02d
+%s - xikongomelo R%d
+Vaendzi lava phameriweke: %d
+Swakudya leswi hetisekeke: %d    Swithipi: R%d
+Vaendzi lava hlundzukeke: %d
+TINHLAYO LETINTSHWA TA LE HENHLA!
+Ayoba! Braai leyikulu!
+Nhenha ya Braai! Sharp sharp!
+Ringeta nakambe, wa swi kota!
+I jol leyikulu!

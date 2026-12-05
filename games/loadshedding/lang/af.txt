@@ -1,0 +1,141 @@
+Donker! Jou foon se flits wys die pad, maar dit maak die battery vinniger pap.
+Beurtkrag is aan die gang. Bly in die lig, bru!
++%d OORLEEF!
+Hou duim vas!
+Laai alles!
+Steek die kerse aan!
+Eish, dit raak ernstig.
+Hayibo! Stadium 6!
+Stadium 7?! Sjoe...
+STADIUM 8! Hardloop, bru, HARDLOOP!
+PowerCo skuif nou na Stadium %d. %s
+Steeds Stadium 8. PowerCo sê 'jammer vir die ongerief'.
+Krag gaan oor 10 sekondes af! Laai gou-gou.
++25 BOEF!
+Ag nee!
+Slaggat!
+KRAGOPWEKKER!
+OMSETTER!
+KERS!
+SONKRAG!
+Kragopwekker! Onstuitbaar + magneet. Vroem vroem!
+Omsetter! Jou battery loop 'n rukkie nie pap nie.
+Kers! Groter ligkring in die donker.
+Sonpaneel! Laai jou op terwyl jy hardloop.
+Krag-bonus
+Battery
+20% battery oor. Gryp kragbanke & batterye!
+10%! Jou foon gaan nou-nou dood, bru!
+Wenk
+Tik SPRING (of druk A, B of Op) om oor die blik te spring!
+SPRING!
+Tik weer SPRING in die lug vir 'n DUBBELSPRONG. Gryp die hoë muntstuk!
+DUBBELSPRONG!
+Hou GLY (of druk Af) om onder die valhek deur te koes!
+GLY!
+Pasop! Los hond! Honde hardloop na jou - spring vroeg.
+Slaggate oral! Een stamp en dis klaar met jou.
++35% GELAAI!
+Laaipunt
+Opgelaai by die spaza! +35% battery en +250 punte.
+LAAIPUNT voor! Hardloop verby voor die krag afgaan vir +35%.
+STADIUM %d
+PAP BATTERY!
+LIGTE AF OOR
+KRAG TERUG OOR %d
+STADIUM %d!
+VOLGENDE ONDERBREKING
+KRAG TERUG OOR
+KRAG AF!
+KRAG TERUG!
+STADIUM
+OMSETTER
+FLITS AAN
+BATTERY
+TELLING 
+TELLING
+LAAIPUNT: %d m
+Haal dit!
+Te ver...
+Flits aan - battery loop vinniger pap!
+Opgelaai! Sharp sharp.
+Hou aan hardloop, kampioen!
+Gaan voort
+Begin oor
+Terug na begin
+POUSE
+Selfs die hardloper het 'n blaaskans nodig.
+Shedule is gepouseer
+Eish! Die foon is dood!
+Eish! Speletjie verby!
+Speletjie verby
+SPELETJIE VERBY!
+Eish, een stamp en dis verby!
+Battery pap
+Stadium 1-beurtkrag vandag. Kom by die huis voor jou foon doodgaan!
+Stadium 1-beurtkrag begin binnekort. Hardloop, bru!
+Hoesit!
+Hou jou foon aan die lewe!
+Tik SPRING of druk A
+Hou GLY of druk Af
+Krag af? Bly in die lig
+Gryp gloeiende krag-bonusse
+Kom by die laai-spaza!
+0% battery = speletjie verby
+Tik weer in die lug: dubbelsprong
+Koes onder hekke & kabels
+Stadiums 1 tot 8 word vinniger
+Elkeen red jou lopie
+Een stamp = speletjie verby!
+Tref enigiets = speletjie verby!
+Flits aan = battery loop vinniger pap
+Genny
+Omsetter
+Kers
+Sonkrag
+Breek!
+Geen verlies
+Groot lig
+Laai
+Telling = meter + Rande + bonusse
+HOOGSTE TELLINGS
+Nog geen tellings nie!
+Gaan hardloop voor die krag afgaan, bru.
+%dm  St.%d
+Jou statistiek
+Beste afstand: %d m
+Hoogste stadium oorleef: %d
+Lopies: %d
+Tellings word op SD gestoor.
+(Geen SD-kaart: tellings nie gestoor nie)
+Terug
+TOP 5-TELLING!
+Tik jou voorletters in
+Stadium 8 oorleef! Absolute legende!
+Stadium %d oorleef!
+Laaipunt-kampioen (%dx)!
+Nie 'n skrapie nie!
+Ryk! R%d in jou sak
+Krag-bonus-versamelaar!
+Deur %d onderbreking%s gehardloop
+s
+Eish, die foon is vroeg dood. Weer!
+Hardloop weer
+Begin
+NUWE REKORD!
+FOON IS DOOD!
+Afstand  %d m
+Rande  R%d
+Bereik  Stadium %d
+Beste  %d m
+Opsomming
+Laaipunte: %d   Stampe: %d
+Krag-bonusse: %d   Onderbrekings: %d
+Speel
+Hoe om te speel
+Hoogste tellings
+Verlaat
+BESTE %d
+nou
+SPRING
+GLY

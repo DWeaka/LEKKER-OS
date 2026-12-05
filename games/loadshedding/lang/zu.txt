@@ -1,0 +1,141 @@
+Kumnyama! Ithoshi yefoni yakho ikhanyisa indlela, kodwa iqeda ibhethri ngokushesha.
+Ugesi ucishiwe manje. Hlala ekukhanyeni, bru!
++%d USINDILE!
+Bamba izithupha!
+Shaja yonke into!
+Basa amakhandlela!
+Eish, sekuba nzima.
+Hayibo! Isigaba 6!
+Isigaba 7?! Sjoe...
+ISIGABA 8! Gijima, bru, GIJIMA!
+I-PowerCo iya esiGabeni %d kusukela manje. %s
+Kusesigabeni 8. I-PowerCo ithi 'siyaxolisa ngokuphazamisa'.
+Ugesi uzocima emizuzwaneni eyi-10! Shaja manje-manje.
++25 BOOF!
+Hhayi bo!
+Umgodi!
+IJENERETHA!
+I-INVERTER!
+IKHANDLELA!
+ILANGA!
+Ijenereytha! Akumiseki + uzibuthe. Vroom vroom!
+I-inverter! Ibhethri lakho ngeke liphele isikhashana.
+Ikhandlela! Indilinga yokukhanya enkulu ebumnyameni.
+Iphaneli yelanga! Ikushaja njengoba ugijima.
+Amandla engeziwe
+Ibhethri
+Ibhethri lisele ku-20%. Thatha ama-power bank namabhethri!
+10%! Ifoni yakho isizofa, bru!
+Ithiphu
+Thepha GXUMA (noma ucindezele u-A, B noma Phezulu) weqe umgqomo!
+GXUMA!
+Thepha GXUMA futhi usemoyeni ukuze UGXUME KABILI. Thatha uhlamvu oluphezulu!
+GXUMA KABILI!
+Bamba SHELELA (noma ucindezele Phansi) ugobe ngaphansi kwesango!
+SHELELA!
+Qaphela! Inja ekhululekile! Izinja zigijimela kuwe - gxuma kusenesikhathi.
+Imigodi yonke indawo! Ukushayisa okukodwa umdlalo uphelile.
++35% KUSHAJIWE!
+Indawo yokushaja
+Ushaje esitolo! Ibhethri +35% kanye namaphuzu angu-250.
+INDAWO YOKUSHAJA phambili! Idlule ngaphambi kokuba ugesi ucime uthole +35%.
+ISIGABA %d
+IBHETHRI LIPHANSI!
+UGESI UCIMA EMVA KWA
+UGESI UBUYA EMVA KWA %d
+ISIGABA %d!
+UKUCISHWA OKULANDELAYO
+UGESI UBUYA EMVA KWA
+UGESI UCIMILE!
+UGESI UBUYILE!
+ISIGABA
+I-INVERTER
+ITHOSHI ILAYITIWE
+IBHETHRI
+AMAPHUZU
+AMAPHUZU
+INDAWO YOKUSHAJA: %d m
+Uzofika!
+Kude kakhulu...
+Ithoshi ilayitiwe - ibhethri liphela ngokushesha!
+Ushajiwe! Sharp sharp.
+Qhubeka ugijima, mpetha!
+Qhubeka
+Qala kabusha
+Buyela ekuqaleni
+KUMISIWE
+Ngisho nomgijimi udinga ukuphumula.
+I-Shedule imisiwe
+Eish! Ifoni ifile!
+Eish! Umdlalo uphelile!
+Umdlalo uphelile
+UMDLALO UPHELILE!
+Eish, ukushayisa okukodwa kwaphela!
+Ibhethri liphelile
+Ukucishwa kukagesi kwesiGaba 1 namuhla. Fika ekhaya ngaphambi kokuba ifoni yakho ife!
+Ukucishwa kukagesi kwesiGaba 1 kuqala maduze. Gijima, bru!
+Sawubona!
+Gcina ifoni yakho iphila!
+Thepha GXUMA noma ucindezele u-A
+Bamba SHELELA noma ucindezele Phansi
+Ugesi ucimile? Hlala ekukhanyeni
+Thatha amandla engeziwe akhanyayo
+Fika esitolo sokushaja!
+Ibhethri 0% = umdlalo uphelile
+Thepha futhi usemoyeni: gxuma kabili
+Goba ngaphansi kwamasango nezintambo
+Izigaba 1 kuya ku-8 ziyashesha
+Ngamunye usindisa ukugijima kwakho
+Ukushayisa okukodwa = umdlalo uphelile!
+Shayisa noma yini = umdlalo uphelile!
+Ithoshi ilayitiwe = ibhethri liphela ngokushesha
+Ijeni
+I-inverter
+Ikhandlela
+Ilanga
+Phihliza!
+Akupheli
+Ukukhanya
+Shaja
+Amaphuzu = amamitha + amaRandi + amabhonasi
+AMAPHUZU APHEZULU
+Awekho amaphuzu okwamanje!
+Hamba ugijime ngaphambi kokuba ugesi ucime, bru.
+%dm  Isg.%d
+Izibalo zakho
+Ibanga elihle: %d m
+Isigaba esiphezulu osinde kuso: %d
+Ukugijima: %d
+Amaphuzu agcinwa ku-SD.
+(Alikho ikhadi le-SD: amaphuzu awagcinwa)
+Emuva
+AMAPHUZU ABA-5 ABAPHEZULU!
+Faka izinhlamvu zakho zokuqala
+Usinde esiGabeni 8! Uyinganekwane!
+Usinde esiGabeni %d!
+Ompetha wendawo yokushaja (%dx)!
+Akukho nomdwebo!
+Ucebile! R%d ephaketheni lakho
+Umqoqi wamandla engeziwe!
+Ugijime ebumnyameni obungu-%d
+=
+Eish, ifoni ife kusenesikhathi. Futhi!
+Gijima futhi
+Ekuqaleni
+AMAPHUZU AMASHA APHEZULU!
+IFONI IFILE!
+Ibanga  %d m
+AmaRandi  R%d
+Ufinyelele  esiGabeni %d
+Okuhle  %d m
+Isifinyezo sokugijima
+Izindawo zokushaja: %d   Ukushayisa: %d
+Amandla engeziwe: %d   Ubumnyama: %d
+Dlala
+Indlela yokudlala
+Amaphuzu aphezulu
+Phuma
+OKUHLE %d
+manje
+GXUMA
+SHELELA

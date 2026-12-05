@@ -1,0 +1,110 @@
+Hoesit drywer! LINKS/REGS verander bane, OP = vinniger, AF = rem.
+Passasiers wys HANDTEKENS. Laai net dié op wat by jou ROETE-bord pas!
+Trek in die RANDSTEEN-BAAN langs hulle in en hou AF om stadig te ry.
+SHORT LEFT! Gaan na die LINKERBAAN, ry stadig en druk X / AFLAAI.
+Rooi robot! Stop VOOR die wit streep of jy kry 'n boete.
+Toet met A (of tik TOETER) om passasiers en diere aan te jaag!
+Slaggat! Tref dit vinnig en die taxi kry 'n duik. Eish!
+GEDUIK! %d/3
+TOET TOET!
+KOMBO x%d
+EISH! VERKEERDE ROETE
+VOL TAXI! +R50
+Nog nie - ná die robot!
+Niemand wil uit nie, drywer
+Trek in die LINKERBAAN in!
+Ry eers stadiger!
++R%d SHARP SHARP!
+OGGENDSPITS
+ROOI ROBOT! BOETE -R50
+Hier! Ná die robot!
+Eish, hy's vol!
+HAYIBO! PASOP!
+EISH! TEENSTANDER-TAXI!
+EISH! BAKKIE!
+EISH! BOTSING!
+EISH! KRUISVERKEER!
+EISH! SLAGGAT!
+Eina! My rug!
+EISH! PADWERKE!
+EISH! PASOP VIR DIE BOK!
+EISH! PASOP VIR DIE KOEI!
+Short left!
+Ná die robot!
+EISH! MY HALTE!
+MIDDAG
+AANDSPITS
+SKOF VERBY! 20:00
+NUWE ROETE: %s
+X = AFLAAI
+SHARP! RY!
+SITPLEKKE %d/15
+KAR
+SHORT LEFT!
+POUSE
+Vat 'n blaaskans, drywer
+Gaan voort
+Begin oor
+Terug na begin
+Terug
+TAXI-HANDTEKENS
+wys op
+wys af
+draai
+Jou ROETE-
+bord wys:
+RY STADIG
+langs hulle!
+druk X
+STOP by rooi robotte!
+TARIEF
+Bestuur die taxi, verdien Rande
+Die skof eindig om 20:00
+bane / spoed
+pouse
+D-pad links/regs: verander baan
+OP = vinniger, AF = rem
+jou ROETE
+passasier
+PAS! Laai op
+Laai passende handtekens op
+Kyk na jou ROETE-bord
+ry stadig
+TOET!
+Randsteenbaan, ry dan stadig
+Toet met A om hulle te roep
+\"Short left!\"  Trek links af
+Druk X of tik AFLAAI
+Rooi = STOP
+of betaal 'n R50-boete
+3 duike = KLAAR
+Stop by rooi robotte!
+Ontwyk slaggate, karre, bokke
+HOOGSTE TELLINGS
+Nog geen tellings nie!
+Gaan verdien 'n paar Rand, drywer.
+TOP DRYWERS
+Lekker Lines Eregalery
+JOU NAAM, DRYWER?
+D-pad + A, of tik
+SKOF VERBY!
+Eish, drie duike. Terug na die staanplek.
+Lekker gery! Klok uit om 20:00.
+NUWE REKORD!
+VANDAG SE INKOMSTE
+Tariewe & fooitjies
+Reputasie-bonus (%d sterre)
+Volle skof-bonus
+TOTAAL
+Passasiers %d   Afgelaai %d   Vol taxi's %d
+Beste kombo x%d   Boetes %d   Botsings %d
+Ry weer
+Begin
+A: gaan voort
+Speel
+Hoe om te speel
+Hoogste tellings
+Verlaat
+BESTE: %s (%s)
+Hoesit! Reg om te ry?
+Lekker Studios - Trots Suid-Afrikaans

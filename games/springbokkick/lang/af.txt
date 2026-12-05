@@ -1,0 +1,186 @@
+Lekker Studios  -  Trots Suid-Afrikaans
+DOEL!
+Wêreldbeker-eindstryd
+Skop-uitdaging
+Oefen
+5 skoppe. Die laaste een wen alles.
+Eindeloos. 3 mis en jy's uit.
+Kies enige plek, enige wind.
+Die laaste 20 minute teen die All Blacks. Vyf skoppe van al moeiliker plekke - die laaste een met die horlosie in die rooi!
+Hou aan oorskop terwyl die skoppe langer, wyer en winderiger word. Reekse tel tot x5. Drie keer mis = uit.
+Vrye oefening. Raak die kaart of gebruik die d-pad om die bal te plaas, kies die wind met X, skop heeldag.
+Trofeë gewen: %d
+Beste telling: %d
+Langste doel nog: %dm
+KIES JOU WEDSTRYD
+Terug
+Tussen die pale
+3 PUNTE!
+SKOP!
+Swiep OP deur die bal
+Langer swiep = meer krag
+mik
+hou...
+los!
+D-pad mik, hou A vir krag
+Los A om te skop!
+mik hier
+Die wind stoot die bal
+Mik IN die wind in!
+Oor die lat = DOEL
+Teen die paal? 50/50!
+START = pouse
+Skop oor die dwarslat
+en tussen die pale deur
+5 skoppe om die beker te wen
+Eindeloos - 3 mis is uit
+Enige plek, enige wind
+Drie maniere om te speel
+EREGALERY
+Wêreldbeker nog nie gewen nie
+Wêreldbekers gewen: %d
+Eindstryde gespeel: %d
+Beste reeks: %d   Langste doel: %dm
+SKOP-UITDAGING - TOP 5
+Nog geen tellings nie!
+Gaan uit daar en begin skop, bru.
+%d doel%s
+e
+HOESIT, SKOPPER!
+Speel
+Hoe om te speel
+Hoogste tellings
+Verlaat
+Ayoba! Reg tussen die pale!
+Lekker! Daar gaan hy oor!
+Sharp sharp! Reguit en raak!
+Wat 'n skop! Die skare gaan mal!
+Reg deur die middel, bru!
+Hoesit! Dis 'n pragtige een!
+Pure klas van die skopstaander!
+Bam! Reg oor die swart kolletjie!
+Oe, teen die paal... en IN!
+Doink! Hy glip oor! Gelukkig!
+Teen die paal en deur - jislaaik!
+Soen die dwarslat... en oor!
+Teen die lat en OOR! Sjoe!
+Oe, teen die paal!
+Doink! Eish, so naby!
+Tref die paal! Ag nee!
+Teen die dwarslat! Nie goed nie.
+Klap die lat en bons terug. Eish!
+Eish, wyd links.
+Links getrek, sies tog.
+Weggehaak na links. Nee!
+Eish, wyd regs.
+Regs gedruk, ag nee.
+Dryf wyd regs. Sies tog, man.
+Eish, hy het te kort geval!
+Nie genoeg krag nie, bru.
+Die bene was nie lank genoeg nie.
+Onder die dwarslat! Nie goed nie.
+Te laag - onder die lat!
+Die hele land hou sy asem op...
+Stilte in die stadion...
+Hy kyk op na die pale...
+Rustig nou, mooi so...
+Diep asem... die roetine...
+TELLING
+REEKS %d  x%d
+OEFEN
+HOEK %d
+POUSE
+Blaas die fluitjie, ref!
+START / B: terug na die spel
+Gaan voort
+Begin oor
+Terug na begin
+KRAG
+DRAAI
+Swiep OP deur die bal  -  of hou A
+MIK %s%d.%d
+HARD!
+Swiep OP
+om te skop!
+Swiep verder OP!
+Swiep DEUR die bal!
+WIND
+HOOG
+A: skop weer   B: skuif plek
+A / tik: gaan voort
+MIS
+Drukskop: oorgeskop!
+Mis onder druk...
++%d punte vir die Bokke!
+Geen punte nie. Eish.
++%d (x%d)  Middel-in +50!
++%d (x%d)  Gelukkige bons +100
++%d punte  (x%d)
+Derde mis - daar's die toeter!
+Mis %d van 3
+%d uit %d in oefening
+Hy het daai een behoorlik geslaan!
+EINDTELLING
+Ayoba! Koning van die skopstaander!
+Top 5! Jy is #%d
+Lekker geskop, bru!
+Nie 'n top-5 telling nie
+Eish. Terug na die oefenveld!
+NUWE REKORD!
+EINDFLUITJIE
+Doele: %d
+Beste reeks: %d
+Langste doel: %dm
+Speel weer
+Terug na begin
+EINDFLUITJIE - WÊRELDBEKER-EINDSTRYD
+Gewen met skielike-dood-skoppe!
+Skoppe oor: %d van %d
+WÊRELDKAMPIOENE!
+Die Lekker Bokke wen die Wêreldbeker!
+Mzansi dans in die strate!
+SO NABY...
+Die All Blacks wen die Wêreldbeker
+Kop op, bru. Daar is altyd volgende keer.
+Probeer weer
+SKOP 1/5: DOELSKOP - 2 PTE
+SKOP 2/5: STRAFSKOP - 3 PTE
+SKOP 3/5: WYE DOELSKOP - 2
+SKOP 4/5: STRAFSKOP - 3 PTE
+SKOP 5/5: STRAFSKOP OM TE WEN!
+60'  DRIE BOKKE!
+Die vleuel duik oor in die hoek! Bokke 15, All Blacks 20. Skop nou die ekstra punte...
+64'  ALL BLACKS STRAFSKOP
+Die All Blacks skop 'n strafskop oor. Eish, hulle rek die voorsprong.
+70'  ALL BLACKS DRIE
+Die All Blacks druk onder die pale en skop oor. Sewe punte. Jislaaik!
+72'  DRIE BOKKE!
+Ayoba! Die Bokke slaan terug met 'n drie heel buite. 'n Moeilike doelskop kom...
+79'  ALL BLACKS HOU VAS
+Die All Blacks hou die bal deur die fases... die horlosie tik af. Eish.
+79'  SKEPSKOP?
+Die All Blacks probeer 'n skepskop... dis WYD! Sjoe! Die ref gee die Bokke 'n strafskop...
+Die Bokke se tyd het opgeraak.
+Gelykop! Skop hierdie een en wen die Wêreldbeker!
+2 agter - hierdie skop wen die Beker!
+3 agter - skop dit vir skielike dood!
+Die All Blacks hou vas en wen.
+SKIELIKE DOOD - RONDTE %d
+Gelykop met die eindfluitjie! Skielike-dood-skopkompetisie, rondte %d. Skop oor en hoop die All Blacks mis!
+SKIELIKE DOOD
+Die All Blacks se skopper stap nader... %s
+en hy's OOR.
+en hy MIS! Eish vir hulle!
+ALL BLACKS SE SKOP
+Die All Blacks wen die skielike-dood-skopkompetisie.
+SKOP %d  -  MIS %d/3
+AF
+LIG
+STERK
+LUKRAAK
+PLEK
+X: Wind
+A: Skop!
+Raak die kaart of gebruik die d-pad
+Kies 'n plek: d-pad of raak die kaart
+OEFEN  -  B: skuif die bal

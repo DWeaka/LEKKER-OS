@@ -1,0 +1,164 @@
+Tjhopo ya konyana
+Dijo tsa motshehare ka Moqebelo
+Letsatsi 1
+Letsatsi 2
+Letsatsi 3
+Letsatsi 4
+Letsatsi 5
+Wors le ditjhopo tsa lelapa.\nButle butle!
+Braai ya lelapa ka Sontaha
+Ntjha: poone e fetolwa hane mme\npitsa ya papa e tlameha ho fuduwa!
+Mokete wa ho shebella rakbi
+Batshehetsi ba batla disosatie!\nPula e ka tima mollo...
+Braai ya Labohlano bosiu
+Dibraaibroodjie tlasa dinaledi.\nMotlakase o a timwa bosiung bona!
+Mokete wa Letsatsi la Bohlokwa
+Braai e kgolo ka ho fetisisa selemong!\nEng kapa eng e ka etsahala.
+Mokgwa wa mokete
+Ha e fele
+Tswela pele ka mokete nako\ne telele kamoo o ka kgonang!
+Yoh, ho monate!
+Jwale re a bua!
+Ho phethahetse, buti!
+Thipi e potlakileng!
+Khombo x%d
+Dumela!
+Heyi bru!
+Eish, ke bolawa ke tlala!
+Potlaka, buti!
+Na ho butswitse?
+Tjhe monna, tloo!
+Mpa ya ka e a lla!
+Eish! Ke ya hae!
+Ho sa ntse ho le tala!
+Ho tjhele! Fa ntja
+Boto e tletse!
+Ho phethahetse!
+Ho butswitse haholo
+Ntja e ntle!
+Dijo tsa ntja!
+Whoosh!
+Papa e butswitse!
+Jakkals o nkile %s!
+wors
+seneke
+Jakkals o utsweditse grileng!
+Ha ho letho la ho utswa... *o a fofonela*
+Eish, pula e a na!
+Boloka mollo oo o tuka!
+Pula e emile
+Sharp, re kgutlela braai!
+MOTLAKASE O TIMILWE!
+Pheha ka lesedi la mashala!
+Motlakase o kgutlile!
+Ho tjhele!
+Ho notletswe
+Tjhe kajeno
+Grile e tletse!
+Ha ho patsi
+MOKETE Mt%d
+LETSATSI %d
+Hula BOEREWORS ho tswa tereing o e behe grileng!
+Ke ka tlase feela ho butswang. Ha bara e ka tlase e eba GAUTA, E TOBETSE o e fetole!
+Lekker! Jwale pheha lehlakore le leng ho fihlela le eba gauta...
+Mahlakore ka bobedi a gauta! E hule o e ise botong ya HO FEPA.
+Sharp! Boloka mollo o tjhesa: hula kutu mashaleng kapa o hohle mashala ka potlako.
+Oops, ho tjhele! Ho hule o ho ise sekotlolong sa ntja o leke hape.
+FETOLA!
+HO BUTSWITSE
+FUDUA
+ema...
+Mollo o tlase! Kenya kutu / hohla mashala
+Ho tjhesa haholo!
+Tobetsa o e lelekise!
+MOKGWA WA MOKETE
+Sepheo: R%d
+Dipelo tse 3 - o ka mamella nako e kae?
+Boemo %d!
+Baeti ba bangata ba lapileng ba a fihla
+Letsatsi le a dikela...
+Dumela hoseng!
+Mabone a a tuka!
+Mokete o a tswela pele
+Diodara tsa ho qetela!
+Ho sala metsotswana e 20
+Nako e fedile!
+Braai e monate, monga!
+Mokete o fedile!
+Baeti ba kgutletse hae ba lapile!
+Tobetsa ho qala!
+E EMISITSWE
+Nama e a o emela, buti
+Tswela pele
+Qala hape
+Kgutlela qalong
+Bapala
+Mokgwa wa ho bapala
+Dintlha tse phahameng
+Tswa
+v1.0  -  Ka boikgohomoso ba Afrika Borwa
+TLASE
+HO LOKILE
+HO TJHESA
+Fepa baeti bohle ba lapileng
+pele ba fellwa ke mamello
+Hlola sepheo sa letsatsi
+Hula nama o e behe grileng
+ho tswa tereing ka ho le letshehadi
+nka + beha
+Tala
+Bohareng
+GAUTA!
+Haholo
+Tjhele
+Tobetsa o fetole ha e le gauta
+Mahlakore ka bobedi a gauta = HO PHETHAHETSE!
+fetola
+lehlakore 2
+lehlakore 1
+HO PHETHAHETSE!
+Hula dijo tse butswitseng ho HO FEPA
+Ho tjhele? Fa ntja
+Mollo o tlase? Hula kutu
+kapa o hohle mashala ka potlako
+kutu
+hohla
+WHOOSH!
+hohla hohla hohla!
+lehlakore 1 > 2 > 3 > 4
+Poone: fetola mahlakore ohle a 4
+Papa: hohla pitsa ho fudua
+fudua
+ho a fuduwa...
+PAPA E BUTSWITSE! Dikarolo tse 3
+Pula e pholisa mollo
+pheha ka lesedi la mashala
+Tobetsa ntja o e lelekise!
+E utswa nama ya hao!
+Mokgwa wa mokete
+Letsatsi %d
+DINTLHA TSE PHAHAMENG
+Beng ba braai ba 5 ba hodimo
+Ha ho dintlha hajwale!
+Hotetsa braai o behe ya hao.
+Morao
+Sepheo R%d   -   %d:%02d
+Fumana naledi letsatsing le fetileng!
+Ha ho tshwantsho ya nako - mokete o a tswela pele! Motshehare o fetoha bosiu, pula le ho timwa ha motlakase di a tla di a tsamaya. Lahlehelwa ke baeti ba 3 mme mokete o a fela.
+Bula: fumana naledi ho Letsatsi 3
+KGETHA BRAAI YA HAO
+Letsatsi le latelang
+Bapala hape
+Menyu e kgolo
+Eish! Ha ho a fihlelwa...
+Letsatsi le phethilwe!
+Mokete o nkile %d:%02d
+%s - sepheo R%d
+Baeti ba fepilweng: %d
+Dijo tse phethahetseng: %d    Dithipi: R%d
+Baeti ba halefileng: %d
+DINTLHA TSE NTJHA TSE PHAHAMENG!
+Ayoba! Braai e kgolo!
+Monga Braai! Sharp sharp!
+Leka hape, o a kgona!
+Ke jol e kgolo!

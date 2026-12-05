@@ -1,0 +1,141 @@
+Hu a swifha! Thotshi ya lutingo lwaṋu i vhonesa nḓila, fhedzi i fhedza bethiri nga u ṱavhanya.
+Mudagasi wo dzimiwa zwino. Dzulani tshedzani, bru!
++%d NO TSHILA!
+Farani zwiṅwe!
+Tshajani zwoṱhe!
+Hoṱolani makhandeḽa!
+Eish, zwi khou thoma u konḓa.
+Hayibo! Ḽeveḽe 6!
+Ḽeveḽe 7?! Sjoe...
+ḼEVEḼE 8! Gidimani, bru, GIDIMANI!
+PowerCo i ya kha Ḽeveḽe %d u bva zwino. %s
+Hu kha ḓi vha Ḽeveḽe 8. PowerCo i ri 'ri humbela pfarelo nga u dina'.
+Mudagasi u ḓo dzima nga sekondo dza 10! Tshajani zwino-zwino.
++25 BOOF!
+Aiwa!
+Mugodi!
+JENERETHA!
+INVETHA!
+KHANDEḼA!
+ḒUVHA!
+Jenereitha! A i imiswi + magineti. Vroom vroom!
+Invetha! Bethiri yaṋu a i nga fheli lwa tshifhinganyana.
+Khandeḽa! Tshikhala tshihulwane tsha tshedza swiswini.
+Phanele ya ḓuvha! I a ni tshaja ni tshi khou gidima.
+Maanḓa a u engedza
+Bethiri
+Bethiri yo sala 20%. Dzhiani dzi-power bank na dzibethiri!
+10%! Lutingo lwaṋu lu tsini na u fa, bru!
+Thiphi
+Kwamani FHUFHA (kana ni kwame A, B kana Nṱha) u fhufha mutshila!
+FHUFHA!
+Kwamani FHUFHA hafhu ni muyani u FHUFHA LUVHILI. Dzhiani tshelede ya nṱha!
+FHUFHA LUVHILI!
+Farani SHELELA (kana ni kwame Fhasi) u kotama nga fhasi ha gethe!
+SHELELA!
+Thogomelani! Mmbwa yo vhofholowaho! Mmbwa dzi gidimela kha inwi - fhufhani nga u ṱavhanya.
+Migodi hoṱhe! U rwa luthihi mutambo wo fhela.
++35% YO TSHAJIWA!
+Fhethu ha u tshaja
+No tshaja shopho! +35% bethiri na zwikoro zwa 250.
+FHETHU HA U TSHAJA phanḓa! Hu fhireni mudagasi u sa athu u dzima u wana +35%.
+ḼEVEḼE %d
+BETHIRI I FHASI!
+MAVHONE A DZIMA NGA
+MUDAGASI U VHUYA NGA %d
+ḼEVEḼE %d!
+U DZIMIWA HU TEVHELAHO
+MUDAGASI U VHUYA NGA
+MUDAGASI WO DZIMA!
+MUDAGASI WO VHUYA!
+ḼEVEḼE
+INVETHA
+THOTSHI I A TSHENA
+BETHIRI
+ZWIKORO
+ZWIKORO
+FHETHU HA U TSHAJA: %d m
+Ni ḓo swika!
+Kule vhukuma...
+Thotshi i a tshena - bethiri i fhela nga u ṱavhanya!
+No tshajiwa! Sharp sharp.
+Bvelaphanḓa ni tshi gidima, mukundi!
+Bvelaphanḓa
+Thoma hafhu
+Humela mathomoni
+ZWO IMISWA
+Na mugidimi u ṱoḓa u awela.
+Shedule yo imiswa
+Eish! Lutingo lwo fa!
+Eish! Mutambo wo fhela!
+Mutambo wo fhela
+MUTAMBO WO FHELA!
+Eish, u rwa luthihi zwa fhela!
+Bethiri yo fhela
+U dzimiwa ha mudagasi ha Ḽeveḽe 1 ṋamusi. Swikani hayani lutingo lwaṋu lu sa athu u fa!
+U dzimiwa ha mudagasi ha Ḽeveḽe 1 hu thoma nga u ṱavhanya. Gidimani, bru!
+Ndaa!
+Vhulungani lutingo lwaṋu lu tshi tshila!
+Kwamani FHUFHA kana ni kwame A
+Farani SHELELA kana ni kwame Fhasi
+Mudagasi wo dzima? Dzulani tshedzani
+Dzhiani maanḓa a u engedza a penyaho
+Swikani shophoni ya u tshaja!
+0% bethiri = mutambo wo fhela
+Kwamani hafhu ni muyani: fhufha luvhili
+Kotamani nga fhasi ha gethe na dzithambo
+Ḽeveḽe 1 u ya kha 8 dzi a ṱavhanya
+Ṅwe na ṅwe i tshidza u gidima haṋu
+U rwa luthihi = mutambo wo fhela!
+Rwani tshiṅwe na tshiṅwe = mutambo wo fhela!
+Thotshi i a tshena = bethiri i fhela nga u ṱavhanya
+Jeni
+Invetha
+Khandeḽa
+Ḓuvha
+Pwasha!
+A i fheli
+Tshedza
+Tshaja
+Zwikoro = mimitha + Dziranda + dzibonasi
+ZWIKORO ZWA NṰHA
+A hu athu u vha na zwikoro!
+Iyani ni gidime mudagasi u sa athu u dzima, bru.
+%dm  Ḽv.%d
+Mbalo dzaṋu
+Vhulapfu ha khwine: %d m
+Ḽeveḽe ḽa nṱha ḽe na tshila khaḽo: %d
+U gidima: %d
+Zwikoro zwi vhulungwa kha SD.
+(A hu na garaṱa ya SD: zwikoro a zwi vhulungwi)
+Murahu
+ZWIKORO ZWA VHA 5 VHA NṰHA!
+Dzhenisani maḽeḓere aṋu a u thoma
+No tshila Ḽeveḽe 8! Ni mukundi!
+No tshila Ḽeveḽe %d!
+Mukundi wa fhethu ha u tshaja (%dx)!
+A hu na na tshikhwanyana!
+No pfuma! R%d mukhwamani waṋu
+Mukuvhanganyi wa maanḓa a u engedza!
+No gidima swiswini ḽa %d
+=
+Eish, lutingo lwo fa nga u ṱavhanya. Hafhu!
+Gidimani hafhu
+Mathomo
+ZWIKORO ZWIṄWE ZWA NṰHA!
+LUTINGO LWO FA!
+Vhulapfu  %d m
+Dziranda  R%d
+No swika  kha Ḽeveḽe %d
+Ya khwine  %d m
+Manweledzo a u gidima
+Fhethu ha u tshaja: %d   U rwa: %d
+Maanḓa a u engedza: %d   Swiswi: %d
+Tamba
+Nḓila ya u tamba
+Zwikoro zwa nṱha
+Bva
+YA KHWINE %d
+zwino
+FHUFHA
+SHELELA

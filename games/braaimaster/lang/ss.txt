@@ -1,0 +1,164 @@
+Litjopho lemnyana
+Kudla kwasemini ngeMgcibelo
+Lilanga 1
+Lilanga 2
+Lilanga 3
+Lilanga 4
+Lilanga 5
+Iwors nematjopho emndeni.\nKancane kancane!
+Libraai lemndeni ngeLisontfo
+Lokusha: umbila uphendvulwa kane futsi\nlibhodo lelipapa kufanele lixutswe!
+Lidzili lekubuka umbhoco
+Balandzeli bafuna emasosatie!\nLizulu lingacima umlilo...
+Libraai langeLesihlanu ebusuku
+Emabraaibroodjie ngaphansi kwetinkhanyeti.\nGesi uyacinywa lamuhla ebusuku!
+Lidzili leLilanga leMagugu
+Libraai lelikhulu kakhulu emnyakeni!\nNoma yini ingenteka.
+Imodi yelidzili
+Ayipheli
+Chubeka nelidzili sikhatsi\nlesidze ngalokusemandleni!
+Yoh, kumnandzi!
+Nyalo sesiyakhuluma!
+Kuphelele, bhuti!
+Lithiphu lelisheshako!
+Ikhombo x%d
+Sawubona!
+Heyi bru!
+Eish, ngilambile kakhulu!
+Shesha, bhuti!
+Sekuvutsiwe yini?
+Hhayi bo, wota!
+Sisu sami siyakhala!
+Eish! Ngiya ekhaya!
+Kusaluhlata!
+Kushile! Nika inja
+Libhodi ligcwele!
+Kuphelele!
+Kuvutfwe kakhulu
+Inja lenhle!
+Kudla kwenja!
+Whoosh!
+Lipapa selivutsiwe!
+Jakkals utsetse i-%s!
+iwors
+sinekhi
+Jakkals webe egridini!
+Kute lokwebiwako... *uyahogela*
+Eish, liyana!
+Gcina lowo mlilo uvutsa!
+Lizulu lime
+Sharp, sibuyela ebraaini!
+GESI UCINYIWE!
+Pheka ngekukhanya kwemalahle!
+Gesi ubuyile!
+Kushile!
+Kukhiyiwe
+Cha lamuhla
+Ligridi ligcwele!
+Kute tinkhuni
+LIDZILI Lz%d
+LILANGA %d
+Dvonsa IBOEREWORS usuke ethreyini uyibeke egridini!
+Kuvutfwa ngaphansi kuphela. Nangabe libha langaphansi liba GOLIDE, LITHINTE uliphendvule!
+Lekker! Nyalo pheka lolunye luhlangotsi lute lube golide...
+Tinhlangotsi totimbili tigolide! Kudvonsele ebhodini LEKUPHAKELA.
+Sharp! Gcina umlilo ushisa: dvonsa ligodvo emalahleni noma uhlikihle emalahle ngekushesha.
+Hawu, kushile! Kudvonsele esityeni senja uzame futsi.
+PHENDVULA!
+KUVUTSIWE
+XUBA
+lindza...
+Umlilo uphansi! Faka ligodvo / hlikihla emalahle
+Kushisa kakhulu!
+Thinta uyixoshe!
+IMODI YELIDZILI
+Inhloso: R%d
+Tinhlitiyo leti-3 - ungabeketela sikhatsi lesingakanani?
+Lizinga %d!
+Kufika tivakashi letilambile letinyenti
+Lilanga liyashona...
+Sawubona ekuseni!
+Emalambu akhanyile!
+Lidzili liyachubeka
+Ema-oda ekugcina!
+Kusele imizuzwana lengu-20
+Sikhatsi siphelile!
+Libraai lelimnandzi, mphetsa!
+Lidzili liphelile!
+Tivakashi tigoduke tilambile!
+Thinta kute ucale!
+KUMISIWE
+Inyama iyakulindza, bhuti
+Chubeka
+Cala kabusha
+Buyela ekucaleni
+Dlala
+Indlela yekudlala
+Emaphuzu laphakeme
+Phuma
+v1.0  -  Ngekutigcabha kweNingizimu Afrika
+PHANSI
+KUHLE
+KUSHISA
+Phakela tonkhe tivakashi letilambile
+ngaphambi kwekutsi tiphelelwe sineke
+Shaya inhloso yelilanga
+Dvonsa inyama uyibeke egridini
+usuka ethreyini ngesencele
+tsatsa + beka
+Luhlata
+Emkhatsini
+GOLIDE!
+Kakhulu
+Kushile
+Thinta uphendvule nakugolide
+Tinhlangotsi totimbili tigolide = KUPHELELE!
+phendvula
+luhlangotsi 2
+luhlangotsi 1
+KUPHELELE!
+Dvonsa kudla lokuvutsiwe kuye EKUPHAKELENI
+Kushile? Nika inja
+Umlilo uphansi? Dvonsa ligodvo
+noma uhlikihle emalahle ngekushesha
+ligodvo
+hlikihla
+WHOOSH!
+hlikihla hlikihla hlikihla!
+luhlangotsi 1 > 2 > 3 > 4
+Umbila: phendvula tonkhe tinhlangotsi leti-4
+Lipapa: hlikihla libhodo kute uxube
+xuba
+kuyaxutswa...
+LIPAPA LIVUTSIWE! Tincenye leti-3
+Lizulu lipholisa umlilo
+pheka ngekukhanya kwemalahle
+Thinta inja uyixoshe!
+Yeba inyama yakho!
+Imodi yelidzili
+Lilanga %d
+EMAPHUZU LAPHAKEME
+Bamphetsa bebraai labaphakeme laba-5
+Kute emaphuzu kwanyalo!
+Basa libraai ubeke lakho.
+Emuva
+Inhloso R%d   -   %d:%02d
+Tfola inkhanyeti elilangeni langaphambilini!
+Kute liwashi - lidzili liyachubeka! Emini kuba ebusuku, lizulu nekucinywa kwagesi kuyeta kuhambe. Lahlekelwa tivakashi leti-3 lidzili liphele.
+Vula: tfola inkhanyeti eLilangeni 3
+KHETSA LIBRAAI LAKHO
+Lilanga lelilandzelako
+Dlala futsi
+Imenyu lenkhulu
+Eish! Akukafiki...
+Lilanga liphelile!
+Lidzili litsetse %d:%02d
+%s - inhloso R%d
+Tivakashi letiphakelwe: %d
+Kudla lokuphelele: %d    Emathiphu: R%d
+Tivakashi letitfukutsele: %d
+EMAPHUZU LAMASHA LAPHAKEME!
+Ayoba! Libraai lelihle kakhulu!
+Mphetsa weBraai! Sharp sharp!
+Zama futsi, uyakhona!
+Yeka ijol!

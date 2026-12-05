@@ -1,0 +1,186 @@
+Lekker Studios  -  Nga u ḓikukumusa ha Afrika Tshipembe
+GOLI!
+Makumedzo a Khaphu ya Shango
+Khaedu ya u raha
+Ndowendo
+U raha luṱanu. Ha u fhedza hu kunda zwoṱhe.
+A zwi fheli. Ni khakha luraru ni a bva.
+Nangani fhethu huṅwe na huṅwe, muya muṅwe na muṅwe.
+Minethe dza 20 dza u fhedza ni tshi lwa na All Blacks. U raha luṱanu u bva fhethu hu konḓaho - ha u fhedza tshifhinga tshi tshi vha tshitswuku!
+Bvelaphanḓa ni tshi dzhenisa musi u raha hu tshi ya kule, hu tshi anḓa nahone hu na muya. U tevhekana hu ṋea u swika kha x5. U khakha luraru = ni a bva.
+Ndowendo yo vhofholowaho. Kwamani mmapa kana ni shumise d-pad u vhea bola, nangani muya nga X, rahani ḓuvha ḽoṱhe.
+Dzikhaphu dzo kundwaho: %d
+Zwikoro zwa khwine: %d
+Goli ḽilapfu-lapfu: %dm
+NANGANI MUTAMBO WAṊU
+Murahu
+Vhukati ha dzipale
+ZWIKORO ZWA 3!
+RAHA!
+Swaipani NṰHA nga bola
+U swaipa lulapfu = maanḓa manzhi
+livhisa
+farani...
+i litsheni!
+D-pad i a livhisa, farani A u wana maanḓa
+Litshani A u raha!
+livhisa fhano
+Muya u kokodza bola
+Livhisani KHA MUYA!
+Nṱha ha bara = GOLI
+Yo rwa pale? 50/50!
+START = imisa
+Fhirani bara i tshi pfuka
+ni dzhene vhukati ha dzipale
+U raha luṱanu u kunda khaphu
+A zwi fheli - u khakha lu 3 ni a bva
+Fhethu huṅwe na huṅwe, muya muṅwe na muṅwe
+Nḓila tharu dza u tamba
+HOLO YA VHUḒI
+Khaphu ya Shango a i athu u kundwa
+Dzikhaphu dza Shango dzo kundwaho: %d
+Makumedzo o tambiwaho: %d
+U tevhekana ha khwine: %d   Goli ḽilapfu: %dm
+KHAEDU YA U RAHA - VHA 5 VHA NṰHA
+A hu athu u vha na zwikoro!
+Bvelani nnḓa ni thome u raha, bru.
+Dzigoli: %d
+=
+NDAA, MURAHI!
+Tamba
+Nḓila ya u tamba
+Zwikoro zwa nṱha
+Bva
+Ayoba! Vhukati ha dzipale vhukuma!
+Lekker! I a fhira!
+Sharp sharp! Yo livha nga ho livhaho!
+Ndi u raha! Gogo ḽi a penga!
+Vhukati nga ho livhaho, bru!
+Ndaa! Iyo yo naka!
+Vhukoni ho kunaho!
+Bam! Nṱha ha tshitikitiki tshitswu!
+Ooh, yo rwa pale... nahone YO DZHENA!
+Doink! I a ṱuwa nṱha! Mashudu!
+Yo rwa pale ya fhira - jislaaik!
+I kwama bara... nahone ya fhira!
+Yo rwa bara YA FHIRA! Phew!
+Ooh, yo rwa pale!
+Doink! Eish, tsini vhukuma!
+Yo rwa pale! Aiwa!
+Yo rwa bara! A zwo ngo luga.
+Yo rwa bara ya vhuyelela murahu. Eish!
+Eish, yo bva nga monde.
+Yo kokodzwa nga monde, zwi a vhaisa.
+I khelukela nga monde. Aiwa!
+Eish, yo bva nga tshanḓa tsha u ḽa.
+Yo kokodzwa nga tshanḓa tsha u ḽa, aiwa.
+I khelukela nga tshanḓa tsha u ḽa. Zwi a vhaisa, munna.
+Eish, a yo ngo swika!
+Maanḓa o vha a sa lingani, bru.
+Ho vha hu si na maanḓa a linganaho kha iyo.
+Nga fhasi ha bara! A zwo ngo luga.
+I fhasi vhukuma - nga fhasi ha bara!
+Shango ḽoṱhe ḽo fara mufemo...
+Hu a fhumula tshitediamuni...
+U sedza nṱha kha dzipale...
+Zwiṱuku zwino, zwavhuḓi...
+Femani vhukuma... maitele...
+ZWIKORO
+U TEVHEKANA %d  x%d
+NDOWENDO
+KHONA %d
+ZWO IMISWA
+Imani zwiṱuku, muhaṱuli!
+START / B: humela mutamboni
+Bvelaphanḓa
+Thoma hafhu
+Humela mathomoni
+MAANḒA
+U KOMBAMA
+Swaipani NṰHA nga bola  -  kana ni fare A
+LIVHISA %s%d.%d
+VHUKUMA!
+Swaipani NṰHA
+u raha!
+Swaipani NṰHA vhukuma!
+Swaipani NGA bola!
+MUYA
+VHULAPFU
+A: raha hafhu   B: shandukisa fhethu
+A / kwama: bvelaphanḓa
+NO KHAKHA
+U raha nga u tsikeledzwa: yo dzhena!
+No khakha nga u tsikeledzwa...
++%d zwikoro zwa Bokke!
+A hu na zwikoro. Eish.
++%d (x%d)  Vhukati nga ho livhaho +50!
++%d (x%d)  U fhufha ha mashudu +100
++%d zwikoro  (x%d)
+U khakha ha vhuraru - ndi huta!
+No khakha %d kha 3
+%d kha %d kha ndowendo
+No i raha nga maanḓa vhukuma!
+ZWIKORO ZWA U FHEDZA
+Ayoba! Khosi ya u raha!
+Vha 5 vha nṱha! Ni wa #%d
+U raha ho nakaho, bru!
+A si zwikoro zwa vha 5 vha nṱha
+Eish. Humelani kha bula ḽa ndowendo!
+ZWIKORO ZWIṄWE ZWA NṰHA!
+TSHIFHINGA TSHO FHELA
+Dzigoli: %d
+U tevhekana ha khwine: %d
+Goli ḽilapfu: %dm
+Tambani hafhu
+Humela mathomoni
+TSHIFHINGA TSHO FHELA - MAKUMEDZO A KHAPHU YA SHANGO
+Yo kundwa nga u raha ha lufu lwa u ṱavhanya!
+U raha ho dzhenaho: %d kha %d
+VHAKUNDI VHA SHANGO!
+Bokke ya Lekker i kunda Khaphu ya Shango!
+Mzansi i a tshina kha dziḓorobo!
+TSINI VHUKUMA...
+All Blacks i kunda Khaphu ya Shango
+Takusani ṱhoho, bru. Hu dzula hu na tshiṅwe tshifhinga.
+Lingedzani hafhu
+RAHA 1/5: KHONVESHENI - ZWIKORO 2
+RAHA 2/5: NDATISO - ZWIKORO 3
+RAHA 3/5: KHONVESHENI YO ANḒAHO - 2
+RAHA 4/5: NDATISO - ZWIKORO 3
+RAHA 5/5: NDATISO U KUNDA!
+60'  THIRAI BOKKE!
+Phapha ḽi fhufhela khonani! Bokke 15, All Blacks 20. Zwino engedzani zwikoro...
+64'  NDATISO YA ALL BLACKS
+All Blacks i dzhenisa ndatiso. Eish, i engedza u ranga phanḓa.
+70'  THIRAI YA ALL BLACKS
+All Blacks i wana thirai nga fhasi ha dzipale nahone ya i shandukisa. Zwikoro zwa sumbe. Jislaaik!
+72'  THIRAI BOKKE!
+Ayoba! Bokke i vhuedzedza nga thirai thungo. Khonvesheni i konḓaho i a ḓa...
+79'  ALL BLACKS I FARELELA
+All Blacks i fara bola... tshifhinga tshi a tshimbila. Eish.
+79'  DROP GOAL?
+All Blacks i lingedza drop goal... YO BVA! Phew! Muhaṱuli u ṋea Bokke ndatiso...
+Tshifhinga tsha Bokke tsho fhela.
+Zwo lingana! Rahani iyi ni kunde Khaphu ya Shango!
+Murahu nga 2 - u raha uhu hu kunda Khaphu!
+Murahu nga 3 - rahani u wana lufu lwa u ṱavhanya!
+All Blacks i farelela ya kunda.
+LUFU LWA U ṰAVHANYA - MUTAMBO %d
+Zwo lingana magumoni! Mufhirifhano wa u raha wa lufu lwa u ṱavhanya, mutambo %d. Dzhenisani ni fulufhele uri All Blacks i ḓo khakha!
+LUFU LWA U ṰAVHANYA
+Murahi wa All Blacks u a sendela... %s
+nahone YO DZHENA.
+nahone U A KHAKHA! Eish kha vhone!
+U RAHA HA ALL BLACKS
+All Blacks i kunda mufhirifhano wa u raha wa lufu lwa u ṱavhanya.
+RAHA %d  -  U KHAKHA %d/3
+YO DZIMWA
+ZWIṰUKU
+MAANḒA
+MUṄWE NA MUṄWE
+FHETHU
+X: Muya
+A: Raha!
+Kwamani mmapa kana ni shumise d-pad
+Nangani fhethu: d-pad kana ni kwame mmapa
+NDOWENDO  -  B: tshimbidza bola

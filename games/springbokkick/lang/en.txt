@@ -1,0 +1,186 @@
+Lekker Studios  -  Proudly South African
+GOAL!
+World Cup Final
+Kick Challenge
+Practice
+5 kicks. The last one wins it all.
+Endless. 3 misses and you're out.
+Pick any spot, any wind.
+The last 20 minutes against the All Blacks. Five kicks from tougher spots - the last one with the clock in the red!
+Keep slotting them as the kicks get longer, wider and windier. Streaks score up to x5. Three misses = out.
+Free practice. Touch the map or use the d-pad to place the ball, pick the wind with X, kick all day.
+Trophies won: %d
+Best score: %d
+Longest goal ever: %dm
+CHOOSE YOUR MATCH
+Back
+Between the posts
+3 POINTS!
+KICK!
+Swipe UP through the ball
+Longer swipe = more power
+aim
+hold...
+let go!
+D-pad aims, hold A for power
+Let go of A to kick!
+aim here
+The wind pushes the ball
+Aim INTO the wind!
+Over the bar = GOAL
+Off the post? 50/50!
+START = pause
+Clear the crossbar
+and go between the uprights
+5 kicks to win the cup
+Endless - 3 misses out
+Any spot, any wind
+Three ways to play
+HALL OF FAME
+World Cup not won yet
+World Cups won: %d
+Finals played: %d
+Best streak: %d   Longest goal: %dm
+KICK CHALLENGE - TOP 5
+No scores yet!
+Get out there and start kicking, bru.
+%d goal%s
+s
+HOWZIT, KICKER!
+Play
+How to Play
+High Scores
+Exit
+Ayoba! Right between the sticks!
+Lekker! Over it goes!
+Sharp sharp! Straight and true!
+What a boot! The crowd goes mal!
+Straight down the middle, bru!
+Howzit! That's a beauty!
+Pure class from the tee!
+Bang! Right over the black dot!
+Ooh, off the upright... and IN!
+Doink! It sneaks over! Lucky!
+Off the post and through - jislaaik!
+Kisses the crossbar... and over!
+Off the bar and OVER! Phew!
+Ooh, off the upright!
+Doink! Eish, so close!
+Hits the post! Agh, no!
+Off the crossbar! No good.
+Smacks the bar and bounces back. Eish!
+Eish, wide left.
+Pulled it left, shame.
+Hooked away to the left. Nee!
+Eish, wide right.
+Pushed it right, ag no.
+Drifts wide right. Shame, man.
+Eish, it's fallen short!
+Not enough on it, bru.
+Didn't have the legs for that one.
+Under the crossbar! No good.
+Too low - under the bar!
+The whole country holds its breath...
+Silence in the stadium...
+He looks up at the posts...
+Steady now, nice and easy...
+Deep breath... the routine...
+SCORE
+STREAK %d  x%d
+PRACTICE
+ANGLE %d
+PAUSED
+Time out, ref!
+START / B: back to the game
+Resume
+Restart
+Quit to title
+PWR
+CURVE
+Swipe UP through the ball  -  or hold A
+AIM %s%d.%d
+HARD!
+Swipe UP
+to kick!
+Swipe further UP!
+Swipe THROUGH the ball!
+WIND
+HGT
+A: kick again   B: move spot
+A / tap: continue
+MISSED
+Pressure kick: slotted!
+Missed under pressure...
++%d points for the Bokke!
+No points. Eish.
++%d (x%d)  Dead centre +50!
++%d (x%d)  Lucky bounce +100
++%d points  (x%d)
+Third miss - that's the hooter!
+Miss %d of 3
+%d from %d in practice
+He's absolutely leathered that one!
+FINAL SCORE
+Ayoba! King of the kicking tee!
+Top 5! You placed #%d
+Lekker kicking, bru!
+Not a top-5 score
+Eish. Back to the practice field!
+NEW HIGH SCORE!
+FULL TIME
+Goals: %d
+Best streak: %d
+Longest goal: %dm
+Play again
+Back to title
+FULL TIME - WORLD CUP FINAL
+Won on sudden-death kicks!
+Kicks made: %d of %d
+WORLD CHAMPIONS!
+The Lekker Bokke win the World Cup!
+Mzansi is dancing in the streets!
+SO CLOSE...
+The All Blacks win the World Cup
+Chin up, bru. There's always next time.
+Try again
+KICK 1/5: CONVERSION - 2 PTS
+KICK 2/5: PENALTY - 3 PTS
+KICK 3/5: WIDE CONVERSION - 2
+KICK 4/5: PENALTY - 3 PTS
+KICK 5/5: PENALTY TO WIN!
+60'  TRY BOKKE!
+The wing dives over in the corner! Bokke 15, All Blacks 20. Now add the extras...
+64'  ALL BLACKS PENALTY
+The All Blacks slot a penalty. Eish, they stretch the lead.
+70'  ALL BLACKS TRY
+The All Blacks score under the posts and convert. Seven points. Jislaaik!
+72'  TRY BOKKE!
+Ayoba! The Bokke hit back with a try out wide. Tough conversion coming up...
+79'  ALL BLACKS HOLD ON
+The All Blacks keep the ball through the phases... the clock ticks down. Eish.
+79'  DROP GOAL?
+The All Blacks go for a drop goal... it's WIDE! Phew! The ref awards the Bokke a penalty...
+The Bokke ran out of time.
+Level! Kick this to win the World Cup!
+Down by 2 - this kick wins the Cup!
+Down by 3 - kick it for sudden death!
+The All Blacks hang on for the win.
+SUDDEN DEATH - ROUND %d
+Level at full time! Sudden-death kicking competition, round %d. Score and hope the All Blacks miss!
+SUDDEN DEATH
+The All Blacks' kicker steps up... %s
+and it's GOOD.
+and he MISSES! Eish for them!
+ALL BLACKS KICK
+The All Blacks win the sudden-death kicking competition.
+KICK %d  -  MISSES %d/3
+OFF
+LIGHT
+STRONG
+RANDOM
+SPOT
+X: Wind
+A: Kick!
+Touch the map or use the d-pad
+Pick a spot: d-pad or touch the map
+PRACTICE  -  B: move the ball

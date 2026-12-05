@@ -1,0 +1,164 @@
+Lamb chop
+Saturday Lunch
+Day 1
+Day 2
+Day 3
+Day 4
+Day 5
+Wors and chops for the family.\nEasy does it!
+Sunday Family Braai
+New: mielies need 4 turns and\nthe pap pot needs stirring!
+Rugby Watch Party
+The fans want sosaties!\nRain may cool the fire...
+Friday Night Braai
+Braaibroodjies under the stars.\nLoad shedding tonight!
+Heritage Day Bash
+The biggest braai of the year!\nAnything can happen.
+Party Mode
+Endless
+Keep the party going as long\nas you can!
+Yoh, so good!
+Now we're talking!
+Perfect, boet!
+Speedy tip!
+Combo x%d
+Howzit!
+Hey bru!
+Eish, I'm starving!
+Hurry up, boet!
+Is it ready yet?
+Ag man, come on!
+My tummy's growling!
+Eish! I'm going home!
+Still raw!
+Burnt! Feed the dog
+Board full!
+Perfect!
+Overdone
+Good boy!
+Dog's dinner!
+Whoosh!
+Pap ready!
+Jakkals took a %s!
+wors
+snack
+Jakkals stole from the grill!
+Nothing to steal... *sniff*
+Eish, it's raining!
+Keep that fire going!
+The rain stopped
+Sharp, back to braaing!
+LOAD SHEDDING!
+Cook by the glow of the coals!
+Power's back!
+Burnt!
+Locked
+Not today
+Grill is full!
+No logs
+PARTY Lv%d
+DAY %d
+Drag a BOEREWORS from the tray onto the grill!
+Only the bottom cooks. When the bar under it turns GOLD, TAP it to flip!
+Lekker! Now cook the other side until golden too...
+Both sides golden! Drag it onto the SERVE board.
+Sharp! Keep the fire hot: drag a log onto the coals or rub the coals fast.
+Oops, it burnt! Drag it to the dog bowl and try again.
+FLIP!
+READY
+STIR
+wait...
+Fire low! Add a log / rub coals
+Very hot!
+Tap to shoo!
+PARTY MODE
+Target: R%d
+3 hearts - how long can you last?
+Level %d!
+More hungry guests are arriving
+The sun is setting...
+Good morning!
+Fairy lights on!
+The party goes on
+Last orders!
+20 seconds left
+Time's up!
+Lekker braai, master!
+Party's over!
+The guests went home hungry!
+Tap to start!
+PAUSED
+The meat waits for you, boet
+Resume
+Restart
+Quit to title
+Play
+How to Play
+High Scores
+Exit
+v1.0  -  Proudly South African
+LOW
+GOOD
+HOT
+Serve every hungry guest
+before they lose patience
+Beat the day's target
+Drag meat onto the grill
+from the tray on the left
+pick + place
+Raw
+Rare
+GOLD!
+Over
+Burnt
+Tap to flip when GOLD
+Both sides gold = PERFECT!
+flip
+side 2
+side 1
+PERFECT!
+Drag cooked food to SERVE
+Burnt? Feed it to the dog
+Fire low? Drag a log on
+or rub the coals fast
+log
+rub
+WHOOSH!
+rub rub rub!
+side 1 > 2 > 3 > 4
+Mielies: turn all 4 sides
+Pap: rub the pot to stir
+stir
+stirring...
+PAP READY! 3 portions
+Rain cools the fire
+cook by the glow of the coals
+Tap the dog to shoo him!
+He steals your meat!
+Party mode
+Day %d
+HIGH SCORES
+Top 5 braai masters
+No scores yet!
+Fire up the braai and set one.
+Back
+Target R%d   -   %d:%02d
+Earn a star on the day before!
+No clock - the party keeps going! Day turns to night, rain and load shedding come and go. Lose 3 guests and the party's over.
+Unlock: earn a star on Day 3
+CHOOSE YOUR BRAAI
+Next Day
+Play Again
+Main Menu
+Eish! Not quite...
+Day complete!
+Party lasted %d:%02d
+%s - target R%d
+Guests served: %d
+Perfect items: %d    Tips: R%d
+Angry guests: %d
+NEW HIGH SCORE!
+Ayoba! Great braai!
+Braai Master! Sharp sharp!
+Try again, you've got this!
+What a jol!

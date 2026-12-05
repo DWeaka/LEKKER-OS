@@ -1,0 +1,186 @@
+Lekker Studios  -  Ngokuziqhenya saseNingizimu Afrika
+IGOLI!
+Owamanqamu weNdebe yoMhlaba
+Inselelo yokukhahlela
+Ukuzijwayeza
+Ukukhahlela oku-5. Okokugcina kuwina konke.
+Akuphele. Uphuthe kathathu uphumile.
+Khetha noma iyiphi indawo, noma imuphi umoya.
+Imizuzu engu-20 yokugcina bebhekene nama-All Blacks. Ukukhahlela okuhlanu ezindaweni ezinzima - okokugcina iwashi selibomvu!
+Qhubeka ufaka njengoba ukukhahlela kuba kude, kube banzi futhi kube nomoya. Ukulandelana kunikeza kufika ku-x5. Ukuphutha kathathu = uyaphuma.
+Ukuzijwayeza okukhululekile. Thinta imephu noma usebenzise i-d-pad ukubeka ibhola, khetha umoya ngo-X, khahlela usuku lonke.
+Izindebe eziwinwe: %d
+Amaphuzu amahle: %d
+Igoli elide kunawo wonke: %dm
+KHETHA UMDLALO WAKHO
+Emuva
+Phakathi kwezinsika
+AMAPHUZU A-3!
+KHAHLELA!
+Swayipha UYE PHEZULU ngebhola
+Ukuswayipha okude = amandla amaningi
+khomba
+bamba...
+yiyeke!
+I-D-pad iyakhomba, bamba u-A ukuthola amandla
+Yiyeke u-A ukuze ukhahlele!
+khomba lapha
+Umoya uphusha ibhola
+Khomba UBHEKE emoyeni!
+Phezu kwebha = IGOLI
+Ishaye isinsika? 50/50!
+START = misa
+Yeqa ibha ephambanayo
+bese ungena phakathi kwezinsika
+Ukukhahlela oku-5 ukuwina indebe
+Akuphele - ukuphutha oku-3 uphumile
+Noma iyiphi indawo, noma imuphi umoya
+Izindlela ezintathu zokudlala
+IHHOLO LODUMO
+Indebe yoMhlaba ayikawinwa
+Izindebe zoMhlaba eziwinwe: %d
+Owamanqamu adlaliwe: %d
+Ukulandelana okuhle: %d   Igoli elide: %dm
+INSELELO YOKUKHAHLELA - 5 ABAPHEZULU
+Awekho amaphuzu okwamanje!
+Phuma lapho uqale ukukhahlela, bru.
+Amagoli: %d
+=
+SAWUBONA, MKHAHLELI!
+Dlala
+Indlela yokudlala
+Amaphuzu aphezulu
+Phuma
+Ayoba! Phakathi nezinsika impela!
+Lekker! Liyeqa!
+Sharp sharp! Liqonde ngqo!
+Yeka ukukhahlela! Isixuku siyahlanya!
+Ngqo phakathi, bru!
+Sawubona! Lelo lihle!
+Ikilasi elimsulwa!
+Bam! Ngqo phezu kwechashazi elimnyama!
+Ooh, lishaye isinsika... futhi LINGENILE!
+Doink! Liyanyonyoba liyeqe! Inhlanhla!
+Lishaye isinsika ladlula - jislaaik!
+Lithinta ibha... futhi liyeqa!
+Lishaye ibha LEQA! Phew!
+Ooh, lishaye isinsika!
+Doink! Eish, eduze kangaka!
+Lishaye isinsika! Hhayi bo!
+Lishaye ibha! Akulungile.
+Lishaye ibha labuyela emuva. Eish!
+Eish, langena kwesobunxele.
+Ladonsela kwesobunxele, shame.
+Laphambukela kwesobunxele. Cha!
+Eish, laphuma kwesokudla.
+Ladonsela kwesokudla, hhayi.
+Laphambukela kwesokudla. Shame, ndoda.
+Eish, alifikanga!
+Amandla awanele, bru.
+Bekungenamandla anele kulowo.
+Ngaphansi kwebha! Akulungile.
+Liphansi kakhulu - ngaphansi kwebha!
+Izwe lonke libambe umoya...
+Kuthule enkundleni...
+Ubheka phezulu ezinsikeni...
+Kancane manje, kahle...
+Phefumula kakhulu... inqubo...
+AMAPHUZU
+UKULANDELANA %d  x%d
+UKUZIJWAYEZA
+I-ENGELI %d
+KUMISIWE
+Misa kancane, nonompempe!
+START / B: buyela emdlalweni
+Qhubeka
+Qala kabusha
+Buyela ekuqaleni
+AMANDLA
+IJIKA
+Swayipha UYE PHEZULU ngebhola  -  noma ubambe u-A
+KHOMBA %s%d.%d
+KAKHULU!
+Swayipha PHEZULU
+ukuze ukhahlele!
+Swayipha uye PHEZULU kakhulu!
+Swayipha NGEBHOLA!
+UMOYA
+UBUDE
+A: khahlela futhi   B: shintsha indawo
+A / thinta: qhubeka
+KUPHUTHIWE
+Ukukhahlela kwengcindezi: kungenile!
+Kuphuthiwe ngaphansi kwengcindezi...
++%d amaphuzu amaBokke!
+Awekho amaphuzu. Eish.
++%d (x%d)  Ngqo phakathi +50!
++%d (x%d)  Ukugxuma kwenhlanhla +100
++%d amaphuzu  (x%d)
+Ukuphutha kwesithathu - nanku uphenyane!
+Uphuthe %d kwangu-3
+%d kwangu-%d ekuzijwayezeni
+Ulikhahlele ngamandla amakhulu!
+AMAPHUZU OKUGCINA
+Ayoba! Inkosi yokukhahlela!
+Aba-5 abaphezulu! Ungowe-#%d
+Ukukhahlela okumnandi, bru!
+Akuwona amaphuzu aba-5 abaphezulu
+Eish. Buyela enkundleni yokuzijwayeza!
+AMAPHUZU AMASHA APHEZULU!
+ISIKHATHI SIPHELILE
+Amagoli: %d
+Ukulandelana okuhle: %d
+Igoli elide: %dm
+Dlala futhi
+Buyela ekuqaleni
+ISIKHATHI SIPHELILE - OWAMANQAMU WENDEBE YOMHLABA
+Kuwinwe ngokukhahlela kokufa okusheshayo!
+Ukukhahlela okungenile: %d kwangu-%d
+OMPETHA BOMHLABA!
+AmaBokke aLekker awina iNdebe yoMhlaba!
+IMzansi iyadansa emigwaqweni!
+EDUZE KANGAKA...
+Ama-All Blacks awina iNdebe yoMhlaba
+Phakamisa ikhanda, bru. Kuhlale kukhona ngokuzayo.
+Zama futhi
+UKUKHAHLELA 1/5: IKHONVESHINI - AMAPHUZU 2
+UKUKHAHLELA 2/5: IPHENATHI - AMAPHUZU 3
+UKUKHAHLELA 3/5: IKHONVESHINI EBANZI - 2
+UKUKHAHLELA 4/5: IPHENATHI - AMAPHUZU 3
+UKUKHAHLELA 5/5: IPHENATHI UKUWINA!
+60'  ITHRAYI AMABOKKE!
+Iphiko ligxumela ekhoneni! AmaBokke 15, ama-All Blacks 20. Manje engeza amaphuzu...
+64'  IPHENATHI YAMA-ALL BLACKS
+Ama-All Blacks afaka iphenathi. Eish, anweba ukuhola.
+70'  ITHRAYI YAMA-ALL BLACKS
+Ama-All Blacks athola ithrayi ngaphansi kwezinsika futhi ayiguqule. Amaphuzu ayisikhombisa. Jislaaik!
+72'  ITHRAYI AMABOKKE!
+Ayoba! AmaBokke ashaya emuva ngethrayi eceleni. Kuza ikhonveshini enzima...
+79'  AMA-ALL BLACKS ABAMBELELA
+Ama-All Blacks agcina ibhola... iwashi liyahamba. Eish.
+79'  I-DROP GOAL?
+Ama-All Blacks azama i-drop goal... IPHUMILE! Phew! Unompempe unikeza amaBokke iphenathi...
+Isikhathi samaBokke siphelile.
+Kulingana! Khahlela lokhu uwine iNdebe yoMhlaba!
+Ngemuva ngo-2 - lokhu kukhahlela kuwina iNdebe!
+Ngemuva ngo-3 - khahlela ukuze kube nokufa okusheshayo!
+Ama-All Blacks abambelela awine.
+UKUFA OKUSHESHAYO - UMZULISWANO %d
+Kulingana ekupheleni! Umncintiswano wokukhahlela wokufa okusheshayo, umzuliswano %d. Faka bese uthemba ukuthi ama-All Blacks azophutha!
+UKUFA OKUSHESHAYO
+Umkhahleli wama-All Blacks uyasondela... %s
+futhi LINGENILE.
+futhi UYAPHUTHA! Eish kubo!
+UKUKHAHLELA KWAMA-ALL BLACKS
+Ama-All Blacks awina umncintiswano wokukhahlela wokufa okusheshayo.
+UKUKHAHLELA %d  -  UKUPHUTHA %d/3
+CIMILE
+KANCANE
+NAMANDLA
+NOMA YINI
+INDAWO
+X: Umoya
+A: Khahlela!
+Thinta imephu noma usebenzise i-d-pad
+Khetha indawo: d-pad noma uthinte imephu
+UKUZIJWAYEZA  -  B: hambisa ibhola

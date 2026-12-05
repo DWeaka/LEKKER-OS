@@ -1,0 +1,471 @@
+diff --git a/booter/arm9/source/graphics/graphics.cpp b/booter/arm9/source/graphics/graphics.cpp
+index 7ab5bdc..469df24 100644
+--- a/booter/arm9/source/graphics/graphics.cpp
++++ b/booter/arm9/source/graphics/graphics.cpp
+@@ -115,8 +115,8 @@ void vBlankHandler()
+ 				if (screenBrightness > 31) screenBrightness = 31;
+ 			}
+ 		}
+-		SetBrightness(0, screenBrightness);
+-		SetBrightness(1, screenBrightness);
++		SetBrightness(0, -screenBrightness);
++		SetBrightness(1, -screenBrightness);
+ 
+ 		/*if (renderingTop) {
+ 			drawBG(mainBgImage);
+@@ -168,8 +168,8 @@ void graphicsInit()
+ 	
+ 	*(u16*)(0x0400006C) |= BIT(14);
+ 	*(u16*)(0x0400006C) &= BIT(15);
+-	SetBrightness(0, 31);
+-	SetBrightness(1, 31);
++	SetBrightness(0, -31);
++	SetBrightness(1, -31);
+ 
+ 	swiDecompressLZSSVram ((void*)dsimenupp_bannerTiles, (void*)CHAR_BASE_BLOCK_SUB(2), 0, &decompressBiosCallback);
+ 	vramcpy_ui (&BG_PALETTE_SUB[0], dsimenupp_bannerPal, dsimenupp_bannerPalLen);
+diff --git a/booter/arm9/source/main.cpp b/booter/arm9/source/main.cpp
+index 42ca44f..85084e3 100644
+--- a/booter/arm9/source/main.cpp
++++ b/booter/arm9/source/main.cpp
+@@ -84,8 +84,8 @@ void unlaunchRomBoot(std::string_view rom) {
+ 	*(u32*)(0x02000810) = 0;			// Unlaunch Flags
+ 	*(u32*)(0x02000810) |= BIT(0);		// Load the title at 2000838h
+ 	*(u32*)(0x02000810) |= BIT(1);		// Use colors 2000814h
+-	*(u16*)(0x02000814) = 0x7FFF;		// Unlaunch Upper screen BG color (0..7FFFh)
+-	*(u16*)(0x02000816) = 0x7FFF;		// Unlaunch Lower screen BG color (0..7FFFh)
++	*(u16*)(0x02000814) = 0x0000;		// Unlaunch Upper screen BG color (0..7FFFh)
++	*(u16*)(0x02000816) = 0x0000;		// Unlaunch Lower screen BG color (0..7FFFh)
+ 	toncset((u8*)0x02000818, 0, 0x20+0x208+0x1C0);		// Unlaunch Reserved (zero)
+ 	for (uint i = 0; i < std::min(path.length(), 0x103u); i++) {
+ 		((char16_t*)0x02000838)[i] = path[i];		// Unlaunch Device:/Path/Filename.ext (16bit Unicode,end by 0000h)
+diff --git a/romsel_dsimenutheme/arm9/source/fileBrowse.cpp b/romsel_dsimenutheme/arm9/source/fileBrowse.cpp
+index 02fc02d..a7b4079 100644
+--- a/romsel_dsimenutheme/arm9/source/fileBrowse.cpp
++++ b/romsel_dsimenutheme/arm9/source/fileBrowse.cpp
+@@ -4460,6 +4460,11 @@ std::string browseForFile(const std::vector<std::string_view> extensionList) {
+ 				}
+ 			}
+ 
++			// LEKKER: L/R skip through the theme playlist
++			if (snd().lekkerHasPlaylist() && (pressed & (KEY_L | KEY_R))) {
++				snd().lekkerSkip((pressed & KEY_L) ? -1 : 1);
++				snd().playSwitch();
++			} else
+ 			// page switch
+ 			if (pressed & KEY_L) {
+ 				if (previousPage(scrn, dirContents)) {
+diff --git a/romsel_dsimenutheme/arm9/source/graphics/ThemeTextures.cpp b/romsel_dsimenutheme/arm9/source/graphics/ThemeTextures.cpp
+index cc0e303..45c1587 100644
+--- a/romsel_dsimenutheme/arm9/source/graphics/ThemeTextures.cpp
++++ b/romsel_dsimenutheme/arm9/source/graphics/ThemeTextures.cpp
+@@ -1,4 +1,5 @@
+ 
++#include "../sound.h"
+ #include "ThemeTextures.h"
+ #include "ThemeConfig.h"
+ 
+@@ -1787,6 +1788,12 @@ ITCM_CODE void ThemeTextures::resetCachedBatteryLevel() {
+ }
+ 
+ void ThemeTextures::drawShoulders(bool LShoulderActive, bool RShoulderActive) {
++	// LEKKER: L/R skip songs when the theme has a playlist
++	const bool lkPlaylist = snd().lekkerHasPlaylist();
++	const std::string lkNextLabel = lkPlaylist ? std::string("Next Song") : std::string(STR_NEXT);
++	const std::string lkPrevLabel = lkPlaylist ? std::string("Previous Song") : std::string(STR_PREV);
++	if (lkPlaylist) { LShoulderActive = true; RShoulderActive = true; }
++
+ 	beginBgSubModify();
+ 
+ 	// The labels below are alpha-blended, so they must land on the clean background
+@@ -1830,9 +1837,9 @@ void ThemeTextures::drawShoulders(bool LShoulderActive, bool RShoulderActive) {
+ 				textY, eraseWidth, smallFont()->height());
+ 	};
+ 	restoreLabel(tc().shoulderRTextX(), tc().shoulderRTextY(), tc().shoulderRTextAlign(),
+-			smallFont()->calcWidth(STR_NEXT), _previousShoulderRWidth);
++			smallFont()->calcWidth(lkNextLabel), _previousShoulderRWidth);
+ 	restoreLabel(tc().shoulderLTextX(), tc().shoulderLTextY(), tc().shoulderLTextAlign(),
+-			smallFont()->calcWidth(STR_PREV), _previousShoulderLWidth);
++			smallFont()->calcWidth(lkPrevLabel), _previousShoulderLWidth);
+ 
+ 	// Draw R Shoulder
+ 	for (uint y = tc().shoulderRRenderY(); y < tc().shoulderRRenderY() + rightTex->texHeight(); y++) {
+@@ -1848,8 +1855,8 @@ void ThemeTextures::drawShoulders(bool LShoulderActive, bool RShoulderActive) {
+ 		}
+ 	}
+ 	toncset16(FontGraphic::textBuf[1], 0, SCREEN_WIDTH * smallFont()->height());
+-	smallFont()->print(0, 0, true, STR_NEXT, Alignment::left, RShoulderActive ? FontPalette::overlay : FontPalette::disabled);
+-	int width = smallFont()->calcWidth(STR_NEXT);
++	smallFont()->print(0, 0, true, lkNextLabel, Alignment::left, RShoulderActive ? FontPalette::overlay : FontPalette::disabled);
++	int width = smallFont()->calcWidth(lkNextLabel);
+ 	// Copy text to background
+ 	int align = tc().shoulderRTextAlign();
+ 	int posX = tc().shoulderRTextX() - (align < 0 ? width : align == 0 ? width/2 : 0), posY = tc().shoulderRTextY();
+@@ -1883,8 +1890,8 @@ void ThemeTextures::drawShoulders(bool LShoulderActive, bool RShoulderActive) {
+ 		}
+ 	}
+ 	toncset16(FontGraphic::textBuf[1], 0, SCREEN_WIDTH * smallFont()->height());
+-	smallFont()->print(0, 0, true, STR_PREV, Alignment::left, LShoulderActive ? FontPalette::overlay : FontPalette::disabled);
+-	width = smallFont()->calcWidth(STR_PREV);
++	smallFont()->print(0, 0, true, lkPrevLabel, Alignment::left, LShoulderActive ? FontPalette::overlay : FontPalette::disabled);
++	width = smallFont()->calcWidth(lkPrevLabel);
+ 	// Copy text to background
+ 	align = tc().shoulderLTextAlign();
+ 	posX = tc().shoulderLTextX() - (align < 0 ? width : align == 0 ? width/2 : 0), posY = tc().shoulderLTextY();
+diff --git a/romsel_dsimenutheme/arm9/source/sound.cpp b/romsel_dsimenutheme/arm9/source/sound.cpp
+index 4a91d4f..6b72a56 100644
+--- a/romsel_dsimenutheme/arm9/source/sound.cpp
++++ b/romsel_dsimenutheme/arm9/source/sound.cpp
+@@ -204,6 +204,112 @@ SoundControl::SoundControl()
+ 	sfxDataLoaded = true;
+ }
+ 
++
++// ---------------------------------------------------------------- LEKKER playlist (shuffled)
++#include <time.h>
++static int lkTrackCount = -1;
++static int lkOrder[99];
++static int lkPos = 0;
++static int lkLast = -1;          // track that was playing last time the menu was open
++static u32 lkRng = 0;
++
++static u32 lkRand(void) {
++	if (!lkRng) lkRng = (u32)time(NULL) ^ ((u32)REG_VCOUNT << 16) ^ 0x9E3779B9u;
++	lkRng ^= lkRng << 13; lkRng ^= lkRng >> 17; lkRng ^= lkRng << 5;
++	return lkRng;
++}
++
++static std::string lkTrackPath(int i) {
++	return tfn().uiDirectory() + "/sound/track" + std::to_string(i + 1) + ".wav";
++}
++
++static const char *lkStatePath(void) {
++	return sys().isRunFromSD() ? "sd:/_nds/TWiLightMenu/cache/music/lekker_track.txt" : "fat:/_nds/TWiLightMenu/cache/music/lekker_track.txt";
++}
++
++// new random order; never starts with the song that was just playing
++static void lkShuffle(int avoidFirst) {
++	for (int i = 0; i < lkTrackCount; i++) lkOrder[i] = i;
++	for (int i = lkTrackCount - 1; i > 0; i--) {
++		int j = lkRand() % (i + 1);
++		int t = lkOrder[i]; lkOrder[i] = lkOrder[j]; lkOrder[j] = t;
++	}
++	if (lkTrackCount > 1 && lkOrder[0] == avoidFirst) {
++		int j = 1 + lkRand() % (lkTrackCount - 1);
++		int t = lkOrder[0]; lkOrder[0] = lkOrder[j]; lkOrder[j] = t;
++	}
++	lkPos = 0;
++}
++
++static void lkSaveState(void) {
++	FILE *f = fopen(lkStatePath(), "wb");
++	if (f) { fprintf(f, "%d", lkOrder[lkPos]); fclose(f); }
++}
++
++static void lkCount(void) {
++	if (lkTrackCount >= 0) return;
++	lkTrackCount = 0;
++	while (lkTrackCount < 99 && access(lkTrackPath(lkTrackCount).c_str(), F_OK) == 0) lkTrackCount++;
++	FILE *f = fopen(lkStatePath(), "rb");
++	if (f) {
++		int v = -1;
++		if (fscanf(f, "%d", &v) == 1) lkLast = v;
++		fclose(f);
++	}
++	if (lkTrackCount > 0) {
++		lkShuffle(lkLast);
++		// cold boot (flag left by the boot splash): start with the boot song from <theme>/sound/boot.txt
++		std::string flag = sys().isRunFromSD() ? "sd:/_nds/TWiLightMenu/cache/music/lekker_boot.flag" : "fat:/_nds/TWiLightMenu/cache/music/lekker_boot.flag";
++		if (access(flag.c_str(), F_OK) == 0) {
++			remove(flag.c_str());
++			FILE *b = fopen((tfn().uiDirectory() + "/sound/boot.txt").c_str(), "rb");
++			int bt = 0;
++			if (b) { if (fscanf(b, "%d", &bt) != 1) bt = 0; fclose(b); }
++			if (bt >= 1 && bt <= lkTrackCount) {
++				for (int i = 0; i < lkTrackCount; i++) if (lkOrder[i] == bt - 1) { lkOrder[i] = lkOrder[0]; lkOrder[0] = bt - 1; break; }
++			}
++		}
++		lkSaveState();
++	}
++}
++
++bool SoundControl::lekkerHasPlaylist() { lkCount(); return lkTrackCount > 0; }
++
++static FILE *lkOpenTrack(int i) {
++	FILE *f = fopen(lkTrackPath(i).c_str(), "rb");
++	if (f) fseek(f, 0x2C, SEEK_SET);
++	return f;
++}
++
++// move dir songs through the shuffled order (reshuffling after the last one)
++static int lkStep(int dir) {
++	int cur = lkOrder[lkPos];
++	lkPos += dir;
++	if (lkPos >= lkTrackCount) lkShuffle(cur);
++	if (lkPos < 0) lkPos = lkTrackCount - 1;
++	return lkOrder[lkPos];
++}
++
++void SoundControl::lekkerSkip(int dir) {
++	lkCount();
++	if (lkTrackCount <= 0 || !stream_source) return;
++	FILE *f = lkOpenTrack(lkStep(dir));
++	if (!f) return;
++	// stop, drop the ~4 s of buffered audio from the old song, refill from the new one, restart: instant switch
++	const bool wasPlaying = stream_is_playing;
++	if (wasPlaying) { stream_is_playing = false; mmStreamClose(); }
++	fclose(stream_source);
++	stream_source = f;
++	stream_start_source = f;
++	seekPos = 0x2C;
++	resetStreamSettings();
++	fread((void*)play_stream_buf, sizeof(s16), STREAMING_BUF_LENGTH, stream_source);
++	fread((void*)fill_stream_buf, sizeof(s16), STREAMING_BUF_LENGTH, stream_source);
++	loopingPoint = true;
++	if (wasPlaying) { stream_is_playing = true; mmStreamOpen(&stream); SetYtrigger(0); }
++	lkSaveState();
++}
++
+ void SoundControl::loadStream(const bool prepMsg) {
+ 	if (ms().dsiMusic == 0 || ms().theme == TWLSettings::EThemeSaturn) {
+ 		return;
+@@ -265,6 +371,20 @@ void SoundControl::loadStream(const bool prepMsg) {
+ 						break;
+ 				}
+ 				if (customSkin) {
++					lkCount();
++					if (lkTrackCount > 0) {   // LEKKER playlist
++						stream_source = lkOpenTrack(lkOrder[lkPos]);
++						if (stream_source) {
++							u16 rate = 22050;
++							fseek(stream_source, 0x18, SEEK_SET);
++							fread(&rate, sizeof(u16), 1, stream_source);
++							stream.sampling_rate = rate;
++							stream.format = MM_STREAM_16BIT_MONO;
++							seekPos = 0x2C;
++							fseek(stream_source, 0x2C, SEEK_SET);
++							break;
++						}
++					}
+ 					std::string musicStartPath = TFN_START_SOUND_BG;
+ 					std::string musicPath = TFN_SOUND_BG;
+ 					std::string cacheStartPath = TFN_START_SOUND_BG_CACHE;
+@@ -542,6 +662,10 @@ volatile void SoundControl::updateStream() {
+ 		// If we don't read enough samples, loop from the beginning of the file.
+ 		instance_filled = fread((s16*)fill_stream_buf + filled_samples, sizeof(s16), instance_to_fill, loopingPoint ? stream_source : stream_start_source);		
+ 		if (instance_filled < instance_to_fill) {
++			if (lkTrackCount > 0) {   // LEKKER playlist: next song
++				FILE *f = lkOpenTrack(lkStep(1));
++				if (f) { fclose(stream_source); stream_source = f; stream_start_source = f; lkSaveState(); }
++			}
+ 			fseek(stream_source, seekPos, SEEK_SET);
+ 			instance_filled += fread((s16*)fill_stream_buf + filled_samples + instance_filled,
+ 				 sizeof(s16), (instance_to_fill - instance_filled), stream_source);
+diff --git a/romsel_dsimenutheme/arm9/source/sound.h b/romsel_dsimenutheme/arm9/source/sound.h
+index 39dab6b..88d3c72 100644
+--- a/romsel_dsimenutheme/arm9/source/sound.h
++++ b/romsel_dsimenutheme/arm9/source/sound.h
+@@ -38,6 +38,8 @@ class SoundControl {
+         volatile void updateStream();
+ 
+         void loadStream(const bool prepMsg);
++        void lekkerSkip(int dir);   // LEKKER playlist: -1 prev, +1 next
++        bool lekkerHasPlaylist();
+         void beginStream();
+         void stopStream();
+         void unloadStream();
+diff --git a/title/arm9/include/soundbank.h b/title/arm9/include/soundbank.h
+index 315add8..7151221 100644
+--- a/title/arm9/include/soundbank.h
++++ b/title/arm9/include/soundbank.h
+@@ -1,6 +1,7 @@
+-#define SFX_DSBOOT	0
+-#define SFX_DSIBOOT	1
+-#define SFX_SELECT	2
+-#define MSL_NSONGS	0
+-#define MSL_NSAMPS	3
+-#define MSL_BANKSIZE	3
++#define SFX_DSBOOT	0
++#define SFX_DSIBOOT	1
++#define SFX_SELECT	2
++#define SFX_WINK	3
++#define MSL_NSONGS	0
++#define MSL_NSAMPS	4
++#define MSL_BANKSIZE	4
+diff --git a/title/arm9/source/bootsplash.cpp b/title/arm9/source/bootsplash.cpp
+index 0d0cd1a..2de1d5a 100644
+--- a/title/arm9/source/bootsplash.cpp
++++ b/title/arm9/source/bootsplash.cpp
+@@ -1,4 +1,6 @@
+ #include "bootsplash.h"
++#include <stdio.h>
++#include <sys/stat.h>
+ #include <nds.h>
+ #include <maxmod9.h>
+ 
+@@ -156,6 +158,8 @@ void bootSplashDSi(void) {
+ 	if ((!custom && ms().macroMode) || (splash.loopForever() && healthSafety.loopForever())) {
+ 		for (int i = 0; i < 60 * 3 && !keysDown(); i++) {
+ 			swiWaitForVBlank();
++			static bool lekkerTing2 = false;
++			if (custom && !lekkerTing2 && healthSafety.currentFrame() >= 14) { snd().playWink(); lekkerTing2 = true; }   // LEKKER: TING on the wink frame
+ 			//loadROMselectAsynch();
+ 			scanKeys();
+ 
+@@ -170,8 +174,10 @@ void bootSplashDSi(void) {
+ 		}
+ 	} else {
+ 		u16 pressed = 0;
++		bool lekkerTing = false;
+ 		while (!(splash.finished() && healthSafety.finished()) && !(pressed & KEY_START)) {
+ 			swiWaitForVBlank();
++			if (custom && !lekkerTing && healthSafety.currentFrame() >= 14) { snd().playWink(); lekkerTing = true; }   // LEKKER: TING on the wink frame
+ 			//loadROMselectAsynch();
+ 			scanKeys();
+ 			pressed = keysDown();
+@@ -214,6 +220,15 @@ void bootSplashDSi(void) {
+ }
+ 
+ void bootSplashInit(void) {
++	{   // LEKKER: cold boot -> the menu starts with the boot song (see romsel sound.cpp)
++		const char *dir = sys().isRunFromSD() ? "sd:/_nds/TWiLightMenu/cache/music" : "fat:/_nds/TWiLightMenu/cache/music";
++		mkdir(sys().isRunFromSD() ? "sd:/_nds/TWiLightMenu/cache" : "fat:/_nds/TWiLightMenu/cache", 0777);
++		mkdir(dir, 0777);
++		char path[96];
++		snprintf(path, sizeof path, "%s/lekker_boot.flag", dir);
++		FILE *lf = fopen(path, "wb");
++		if (lf) fclose(lf);
++	}
+ 	videoSetMode(MODE_5_2D);
+ 	videoSetModeSub(MODE_5_2D);
+ 	vramSetBankA(VRAM_A_MAIN_BG);
+diff --git a/title/arm9/source/graphics/graphics.cpp b/title/arm9/source/graphics/graphics.cpp
+index f0b1ced..ac569f4 100644
+--- a/title/arm9/source/graphics/graphics.cpp
++++ b/title/arm9/source/graphics/graphics.cpp
+@@ -225,8 +225,8 @@ void runGraphicIrq(void) {
+ 
+ 	*(u16*)(0x0400006C) |= BIT(14);
+ 	*(u16*)(0x0400006C) &= BIT(15);
+-	SetBrightness(0, 31);
+-	SetBrightness(1, 31);
++	SetBrightness(0, -31);
++	SetBrightness(1, -31);
+ 	if (ms().macroMode) {
+ 		lcdMainOnBottom();
+ 		powerOff(PM_BACKLIGHT_TOP);
+diff --git a/title/arm9/source/main.cpp b/title/arm9/source/main.cpp
+index 2424288..2991fbb 100644
+--- a/title/arm9/source/main.cpp
++++ b/title/arm9/source/main.cpp
+@@ -49,7 +49,7 @@ bool nandMounted = false;
+ 
+ bool renderScreens = false;
+ bool fadeType = false; // false = out, true = in
+-bool fadeColor = true; // false = black, true = white
++bool fadeColor = false; // false = black, true = white
+ extern bool controlTopBright;
+ extern bool controlBottomBright;
+ 
+@@ -120,7 +120,7 @@ void doPause(void)
+ 
+ void loadMainMenu()
+ {
+-	fadeColor = true;
++	fadeColor = false;
+ 	controlTopBright = true;
+ 	controlBottomBright = true;
+ 	fadeType = false;
+@@ -139,7 +139,7 @@ void loadMainMenu()
+ 
+ void loadROMselect(void)
+ {
+-	fadeColor = true;
++	fadeColor = false;
+ 	controlTopBright = true;
+ 	controlBottomBright = true;
+ 	fadeType = false;
+@@ -231,8 +231,8 @@ void unlaunchRomBoot(std::string_view rom) {
+ 	*(u32*)(0x02000810) = 0;			// Unlaunch Flags
+ 	*(u32*)(0x02000810) |= BIT(0);		// Load the title at 2000838h
+ 	*(u32*)(0x02000810) |= BIT(1);		// Use colors 2000814h
+-	*(u16*)(0x02000814) = 0x7FFF;		// Unlaunch Upper screen BG color (0..7FFFh)
+-	*(u16*)(0x02000816) = 0x7FFF;		// Unlaunch Lower screen BG color (0..7FFFh)
++	*(u16*)(0x02000814) = 0x0000;		// Unlaunch Upper screen BG color (0..7FFFh)
++	*(u16*)(0x02000816) = 0x0000;		// Unlaunch Lower screen BG color (0..7FFFh)
+ 	toncset((u8*)0x02000818, 0, 0x20+0x208+0x1C0);		// Unlaunch Reserved (zero)
+ 	for (uint i = 0; i < std::min(path.length(), 0x103u); i++) {
+ 		((char16_t*)0x02000838)[i] = path[i];		// Unlaunch Device:/Path/Filename.ext (16bit Unicode,end by 0000h)
+@@ -3042,7 +3042,7 @@ int titleMode(void)
+ 		runGraphicIrq();
+ 		if (screenmode == 1) {
+ 			//unloadNds9iAsynch();
+-			fadeColor = true;
++			fadeColor = false;
+ 			controlTopBright = true;
+ 			controlBottomBright = true;
+ 			fadeType = false;
+diff --git a/title/arm9/source/sound.cpp b/title/arm9/source/sound.cpp
+index 89f961e..9f03739 100644
+--- a/title/arm9/source/sound.cpp
++++ b/title/arm9/source/sound.cpp
+@@ -92,7 +92,7 @@ extern volatile s32 streaming_buf_ptr;
+ extern char debug_buf[256];
+ #endif
+ 
+-char soundBank[0x4C000] = {0};
++char soundBank[0x5A000] = {0};   // LEKKER: enlarged for the wink sound
+ bool soundBankInited = false;
+ 
+ SoundControl::SoundControl()
+@@ -161,6 +161,7 @@ SoundControl::SoundControl()
+ 	const bool regularDS = (sys().isRegularDS() && !ms().oppositeSplash) || (!sys().isRegularDS() && ms().oppositeSplash);
+ 	mmLoadEffect( (regularDS || ms().macroMode) ? SFX_DSBOOT : SFX_DSIBOOT );
+ 	mmLoadEffect( SFX_SELECT );
++	mmLoadEffect( SFX_WINK );
+ 
+ 	if (regularDS || ms().macroMode) {
+ 		snd_dsiboot = {
+@@ -180,6 +181,14 @@ SoundControl::SoundControl()
+ 		};
+ 	}
+ 
++	snd_wink = {
++		{ SFX_WINK } ,			// id
++		(int)(1.0f * (1<<10)),	// rate
++		0,		// handle
++		255,	// volume
++		128,	// panning
++	};
++
+ 	snd_select = {
+ 		{ SFX_SELECT } ,			// id
+ 		(int)(1.0f * (1<<10)),	// rate
+@@ -213,6 +222,7 @@ SoundControl::SoundControl()
+ 
+ mm_sfxhand SoundControl::playDSiBoot() { return mmEffectEx(&snd_dsiboot); }
+ mm_sfxhand SoundControl::playSelect() { return mmEffectEx(&snd_select); }
++mm_sfxhand SoundControl::playWink() { return mmEffectEx(&snd_wink); }
+ 
+ void SoundControl::beginStream() {
+ 	// open the stream
+diff --git a/title/arm9/source/sound.h b/title/arm9/source/sound.h
+index e4b6915..0142633 100644
+--- a/title/arm9/source/sound.h
++++ b/title/arm9/source/sound.h
+@@ -16,6 +16,7 @@ class SoundControl {
+         SoundControl();
+         mm_sfxhand playDSiBoot();
+         mm_sfxhand playSelect();
++        mm_sfxhand playWink();
+         
+         // Refill the stream buffers
+         volatile void updateStream();
+@@ -28,6 +29,7 @@ class SoundControl {
+     private:
+         mm_sound_effect snd_dsiboot;
+         mm_sound_effect snd_select;
++    mm_sound_effect snd_wink;
+         mm_stream stream;
+         bool stream_is_playing;
+         FILE* stream_source;

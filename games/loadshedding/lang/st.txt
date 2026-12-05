@@ -1,0 +1,141 @@
+Ho lefifi! Thotshe ya mohala wa hao e bonesa tsela, empa e qeta betri kapele.
+Motlakase o timilwe jwale. Dula leseding, bru!
++%d O PHONYOHILE!
+Tshwara menwana!
+Tjhaja ntho tsohle!
+Hotetsa dikerese!
+Eish, ho qala ho ba thata.
+Hayibo! Boemo 6!
+Boemo 7?! Sjoe...
+BOEMO 8! Matha, bru, MATHA!
+PowerCo e ya Boemong %d ho tloha jwale. %s
+Ho sa ntse ho le Boemo 8. PowerCo e re 'ka maswabi ka tshitiso'.
+Motlakase o tla tima ka metsotswana e 10! Tjhaja hona jwale.
++25 BOOF!
+Tjhe!
+Mokoti!
+JENERETA!
+INFETA!
+KERESE!
+LETSATSI!
+Jenereitara! Ha e emiswe + makenete. Vroom vroom!
+Infeta! Betri ya hao e ke ke ya fela nakwana.
+Kerese! Sedikadikwe se seholo sa lesedi lefifing.
+Phanele ya letsatsi! E o tjhaja ha o ntse o matha.
+Matla a tlatsetso
+Betri
+Betri e setse 20%. Nka di-power bank le dibetri!
+10%! Mohala wa hao o haufi le ho shwa, bru!
+Thipi
+Ama TLOLA (kapa o tobetse A, B kapa Hodimo) ho tlola moqomo!
+TLOLA!
+Ama TLOLA hape o le moyeng ho TLOLA HABEDI. Nka tjhelete e hodimo!
+TLOLA HABEDI!
+Tshwara THELLA (kapa o tobetse Tlase) ho inama ka tlasa heke!
+THELLA!
+Hlokomela! Ntja e lokolohileng! Dintja di mathela ho wena - tlola kapele.
+Mekoti hohle! Ho thula hanngwe papadi e fedile.
++35% E TJHAJILWE!
+Sebaka sa ho tjhaja
+O tjhajile lebenkeleng! +35% betri le dintlha tse 250.
+SEBAKA SA HO TJHAJA ka pele! Se fete pele motlakase o tima ho fumana +35%.
+BOEMO %d
+BETRI E TLASE!
+MABONE A TIMA KA
+MOTLAKASE O KGUTLA KA %d
+BOEMO %d!
+HO TIMWA HO LATELANG
+MOTLAKASE O KGUTLA KA
+MOTLAKASE O TIMILE!
+MOTLAKASE O KGUTLILE!
+BOEMO
+INFETA
+THOTSHE E TUKA
+BETRI
+DINTLHA
+DINTLHA
+SEBAKA SA HO TJHAJA: %d m
+O tla fihla!
+Hole haholo...
+Thotshe e tuka - betri e fela kapele!
+O tjhajilwe! Sharp sharp.
+Tswela pele o matha, mpheti!
+Tswela pele
+Qala hape
+Kgutlela qalong
+E EMISITSWE
+Le moqhobi o hloka ho phomola.
+Shedule e emisitswe
+Eish! Mohala o shwele!
+Eish! Papadi e fedile!
+Papadi e fedile
+PAPADI E FEDILE!
+Eish, ho thula hanngwe mme ho fedile!
+Betri e fedile
+Ho timwa ha motlakase ha Boemo 1 kajeno. Fihla hae pele mohala wa hao o shwa!
+Ho timwa ha motlakase ha Boemo 1 ho qala haufinyane. Matha, bru!
+Dumela!
+Boloka mohala wa hao o phela!
+Ama TLOLA kapa o tobetse A
+Tshwara THELLA kapa o tobetse Tlase
+Motlakase o timile? Dula leseding
+Nka matla a tlatsetso a benyang
+Fihla lebenkeleng la ho tjhaja!
+0% betri = papadi e fedile
+Ama hape o le moyeng: tlola habedi
+Inama ka tlasa diheke le dithapo
+Maemo 1 ho isa ho 8 a potlaka
+Ka nngwe e pholosa ho matha ha hao
+Ho thula hanngwe = papadi e fedile!
+Thula eng kapa eng = papadi e fedile!
+Thotshe e tuka = betri e fela kapele
+Jeni
+Infeta
+Kerese
+Letsatsi
+Pshatla!
+Ha e fele
+Lesedi
+Tjhaja
+Dintlha = dimetara + Diranta + dibonase
+DINTLHA TSE PHAHAMENG
+Ha ho dintlha hajwale!
+Eya o mathe pele motlakase o tima, bru.
+%dm  Bm.%d
+Dipalo tsa hao
+Bohole bo botle: %d m
+Boemo bo phahameng boo o phonyohileng ho bona: %d
+Ho matha: %d
+Dintlha di bolokwa ho SD.
+(Ha ho karete ya SD: dintlha ha di bolokwe)
+Morao
+DINTLHA TSA BA 5 BA HODIMO!
+Kenya ditlhaku tsa hao tsa pele
+O phonyohile Boemo 8! O mpheti!
+O phonyohile Boemo %d!
+Mpheti wa sebaka sa ho tjhaja (%dx)!
+Ha ho le lengwalo!
+O rua! R%d ka pokothong ya hao
+Mobokelli wa matla a tlatsetso!
+O mathile lefifing la %d
+=
+Eish, mohala o shwele kapele. Hape!
+Matha hape
+Qalo
+DINTLHA TSE NTJHA TSE PHAHAMENG!
+MOHALA O SHWELE!
+Bohole  %d m
+Diranta  R%d
+O fihlile  Boemong %d
+E ntle  %d m
+Kakaretso ya ho matha
+Dibaka tsa ho tjhaja: %d   Ho thula: %d
+Matla a tlatsetso: %d   Lefifi: %d
+Bapala
+Mokgwa wa ho bapala
+Dintlha tse phahameng
+Tswa
+E NTLE %d
+jwale
+TLOLA
+THELLA

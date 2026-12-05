@@ -1,0 +1,141 @@
+Ku munyama! Thoche ya riqingho ra wena yi voningela ndlela, kambe yi heta bethri hi ku hatlisa.
+Gezi ri timiwile sweswi. Tshama eku vonakaleni, bru!
++%d U PONILE!
+Khoma tikondzo!
+Chaja hinkwaswo!
+Hlanganisa makerere!
+Eish, swi sungula ku tika.
+Hayibo! Xiyimo 6!
+Xiyimo 7?! Sjoe...
+XIYIMO 8! Tsutsuma, bru, TSUTSUMA!
+PowerCo yi ya eka Xiyimo %d ku sukela sweswi. %s
+Ha ha ri eka Xiyimo 8. PowerCo yi ri 'hi khomela hi ku ku kavanyeta'.
+Gezi ri ta tima hi tisekoni ta 10! Chaja sweswi-sweswi.
++25 BOOF!
+E-e!
+Mugodi!
+JENERETHA!
+INVETHA!
+KERERE!
+DYAMBU!
+Jenereta! A swi yimisiwi + magineti. Vroom vroom!
+Invetha! Bethri ra wena a ri nge heli nkarhinyana.
+Kerere! Xirhendzevutana lexikulu xa ku vonakala emunyameni.
+Phanele ya dyambu! Yi ku chaja loko u tsutsuma.
+Matimba yo engetela
+Bethri
+Bethri ri sale 20%. Teka ti-power bank ni tibethri!
+10%! Riqingho ra wena ri kusuhi ni ku fa, bru!
+Xithipi
+Khumba TLULA (kumbe u tshikilela A, B kumbe Ehenhla) ku tlula moqomo!
+TLULA!
+Khumba TLULA nakambe u ri emoyeni ku TLULA KAMBIRHI. Teka mali ya le henhla!
+TLULA KAMBIRHI!
+Khoma RHETELA (kumbe u tshikilela Ehansi) ku korhama ehansi ka nyangwa!
+RHETELA!
+Tivonele! Mbyana leyi ntshunxekeke! Timbyana ti tsutsumela eka wena - tlula ka ha ri nkarhi.
+Migodi hinkwako! Ku ba kan'we mutlango wu herile.
++35% YI CHAJIWILE!
+Ndhawu yo chaja
+U chajile exitolo! +35% bethri ni tinhlayo ta 250.
+NDHAWU YO CHAJA emahlweni! Yi hundze gezi ri nga si tima ku kuma +35%.
+XIYIMO %d
+BETHRI RI LE HANSI!
+MAVONI MA TIMA HI
+GEZI RI VUYA HI %d
+XIYIMO %d!
+KU TIMIWA LOKU LANDZELAKA
+GEZI RI VUYA HI
+GEZI RI TIMILE!
+GEZI RI VUYILE!
+XIYIMO
+INVETHA
+THOCHE YI PFURHA
+BETHRI
+TINHLAYO
+TINHLAYO
+NDHAWU YO CHAJA: %d m
+U ta fika!
+Ekule swinene...
+Thoche yi pfurha - bethri ri hela hi ku hatlisa!
+U chajiwile! Sharp sharp.
+Yisa emahlweni u tsutsuma, nhenha!
+Yisa emahlweni
+Sungula nakambe
+Tlhelela eku sunguleni
+YIMISIWILE
+Hambi ni mutsutsumi u lava ku wisa.
+Shedule yi yimisiwile
+Eish! Riqingho ri file!
+Eish! Mutlango wu herile!
+Mutlango wu herile
+MUTLANGO WU HERILE!
+Eish, ku ba kan'we kutani swi herile!
+Bethri ri herile
+Ku timiwa ka gezi ka Xiyimo 1 namuntlha. Fika ekaya riqingho ra wena ri nga si fa!
+Ku timiwa ka gezi ka Xiyimo 1 ku sungula ku nga ri khale. Tsutsuma, bru!
+Avuxeni!
+Hlayisa riqingho ra wena ri hanya!
+Khumba TLULA kumbe u tshikilela A
+Khoma RHETELA kumbe u tshikilela Ehansi
+Gezi ri timile? Tshama eku vonakaleni
+Teka matimba yo engetela lama vangamaka
+Fika exitolo xo chaja!
+0% bethri = mutlango wu herile
+Khumba nakambe u ri emoyeni: tlula kambirhi
+Korhama ehansi ka tinyangwa ni tintambhu
+Swiyimo 1 ku ya eka 8 swa hatlisa
+Xin'wana ni xin'wana xi ponisa ku tsutsuma ka wena
+Ku ba kan'we = mutlango wu herile!
+Ba xin'wana ni xin'wana = mutlango wu herile!
+Thoche yi pfurha = bethri ri hela hi ku hatlisa
+Jeni
+Invetha
+Kerere
+Dyambu
+Faya!
+A ri heli
+Ku vonakala
+Chaja
+Tinhlayo = timitara + Tirhandi + tibonasi
+TINHLAYO TA LE HENHLA
+Ka ha ri hava tinhlayo!
+Famba u tsutsuma gezi ri nga si tima, bru.
+%dm  Xy.%d
+Tinhlayo ta wena
+Mpfhuka wo antswa: %d m
+Xiyimo xa le henhla lexi u xi poneke: %d
+Ku tsutsuma: %d
+Tinhlayo ti hlayisiwa eka SD.
+(Ku hava khadi ra SD: tinhlayo a ti hlayisiwi)
+Endzhaku
+TINHLAYO TA VA 5 VA LE HENHLA!
+Nghenisa maletere ya wena yo sungula
+U ponile Xiyimo 8! U nhenha!
+U ponile Xiyimo %d!
+Nhenha ya ndhawu yo chaja (%dx)!
+Ku hava hambi ku ri xikwatsi!
+U fuwile! R%d exikhwameni xa wena
+Muhlengeleti wa matimba yo engetela!
+U tsutsumile emunyameni wa %d
+=
+Eish, riqingho ri file ka ha ri nkarhi. Nakambe!
+Tsutsuma nakambe
+Masungulo
+TINHLAYO LETINTSHWA TA LE HENHLA!
+RIQINGHO RI FILE!
+Mpfhuka  %d m
+Tirhandi  R%d
+U fikile  eka Xiyimo %d
+Yo antswa  %d m
+Nkatsakanyo wa ku tsutsuma
+Tindhawu to chaja: %d   Ku ba: %d
+Matimba yo engetela: %d   Munyama: %d
+Tlanga
+Ndlela yo tlanga
+Tinhlayo ta le henhla
+Huma
+YO ANTSWA %d
+sweswi
+TLULA
+RHETELA

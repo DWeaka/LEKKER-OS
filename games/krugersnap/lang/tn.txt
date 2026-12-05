@@ -1,0 +1,206 @@
+Loeto la moso
+Loeto la motshegare
+Loeto la bosigo
+Tau
+Nkwe
+Tlou
+Nare
+Tshukudu
+Thutlwa
+Pitse ya naga
+Kubu
+Lengau
+Ntšwa ya naga
+Ntšwa ya naga
+Tholo
+Phala
+Kolobe ya naga
+Korwe ya molomo o mosetlha
+Korwe
+Ntsu ya noka
+Ntsu
+E a edimola!
+E a itshupa!
+E a lela!
+E a nwa!
+E a taboga!
+E a tshaba!
+E tlhokometse!
+E a tlola!
+E a fofa!
+Kgosi e robala go fitlha diura di le 20 ka letsatsi. Go rora go utlwala 8 km mo sekgweng!
+E a ikgoga ebile e a iphitlha - e e sa bonweng thata mo go Tse Tlhano tse Dikgolo. Eish, o na le lesego!
+Phologolo e kgolo go gaisa mo lefatsheng. E nwa go fitlha dilitara di le 200 tsa metsi ka letsatsi.
+Dinare di tsamaya ka metlhape e megolo. Batlhokomedi ba bitsa dipoo tse dikgologolo 'dagga boys'.
+Ditshukudu tse ditshweu di fula ka dipounama tsa tsone tse di bophara. Di botlhokwa - di sireletseng!
+Go nwa, thutlwa e tshwanetse go phatlalatsa maoto a yone a maleele - se o tshwanetseng go se tsaya setshwantsho!
+Ga go na dipitse tsa naga di le pedi tse di nang le methalo e e tshwanang - jaaka khoutu ya sekgwa.
+Go 'edimola' ga kubu ke tlhagiso. Meno ao a magolo, heyi!
+Phologolo e e bonako go gaisa: 0 go ya go 100 km/h mo metsotsweng e meraro!
+Dintšwa tsa naga di tsoma jaaka setlhopha. Di mo kotsing ebile go di bona go kgethegile.
+Dipoo tsa tholo di gola dinaka tse di dikologang gabedi le halofo.
+Diphala di ka tlola 3 m kwa godimo le 10 m kgakala - batshameki ba nnete ba sekgwa!
+Dikolobe tsa naga di taboga ka megatla e emisitswe jaaka dieriale tse dinnye tsa radio.
+'Panana e e fofang' ya sekgwa. E rata masalela a braai e e monate.
+Selelo sa yone ke lentswe la nnete la dinoka le matamo a Aforika.
+Radio: \"%s e bonwe kwa pele, bula matlho!\"
+Eish! O ya ka bonako thata - o di tshositse tsa tshaba!
+Ag shame, mosimane yo o robetseng! Go edimola go go monate.
+Go lebelelana le nkwe - eish!
+Utlwa phalafala eo! Ayoba!
+Maoto a a phatlaletseng mo metsing - go montle!
+Meno ao, yoh! Go edimola ga nnete.
+Leba ka moo a tsamayang ka teng! Sharp sharp!
+Setlhopha sa dintšwa tsa naga se tsoma!
+Ditsebe le dinaka tseo, heyi!
+Go tlola! Go tlola go go ntle!
+Panana e e fofang! Lekker.
+Lentswe la Aforika le a fofa!
+Kwa letamong
+Eish, bojang le loapi fela!
+Go lebega sentle... mme phologolo e kae?
+Sekgwa se sentle. Mme ga go na diphologolo, buti.
+Ga go na phologolo mo setshwantshong
+ - ya ntlha!
+Go fifetse thata, eish! Lebisa lebone kwa go yone.
+Go a fifala! Emisa bakkie go bona ditshwantsho tse di bonalang.
+Eish, e iphitlhile kwa morago ga setlhare!
+Eish, mogatla fela!
+Kgakala thata, tsala ya me. Atametsa!
+Gaufi thata - o e kgaotse!
+E beye fa gare nako e e tlang, buti.
+Ayoba, ke setshwantsho!
+Sharp sharp! Seo ke sa lobota la lodge!
+Hayibo! Se tshwanela khabara ya makasine!
+Setshwantsho se se monate, heyi!
+Jaanong seo ke go bona ga nnete!
+Go siame! Ga go a maswe gotlhelele.
+Setshwantsho se se siameng - se godise go bona go feta!
+Lelwapa lotlhe! Atamela, heyi.
+Ee, ke tshimologo... tswelela o leka!
+ Phologolo ya bonase le yone e mo setshwantshong!
+E NTŠHA: %s!
+TSE TLHANO TSE DIKGOLO DI WEDILE!
+Ayoba!! O tsere ditshwantsho tsa Tse Tlhano tse Dikgolo tsotlhe! O bone beche!
+Dumela! Ke Motlhokomedi Thabo. Bona diphologolo kwa godimo fa re kgweetsa.
+Goga mo sebonagatsong kgotsa o dirise D-pad go lebisa.
+Ama SNAP kgotsa o tobetse A go tsaya setshwantsho. Ditshwantsho di le 24 mo roleng!
+Tobetsa L go tsamaya ka iketlo kgotsa go EMA - ditshwantsho tse di tsamayang di a fifala!
+B e atametsa ga 3 go diphologolo tse di kgakala. Tlatsa setshwantsho!
+Bonase ya ditshwantsho tsa tiro - le go bona pele!
+dintlha
+MORAGO
+KA IKETLO
+KGWEETSA
+KA BONAKO
+II EMISA
+AF NOTLELA
+LEBONE
+GO A REKETLA! EMA
+ATAMETSA %dx
+A: e e latelang
+Tswelela
+Simolola loeto gape
+Boela kwa tshimologong
+E EMISITSWE
+Loeto la bosigo! Lebone le latela khamera ya gago - batla matlho a a phatsimang.
+Dumela mo mosong! Sekgwa se a tsoga. A re boneng diphologolo.
+Ura ya gauta, tsala ya me. Lesedi le le itekanetseng la ditshwantsho!
+Eish, filimi e fedile! Boela kwa kampeng o bone senotsididi.
+Filimi e fedile!
+Nako e fedile - boela kwa kampeng. Ke bosigo jang!
+Loeto le weditswe - boela kwa kampeng!
+MAIKAELELO
+LEBISA
+BONA DINTLHA DI LE DINTSI
+LOETO LA BOSIGO
+DITHIPI TSA MOTLHOKOMEDI
+Tsaya ditshwantsho tse di monate tsa diphologolo
+Goga mo sebonagatsong
+Ama SNAP kgotsa o tobetse A
+L / R kgotsa o ame dikere
+Kgolo, fa gare, e dira sengwe!
+Lebone le a go latela
+Bona mefuta yotlhe e le 15
+Ditshwantsho di le 24 - tse di botoka di a fenya
+kgotsa o dirise D-pad go lebisa
+B e a atametsa: 2x kgotsa 3x
+EMA go bona ditshwantsho tse di bonalang
+Diphologolo tse di sa bonweng di fa thata
+Batla matlho a a phatsimang!
+Tse Tlhano tse Dikgolo = beche!
+= dintlha!
+kgotsa
+atametsa
+GO A REKETLA = go fifetse!
+go reketla go le gonnye
+go tsepame = go a bonala
+E a tlola!  x1.6
+E bonwe pele!  x1.5
+E A TLHOKEGA!
+e a tlwaelesega
+ALEBAMO YA GO BONA
+Emisa bakkie mme
+o eme - di a tla!
+< Morago
+Morago
+Pele >
+Weditse
+Setshwantsho se se botoka
+E bonwe - ga go na setshwantsho
+Ga e ise e bonwe
+TSE TLHANO TSE DIKGOLO
+GO BONA GO GO TLHOKEGANG
+Boleng: %d
+E e botoka: %d dintlha
+Tsaya setshwantsho sa phologolo e mo loetong lwa diphologolo go bula tsebe ya yone.
+Tse Tlhano tse Dikgolo
+ALEBAMO YA GO BONA  %d/%d
+Morago (B)
+= Tse Tlhano tse Dikgolo
+DINTLHA TSE DI KWA GODIMO
+Ga go na dintlha jaanong!
+Tsamaya o tseye ditshwantsho tsa diphologolo, motlhokomedi!
+BUKA YA MOTLHOKOMEDI
+Maeto a diphologolo: %d
+Ditshwantsho tse di tserweng: %d
+Alebamo: %d go %d ya mefuta
+Tse Tlhano tse Dikgolo: DI WEDILE!
+Tse Tlhano tse Dikgolo: go sa ntse go batlwa...
+06:00  Bonolo - di le dintsi tse di fulang
+15:30  Lesedi la gauta, dikatse tse di tlhokegang
+19:30  Lebone fela - go thata!
+Dintlha tse di botoka: %d
+Ga go na dintlha - nna wa ntlha!
+TLHOPHA LOETO LA GAGO LA DIPHOLOGOLO
+DINTLHA TSE DINTŠHA TSA GODIMO!
+%d dintlha
+Maemo #%d go 5
+Tsenya ditlhaka tsa gago, motlhokomedi!
+DITLHAKA TSA GAGO
+Gape
+Tshimologo
+FILIMI E FEDILE!
+LOETO LE WEDITSWE
+Ditshwantsho: %d
+Mefuta: %d x 50 = +%d
+LOETO LA TSE TLHANO TSE DIKGOLO: +1000!
+Loeto la Tse Tlhano tse Dikgolo: -
+Tse dintšha mo alebamong: %d
+PALOGOTLHE
+Eish, letsatsi le le thata
+Tswelela!
+Ga go a maswe!
+Loeto le le monate!
+Ayoba motlhokomedi!
+MMAMPODI WA SEKGWA!
+Ga go na ditshwantsho tsa diphologolo lekgetlong leno.
+Thipi: emisa bakkie o tlatse setshwantsho!
+DITSHWANTSHO TSE DI BOTOKA TSA LOETO
+motshameko wa Lekker Studios
+Ka boikgantsho jwa Aforika Borwa
+Tshameka
+Tsela ya go tshameka
+Alebamo
+Dintlha tse di kwa godimo
+Tswa

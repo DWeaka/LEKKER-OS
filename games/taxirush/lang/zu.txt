@@ -1,0 +1,110 @@
+Sawubona mshayeli! KWESOBUNXELE/KWESOKUDLA shintsha imizila, PHEZULU = shesha, PHANSI = bhuleka.
+Abagibeli bakhombisa IZIMPAWU ZESANDLA. Thatha kuphela abafana nebhodi lakho LOMZILA!
+Ngena ku-LAYINI ESEMACELENI eduze kwabo bese ubamba PHANSI ukuze wehlise ijubane.
+SHORT LEFT! Ngena kulayini WESOBUNXELE, yehlisa ijubane bese ucindezela u-X / YEHLISA.
+Irobhothi elibomvu! Ima NGAPHAMBI komugqa omhlophe noma uzohlawuliswa.
+Shaya uphondo ngo-A (noma uthinte UPHONDO) ukusheshisa abagibeli nezilwane!
+Umgodi! Uwushaya ngejubane uzolimaza ithekisi. Eish!
+KULIMELE! %d/3
+PHOO PHOO!
+IKHOMBO x%d
+EISH! UMZILA ONGALUNGILE
+ITHEKISI LIGCWELE! +R50
+Hhayi manje - ngemva kwerobhothi!
+Akekho ofuna ukwehla, mshayeli
+Ngena kulayini WESOBUNXELE!
+Yehlisa ijubane kuqala!
++R%d SHARP SHARP!
+ISIKHATHI SASEKUSENI
+IROBHOTHI ELIBOMVU! INHLAWULO -R50
+Lapha! Ngemva kwerobhothi!
+Eish, ligcwele!
+HAYIBO! QAPHELA!
+EISH! ITHEKISI ELIYIMBANGI!
+EISH! IBHAKKIE!
+EISH! INGOZI!
+EISH! IZIMOTO EZIWELAYO!
+EISH! UMGODI!
+Ouch! Umhlane wami!
+EISH! UMSEBENZI WOMGWAQO!
+EISH! QAPHELA IMBUZI!
+EISH! QAPHELA INKOMO!
+Short left!
+Ngemva kwerobhothi!
+EISH! ISITESHI SAMI!
+EMINI
+ISIKHATHI SAKUSIHLWA
+ISHIFU IPHELILE! 20:00
+UMZILA OMUSHA: %s
+X = YEHLISA
+SHARP! HAMBA!
+IZIHLALO %d/15
+IMOTO
+SHORT LEFT!
+KUMISIWE
+Phumula kancane, mshayeli
+Qhubeka
+Qala kabusha
+Buyela ekuqaleni
+Emuva
+IZIMPAWU ZESANDLA ZETHEKISI
+khomba phezulu
+khomba phansi
+jikijela
+IBHODI lakho
+LOMZILA likhombisa:
+YEHLISA IJUBANE
+eduze kwabo!
+cindezela u-X
+IMA emarobhothini abomvu!
+IMALI YOKUGIBELA
+Shayela ithekisi, uthole amaRandi
+Ishifu iphela ngo-20:00
+imizila / ijubane
+misa
+D-pad kwesobunxele/kwesokudla: shintsha ulayini
+PHEZULU = shesha, PHANSI = bhuleka
+UMZILA wakho
+umgibeli
+KUYAFANA! Mthathe
+Thatha izimpawu zesandla ezifanayo
+Bheka ibhodi lakho LOMZILA
+yehlisa ijubane
+PHOO!
+Ulayini osemaceleni, bese wehlisa ijubane
+Shaya uphondo ngo-A ukubabiza
+\"Short left!\"  Yima ngakwesobunxele
+Cindezela u-X noma uthinte YEHLISA
+Bomvu = IMA
+noma ukhokhe inhlawulo engu-R50
+Izimbobo ezi-3 = KLAAR
+Ima emarobhothini abomvu!
+Gwema imigodi, izimoto, izimbuzi
+AMAPHUZU APHEZULU
+Awekho amaphuzu okwamanje!
+Hamba uyothola amaRandi, mshayeli.
+ABASHAYELI ABAPHEZULU
+Ihholo loDumo leLekker Lines
+IGAMA LAKHO, MSHAYELI?
+D-pad + A, noma uthinte
+ISHIFU IPHELILE!
+Eish, izimbobo ezintathu. Buyela erenki.
+Ukushayela okumnandi! Uphuma ngo-20:00.
+AMAPHUZU AMASHA APHEZULU!
+OKUTHOLAKELE NAMUHLA
+Imali yokugibela namathiphu
+Ibhonasi yedumela (izinkanyezi ezi-%d)
+Ibhonasi yeshifu ephelele
+ISAMBA
+Abagibeli %d   Abehlisiwe %d   Amathekisi agcwele %d
+Ikhombo elihle x%d   Izinhlawulo %d   Izingozi %d
+Shayela futhi
+Ekuqaleni
+A: qhubeka
+Dlala
+Indlela yokudlala
+Amaphuzu aphezulu
+Phuma
+OKUHLE: %s (%s)
+Sawubona! Usulungele ukushayela?
+Lekker Studios - Ngokuziqhenya saseNingizimu Afrika

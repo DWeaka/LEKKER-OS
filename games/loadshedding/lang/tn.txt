@@ -1,0 +1,141 @@
+Go fifile! Thotšhe ya founu ya gago e bonesa tsela, mme e fetsa beteri ka bonako.
+Motlakase o tingwa jaanong. Nna mo leseding, bru!
++%d O FALOTSE!
+Tshwara menwana!
+Tšhaja sengwe le sengwe!
+Gotsa dikerese!
+Eish, go simolola go nna thata.
+Hayibo! Kgato 6!
+Kgato 7?! Sjoe...
+KGATO 8! Taboga, bru, TABOGA!
+PowerCo e ya kwa Kgatong %d go simolola jaanong. %s
+Go sa ntse go le Kgato 8. PowerCo e re 'maswabi ka tshitiso'.
+Motlakase o tla tima mo metsotsweng e le 10! Tšhaja jaanong-jaanong.
++25 BOOF!
+Nnyaa!
+Mosima!
+JENERETHA!
+INFETHA!
+KERESE!
+LETSATSI!
+Jenereitara! Ga o emisiwe + makenete. Vroom vroom!
+Infetha! Beteri ya gago e ka se fele lobakanyana.
+Kerese! Sediko se segolo sa lesedi mo lefifing.
+Phanele ya letsatsi! E a go tšhaja fa o taboga.
+Maatla a tlaleletso
+Beteri
+Beteri e setse 20%. Tsaya di-power bank le dibeteri!
+10%! Founu ya gago e gaufi le go swa, bru!
+Thipi
+Ama TLOLA (kgotsa o tobetse A, B kgotsa Godimo) go tlola moqomo!
+TLOLA!
+Ama TLOLA gape o le mo moweng go TLOLA GABEDI. Tsaya tshelete e e kwa godimo!
+TLOLA GABEDI!
+Tshwara RELELA (kgotsa o tobetse Tlase) go inama ka fa tlase ga kgoro!
+RELELA!
+Tlhokomela! Ntšwa e e gololesegileng! Dintšwa di tabogela kwa go wena - tlola kgantele.
+Mesima gongwe le gongwe! Go thula ga le gangwe motshameko o fedile.
++35% E TŠHAJILWE!
+Lefelo la go tšhaja
+O tšhajile kwa lebenkeleng! +35% beteri le dintlha di le 250.
+LEFELO LA GO TŠHAJA kwa pele! Le fete pele motlakase o tima go bona +35%.
+KGATO %d
+BETERI E KWA TLASE!
+DIPONE DI TIMA MO
+MOTLAKASE O BOA MO %d
+KGATO %d!
+GO TINGWA GO GO LATELANG
+MOTLAKASE O BOA MO
+MOTLAKASE O TIMILE!
+MOTLAKASE O BOILE!
+KGATO
+INFETHA
+THOTŠHE E TUKA
+BETERI
+DINTLHA
+DINTLHA
+LEFELO LA GO TŠHAJA: %d m
+O tla fitlha!
+Kgakala thata...
+Thotšhe e tuka - beteri e fela ka bonako!
+O tšhajilwe! Sharp sharp.
+Tswelela o taboga, mmampodi!
+Tswelela
+Simolola gape
+Boela kwa tshimologong
+E EMISITSWE
+Le motabogi o tlhoka go ikhutsa.
+Shedule e emisitswe
+Eish! Founu e sule!
+Eish! Motshameko o fedile!
+Motshameko o fedile
+MOTSHAMEKO O FEDILE!
+Eish, go thula ga le gangwe mme go fedile!
+Beteri e fedile
+Go tingwa ga motlakase ga Kgato 1 gompieno. Goroga kwa gae pele founu ya gago e swa!
+Go tingwa ga motlakase ga Kgato 1 go simolola go ise go ye kae. Taboga, bru!
+Dumela!
+Boloka founu ya gago e tshela!
+Ama TLOLA kgotsa o tobetse A
+Tshwara RELELA kgotsa o tobetse Tlase
+Motlakase o timile? Nna mo leseding
+Tsaya maatla a tlaleletso a a phatsimang
+Goroga kwa lebenkeleng la go tšhaja!
+0% beteri = motshameko o fedile
+Ama gape o le mo moweng: tlola gabedi
+Inama ka fa tlase ga dikgoro le dithapo
+Dikgato 1 go ya go 8 di a akofa
+Nngwe le nngwe e boloka go taboga ga gago
+Go thula ga le gangwe = motshameko o fedile!
+Thula sepe fela = motshameko o fedile!
+Thotšhe e tuka = beteri e fela ka bonako
+Jeni
+Infetha
+Kerese
+Letsatsi
+Thuba!
+Ga e fele
+Lesedi
+Tšhaja
+Dintlha = dimetara + Diranta + dibonase
+DINTLHA TSE DI KWA GODIMO
+Ga go na dintlha jaanong!
+Tsamaya o tabogele pele motlakase o tima, bru.
+%dm  Kg.%d
+Dipalo tsa gago
+Sekgala se se botoka: %d m
+Kgato e e kwa godimo e o e falotseng: %d
+Go taboga: %d
+Dintlha di bolokwa mo SD.
+(Ga go na karata ya SD: dintlha ga di bolokwe)
+Morago
+DINTLHA TSA BA 5 BA GODIMO!
+Tsenya ditlhaka tsa gago tsa ntlha
+O falotse Kgato 8! O mmampodi!
+O falotse Kgato %d!
+Mmampodi wa lefelo la go tšhaja (%dx)!
+Ga go na le setshwaelo!
+O humile! R%d mo kgetsing ya gago
+Mokgobi wa maatla a tlaleletso!
+O tabogile mo lefifing la %d
+=
+Eish, founu e sule kgantele. Gape!
+Taboga gape
+Tshimologo
+DINTLHA TSE DINTŠHA TSA GODIMO!
+FOUNU E SULE!
+Sekgala  %d m
+Diranta  R%d
+O fitlhile  Kgatong %d
+E e botoka  %d m
+Kakaretso ya go taboga
+Mafelo a go tšhaja: %d   Go thula: %d
+Maatla a tlaleletso: %d   Lefifi: %d
+Tshameka
+Tsela ya go tshameka
+Dintlha tse di kwa godimo
+Tswa
+E E BOTOKA %d
+jaanong
+TLOLA
+RELELA

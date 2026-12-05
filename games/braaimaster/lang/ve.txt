@@ -1,0 +1,164 @@
+Tshopho ya ṅwana wa nngu
+Zwiḽiwa zwa masiari nga Mugivhela
+Ḓuvha 1
+Ḓuvha 2
+Ḓuvha 3
+Ḓuvha 4
+Ḓuvha 5
+Wors na zwitshopho zwa muṱa.\nZwiṱuku nga zwiṱuku!
+Braai ya muṱa nga Swondaha
+Zwiswa: mavhele a shandukiswa luṋa nahone\nmbiya ya vhuswa i fanela u gwedzwa!
+Vhuṱambo ha u sedza rabi
+Vhatikedzi vha ṱoḓa dzisosatie!\nMvula i nga dzima mulilo...
+Braai ya Ḽavhuṱanu vhusiku
+Dzibraaibroodjie nga fhasi ha naledzi.\nMudagasi u a dzimiwa vhusiku honovhu!
+Vhuṱambo ha Ḓuvha ḽa Mvelele
+Braai khulwane-khulwane ya ṅwaha!\nTshiṅwe na tshiṅwe tshi nga itea.
+Nḓila ya vhuṱambo
+A i fheli
+Bvelaphanḓa na vhuṱambo tshifhinga\ntshilapfu nga hune na kona!
+Yoh, zwo naka!
+Zwino ri a amba!
+Zwo fhelela, buti!
+Thiphi ya u ṱavhanya!
+Khombo x%d
+Ndaa!
+Heyi bru!
+Eish, ndi a fa nga nḓala!
+Ṱavhanyani, buti!
+Naa zwo vhibva?
+Aiwa munna, ḓani!
+Thumbu yanga i a lila!
+Eish! Ndi ya hayani!
+Zwi kha ḓi vha zwa tala!
+Zwo swa! Ṋeani mmbwa
+Bodo ḽo ḓala!
+Zwo fhelela!
+Zwo vhibva vhukuma
+Mmbwa yavhuḓi!
+Zwiḽiwa zwa mmbwa!
+Whoosh!
+Vhuswa ho vhibva!
+Jakkals o dzhia %s!
+wors
+tshinekhi
+Jakkals o tswa kha giriḽi!
+A hu na tsha u tswa... *u a nukhedza*
+Eish, mvula i a na!
+Vhulungani mulilo uyo u tshi duga!
+Mvula yo ima
+Sharp, ri humela kha braai!
+MUDAGASI WO DZIMIWA!
+Bikani nga tshedza tsha malasha!
+Mudagasi wo vhuya!
+Zwo swa!
+Zwo khiyiwa
+Hai ṋamusi
+Giriḽi ḽo ḓala!
+A hu na khuni
+VHUṰAMBO Ḽv%d
+ḒUVHA %d
+Kokodzani BOEREWORS u bva kha thirei ni i vhee kha giriḽi!
+Hu vhibva fhasi fhedzi. Musi bara ya fhasi i tshi vha GOLODO, I KWAMENI ni i shandukise!
+Lekker! Zwino bikani lunwe lurumbu u swika lu tshi vha golodo...
+Thungo dzoṱhe dzi golodo! I kokodzeni ni i ise kha bodo ḽa U ṊEA.
+Sharp! Vhulungani mulilo u tshi fhisa: kokodzani khuni kha malasha kana ni kwanye malasha nga u ṱavhanya.
+Oops, zwo swa! Zwi kokodzeni ni zwi ise kha ndilo ya mmbwa ni lingedze hafhu.
+SHANDUKISA!
+ZWO VHIBVA
+GWEDZA
+lindelani...
+Mulilo u fhasi! Engedzani khuni / kwanyani malasha
+Zwi a fhisa vhukuma!
+Kwamani ni i pandele!
+NḒILA YA VHUṰAMBO
+Tshipikwa: R%d
+Mbilu dzi 3 - ni nga konḓelela tshifhinga tshingafhani?
+Vhuimo %d!
+Vhaeni vhanzhi vha re na nḓala vha a swika
+Ḓuvha ḽi a kovhela...
+Ndi matsheloni!
+Mavhone o tshena!
+Vhuṱambo vhu a bvelaphanḓa
+Dzioda dza u fhedza!
+Hu sala sekondo dza 20
+Tshifhinga tsho fhela!
+Braai yo naka, muṋe!
+Vhuṱambo ho fhela!
+Vhaeni vho vhuyelela hayani vha na nḓala!
+Kwamani u thoma!
+ZWO IMISWA
+Nama i a ni lindela, buti
+Bvelaphanḓa
+Thoma hafhu
+Humela mathomoni
+Tamba
+Nḓila ya u tamba
+Zwikoro zwa nṱha
+Bva
+v1.0  -  Nga u ḓikukumusa ha Afrika Tshipembe
+FHASI
+ZWO NAKA
+ZWI A FHISA
+Ṋeani vhaeni vhoṱhe vha re na nḓala
+vha sa athu fhelelwa nga u konḓelela
+Kundani tshipikwa tsha ḓuvha
+Kokodzani nama ni i vhee kha giriḽi
+u bva kha thirei kha tshanḓa tsha monde
+dzhia + vhea
+Tala
+Vhukati
+GOLODO!
+Vhukuma
+Zwo swa
+Kwamani ni shandukise musi zwi golodo
+Thungo dzoṱhe dzi golodo = ZWO FHELELA!
+shandukisa
+lurumbu 2
+lurumbu 1
+ZWO FHELELA!
+Kokodzani zwiḽiwa zwo vhibvaho u ya kha U ṊEA
+Zwo swa? Ṋeani mmbwa
+Mulilo u fhasi? Kokodzani khuni
+kana ni kwanye malasha nga u ṱavhanya
+khuni
+kwanya
+WHOOSH!
+kwanya kwanya kwanya!
+lurumbu 1 > 2 > 3 > 4
+Mavhele: shandukisani thungo dzoṱhe dza 4
+Vhuswa: kwanyani mbiya u gwedza
+gwedza
+zwi a gwedzwa...
+VHUSWA HO VHIBVA! Zwipiḓa zwa 3
+Mvula i rotholela mulilo
+bikani nga tshedza tsha malasha
+Kwamani mmbwa ni i pandele!
+I tswa nama yaṋu!
+Nḓila ya vhuṱambo
+Ḓuvha %d
+ZWIKORO ZWA NṰHA
+Vhaṋe vha braai vha 5 vha nṱha
+A hu athu u vha na zwikoro!
+Hoṱolani braai ni vhee tshaṋu.
+Murahu
+Tshipikwa R%d   -   %d:%02d
+Wanani naledzi kha ḓuvha ḽo fhiraho!
+A hu na tshifhinga - vhuṱambo vhu a bvelaphanḓa! Masiari a vha vhusiku, mvula na u dzimiwa ha mudagasi zwi a ḓa zwa ṱuwa. Lovhelwa nga vhaeni vha 3 vhuṱambo vhu a fhela.
+Vulani: wanani naledzi kha Ḓuvha 3
+NANGANI BRAAI YAṊU
+Ḓuvha ḽi tevhelaho
+Tambani hafhu
+Menyu khulwane
+Eish! A zwi athu u swika...
+Ḓuvha ḽo fhela!
+Vhuṱambo ho dzhia %d:%02d
+%s - tshipikwa R%d
+Vhaeni vho ṋewaho: %d
+Zwiḽiwa zwo fhelelaho: %d    Dzithiphi: R%d
+Vhaeni vho sinyuwaho: %d
+ZWIKORO ZWIṄWE ZWA NṰHA!
+Ayoba! Braai khulwane!
+Muṋe wa Braai! Sharp sharp!
+Lingedzani hafhu, ni a kona!
+Ndi jol khulwane!

@@ -1,0 +1,164 @@
+Itjhopho yemvana
+Ukudla kwemini ngoMgqibelo
+Ilanga 1
+Ilanga 2
+Ilanga 3
+Ilanga 4
+Ilanga 5
+Iwors neentjhopho zomndeni.\nKancani kancani!
+Ibraai yomndeni ngeSondo
+Okutjha: umbila uphendulwa kane begodu\nibhodo lephuthu kufuze lixutjhwe!
+Umnyanya wokuqala umbhoxo
+Abalandeli bafuna iinsosatie!\nIzulu lingacima umlilo...
+Ibraai yangoLesihlanu ebusuku
+Iinbraaibroodjie ngaphasi kweenkwekwezi.\nUgezi uyacinywa namhlanje ebusuku!
+Umnyanya welanga lamaGugu
+Ibraai ekulu khulu yomnyaka!\nNanyana yini ingenzeka.
+Imodi yomnyanya
+Ayipheli
+Ragela phambili nomnyanya isikhathi\neside ngendlela ongakghona ngayo!
+Yoh, kumnandi!
+Nje sesikhuluma!
+Kuphelele, bhuti!
+Ithiphu esheshako!
+Ikhombo x%d
+Lotjha!
+Heyi bru!
+Eish, ngilambe khulu!
+Rhabisa, bhuti!
+Sekuvuthiwe na?
+Hhayi bo, woza!
+Isisu sami siyakhala!
+Eish! Ngiya ekhaya!
+Kusaluhlaza!
+Kutjhile! Nikela inja
+Ibhodi lizele!
+Kuphelele!
+Kuvuthwe khulu
+Inja ehle!
+Ukudla kwenja!
+Whoosh!
+Iphuthu selivuthiwe!
+UJakkals uthethe i-%s!
+iwors
+isinekhi
+UJakkals utjhontjhe egridini!
+Akukho okutjhontjhwako... *uyanuka*
+Eish, liyana!
+Gcina umlilo loyo uvutha!
+Izulu lijamile
+Sharp, sibuyela ebraaini!
+UGEZI UCINYIWE!
+Pheka ngokukhanya kwamalahle!
+Ugezi ubuyile!
+Kutjhile!
+Kukhiyiwe
+Awa namhlanje
+Igridi lizele!
+Azikho iinkuni
+UMNYANYA Izg%d
+ILANGA %d
+Donsa IBOEREWORS usuka ethreyini uyibeke egridini!
+Kuvuthwa ngaphasi kwaphela. Nange ibha engaphasi iba GOLIDE, YITHINTE uyiphendule!
+Lekker! Nje pheka elinye ihlangothi libe golide...
+Amahlangothi womabili agolide! Yidonsele ebhodini LOKUPHAKELA.
+Sharp! Gcina umlilo utjhisa: donsa isigodo emalahleni namkha uhlikihle amalahle msinyana.
+Hawu, kutjhile! Kudonsele esitjeni senja ulinge godu.
+PHENDULA!
+KUVUTHIWE
+XUBA
+linda...
+Umlilo uphasi! Faka isigodo / hlikihla amalahle
+Kutjhisa khulu!
+Thinta uyiqothe!
+IMODI YOMNYANYA
+Umnqopho: R%d
+Iinhliziyo ezi-3 - ungakghodlhelela isikhathi esingangani?
+Izinga %d!
+Kufika iimvakatjhi ezilambileko ezinengi
+Ilanga liyatjhona...
+Lotjha ekuseni!
+Amalambu akhanyisiwe!
+Umnyanya uyaragela phambili
+Ama-oda wokugcina!
+Kusele imizuzwana ema-20
+Isikhathi siphelile!
+Ibraai emnandi, mpetha!
+Umnyanya uphelile!
+Iimvakatjhi zibuyele ekhaya zilambile!
+Thinta bona uthome!
+KUMISIWE
+Inyama iyakulinda, bhuti
+Ragela phambili
+Thoma kabutjha
+Buyela ekuthomeni
+Dlala
+Indlela yokudlala
+Amaphuzu aphezulu
+Phuma
+v1.0  -  Ngokuziqhenya kweSewula Afrika
+PHASI
+KUHLE
+KUTJHISA
+Phakela zoke iimvakatjhi ezilambileko
+ngaphambi kobana ziphelelwe sineke
+Hlula umnqopho welanga
+Donsa inyama uyibeke egridini
+usuka ethreyini ngesinceleni
+thatha + beka
+Luhlaza
+Phakathi
+GOLIDE!
+Khulu
+Kutjhile
+Thinta uphendule nakugolide
+Amahlangothi womabili agolide = KUPHELELE!
+phendula
+ihlangothi 2
+ihlangothi 1
+KUPHELELE!
+Donsa ukudla okuvuthiweko kuye EKUPHAKELENI
+Kutjhile? Nikela inja
+Umlilo uphasi? Donsa isigodo
+namkha uhlikihle amalahle msinyana
+isigodo
+hlikihla
+WHOOSH!
+hlikihla hlikihla hlikihla!
+ihlangothi 1 > 2 > 3 > 4
+Umbila: phendula woke amahlangothi ama-4
+Iphuthu: hlikihla ibhodo bona uxube
+xuba
+kuyaxutjhwa...
+IPHUTHU LIVUTHIWE! Iingcenye ezi-3
+Izulu lipholisa umlilo
+pheka ngokukhanya kwamalahle
+Thinta inja uyiqothe!
+Itjhontjha inyama yakho!
+Imodi yomnyanya
+Ilanga %d
+AMAPHUZU APHEZULU
+Iimpetha zebraai ezi-5 eziphezulu
+Akhona amaphuzu okwanje!
+Basa ibraai ubeke elakho.
+Emuva
+Umnqopho R%d   -   %d:%02d
+Fumana inkwekwezi elangeni elidlulileko!
+Akukho iwatjhi - umnyanya uyaragela phambili! Imini iba busuku, izulu nokucinywa kwegezi kuyeza kuhambe. Lahlekelwa iimvakatjhi ezi-3 umnyanya uphele.
+Vula: fumana inkwekwezi eLangeni 3
+KHETHA IBRAAI YAKHO
+Ilanga elilandelako
+Dlala godu
+Imenyu ekulu
+Eish! Akukafiki...
+Ilanga liphelile!
+Umnyanya uthethe %d:%02d
+%s - umnqopho R%d
+Iimvakatjhi eziphakelweko: %d
+Ukudla okuphelele: %d    Amathiphu: R%d
+Iimvakatjhi ezisilingekeko: %d
+AMAPHUZU AMATJHA APHEZULU!
+Ayoba! Ibraai ehle khulu!
+Mpetha weBraai! Sharp sharp!
+Linga godu, uzokukghona!
+Yeka ijol!

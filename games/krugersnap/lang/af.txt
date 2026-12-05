@@ -1,0 +1,206 @@
+Oggendrit
+Middagrit
+Nagrit
+Leeu
+Luiperd
+Olifant
+Buffel
+Renoster
+Kameelperd
+Sebra
+Seekoei
+Jagluiperd
+Wildehond
+Wildehond
+Koedoe
+Rooibok
+Vlakvark
+Geelbekneushoringvoël
+Neushoringvoël
+Visarend
+Visarend
+Gaap!
+Poseer!
+Trompetter!
+Drink!
+Naelloop!
+Op die vlug!
+Op wag!
+Spring!
+In die vlug!
+Die koning slaap tot 20 uur per dag. 'n Brul trek 8 km ver deur die bos!
+Skaam en geheimsinnig - die skaarsste van die Groot Vyf om te sien. Eish, jy's gelukkig!
+Die grootste landdier. Drink tot 200 liter water per dag.
+Kaapse buffels trek in groot troppe. Veldwagters noem ou bulle 'dagga boys'.
+Witrenosters wei met hul breë vierkantige lippe. Kosbaar - beskerm hulle!
+Om te drink moet 'n kameelperd sy lang bene wyd sprei - 'n gesig om af te neem!
+Geen twee sebras het dieselfde strepe nie - soos 'n strepieskode van die bos.
+'n Seekoei se 'gaap' is eintlik 'n waarskuwing. Daai tande is yslik, hoor!
+Vinnigste landdier: 0 tot 100 km/h in omtrent drie sekondes!
+Wildehonde jag as 'n span. Bedreig en baie spesiaal om te sien.
+Koedoebulle kry spiraalhorings met twee en 'n half draaie.
+Rooibokke kan 3 m hoog en 10 m ver spring - regte bosveld-atlete!
+Vlakvarke draf met hul sterte regop soos klein radio-antennas.
+Die 'vlieënde piesang' van die bosveld. Hou van 'n lekker braai-stukkie.
+Sy roep is die ware stem van Afrika se riviere en watergate.
+Radio: \"%s voor gesien, hou jou oë oop!\"
+Eish! Te vinnig - jy het hulle weggeskrik!
+Ag shame, vaak seun! Lekker gaap.
+Oogkontak met 'n luiperd - eish!
+Hoor daai trompet! Ayoba!
+Wye bene by die water - klassiek!
+Daai tande, yoh! Wat 'n gaap.
+Kyk hoe hardloop hy! Sharp sharp!
+Die wildehondtrop op jag!
+Daai ore en horings, hoor!
+Pronk! Pragtige sprong!
+Die vlieënde piesang! Lekker.
+Die stem van Afrika in die vlug!
+By die watergat
+Eish, net gras en lug!
+Lekker uitsig... maar waar's die dier?
+Mooi bos. Maar geen diere nie, boet.
+Geen dier in die foto
+ - 1ste keer!
+Te donker, eish! Mik die soeklig daarop.
+Vaag! Stop die bakkie vir skerp foto's.
+Eish, dit skuil agter 'n bos!
+Eish, net 'n stert!
+Te ver, my china. Zoem in!
+Te naby - jy het dit afgesny!
+Sit dit in die middel volgende keer, boet.
+Ayoba, wat 'n foto!
+Sharp sharp! Dis vir die lodge se muur!
+Hayibo! Tydskrifvoorblad-materiaal!
+Lekker foto, hoor!
+Nou dis 'n regte waarneming!
+Mooi! Glad nie sleg nie.
+Goeie foto - maak dit groter vir meer!
+Die hele familie! Kom nader, hoor.
+Ja, dis 'n begin... probeer aan!
+ Bonusdier ook in die foto!
+NUUT: %s!
+GROOT VYF VOLTOOI!
+Ayoba!! Jy het die hele Groot Vyf afgeneem! Kenteken verdien!
+Hoesit! Ek is Veldwagter Thabo. Soek diere bo terwyl ons ry.
+Sleep op die soeker of gebruik die D-pad om te mik.
+Tik SNAP of druk A om te skiet. 24 foto's op die rolletjie!
+Druk L om stadiger te ry of te STOP - bewegende foto's is vaag!
+B zoem 3x vir diere ver weg. Vul die foto!
+Bonus vir aksiefoto's - en as jy eerste sien!
+pte
+TRU
+KRUIP
+RY
+JAAG
+II POUSE
+AF SLOT
+SOEKLIG
+BEWERIG! STOP
+ZOEM %dx
+A: volgende
+Gaan voort
+Begin rit oor
+Terug na begin
+POUSE
+Nagrit! Die soeklig volg jou kamera - soek na gloeiende oë.
+Môre! Die bos word wakker. Kom ons soek diere.
+Goue uur, my china. Perfekte lig vir foto's!
+Eish, film is op! Terug kamp toe vir 'n koeldrank.
+Film is op!
+Tyd is verby - terug kamp toe. Wat 'n aand!
+Die rit is klaar - terug kamp toe!
+DIE DOEL
+MIK
+TEL GROOT
+NAGRIT
+VELDWAGTER-WENKE
+Neem lekker dierefoto's
+Sleep op die soeker
+Tik SNAP of druk A
+L / R of tik die ratte
+Groot, in die middel, in aksie!
+Die soeklig volg jou
+Vind al 15 spesies
+24 foto's - beste foto's wen
+of gebruik die D-pad om te mik
+B zoem in: 2x of 3x
+STOP vir skerp foto's
+Skaars diere tel die meeste
+Soek na gloeiende oë!
+Groot Vyf = 'n kenteken!
+= punte!
+of
+zoem
+BEWERIG = vaag!
+bietjie bewerig
+stil = skerp
+Spring!  x1.6
+Eerste gesien!  x1.5
+SKAARS!
+algemeen
+WAARNEMINGS-ALBUM
+Stop die bakkie en
+wag - hulle kom!
+< Vorige
+Terug
+Verder >
+Klaar
+Beste foto
+Gesien - nog geen foto
+Nog nie gesien nie
+GROOT VYF
+SKAARS WAARNEMING
+Waarde: %d
+Beste: %d pte
+Neem 'n foto van hierdie dier op 'n wildrit om sy bladsy oop te sluit.
+Groot Vyf
+WAARNEMINGS-ALBUM  %d/%d
+Terug (B)
+= Groot Vyf
+HOOGSTE TELLINGS
+Nog geen tellings nie!
+Gaan neem foto's van diere, veldwagter!
+VELDWAGTER SE LOGBOEK
+Wildritte: %d
+Foto's geneem: %d
+Album: %d van %d spesies
+Groot Vyf: VOLTOOI!
+Groot Vyf: soek nog...
+06:00  Maklik - baie grasvreters
+15:30  Goue lig, skaars katte
+19:30  Net die soeklig - moeilik!
+Beste telling: %d
+Nog geen telling - wees die eerste!
+KIES JOU WILDRIT
+NUWE REKORD!
+%d punte
+Plek #%d van 5
+Tik jou voorletters in, veldwagter!
+JOU VOORLETTERS
+Weer
+Begin
+FILM IS OP!
+RIT VOLTOOI
+Foto's: %d
+Spesies: %d x 50 = +%d
+GROOT VYF-RIT: +1000!
+Groot Vyf-rit: -
+Nuut in album: %d
+TOTAAL
+Eish, moeilike dag
+Hou aan!
+Nie sleg nie!
+Lekker rit!
+Ayoba veldwagter!
+BOSLEGENDE!
+Hierdie keer geen dierefoto's nie.
+Wenk: stop die bakkie en vul die foto!
+BESTE FOTO'S VAN DIE RIT
+'n Lekker Studios-speletjie
+Trots Suid-Afrikaans
+Speel
+Hoe om te speel
+Album
+Hoogste tellings
+Verlaat

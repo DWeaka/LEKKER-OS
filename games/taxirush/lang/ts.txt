@@ -1,0 +1,110 @@
+Avuxeni muchayeri! XIMATSI/XINENE cinca tindlela, EHENHLA = hatlisa, EHANSI = yimisa.
+Vakhandziyi va komba MINKOMBO YA MAVOKO. Teka ntsena lava fambelanaka na bodo ra wena ra NDLELA!
+Nghena eka NDLELA YA TLHELO ekusuhi na vona u khoma EHANSI ku famba hi ku nonoka.
+SHORT LEFT! Nghena eka ndlela ya XIMATSI, nonoka u tshikilela X / CHIKA.
+Roboto yo tshwuka! Yima EMAHLWENI ka layini wo basa kumbe u ta riha.
+Ba huta hi A (kumbe u khumba HUTA) ku hatlisisa vakhandziyi ni swiharhi!
+Mugodi! U wu ba hi rivilo u ta onha thekisi. Eish!
+YI ONHEKILE! %d/3
+PHOO PHOO!
+KHOMBO x%d
+EISH! NDLELA LEYI HOXEKEKE
+THEKISI YI TELE! +R50
+E-e sweswi - endzhaku ka roboto!
+Ku hava loyi a lavaka ku chika, muchayeri
+Nghena eka ndlela ya XIMATSI!
+Nonoka ku sungula!
++R%d SHARP SHARP!
+NKARHI WA MIXO
+ROBOTO YO TSHWUKA! NHLAWULO -R50
+Laha! Endzhaku ka roboto!
+Eish, yi tele!
+HAYIBO! TIVONELA!
+EISH! THEKISI YA MUPHIKIZANI!
+EISH! BAKKIE!
+EISH! XIHUMELELO!
+EISH! SWICHAYERIWA SWO TSEMAKANYA!
+EISH! MUGODI!
+Ouch! Nkolo wa mina!
+EISH! MINTIRHO YA NDLELA!
+EISH! TIVONELE MBUTI!
+EISH! TIVONELE HOMU!
+Short left!
+Endzhaku ka roboto!
+EISH! XITICHI XA MINA!
+NINHLIKANHI
+NKARHI WA NIMADYAMBU
+XIFIFI XI HERILE! 20:00
+NDLELA LEYINTSHWA: %s
+X = CHIKA
+SHARP! FAMBA!
+SWITULU %d/15
+MOVHA
+SHORT LEFT!
+YIMISIWILE
+Wisa katsongo, muchayeri
+Yisa emahlweni
+Sungula nakambe
+Tlhelela eku sunguleni
+Endzhaku
+MINKOMBO YA MAVOKO YA THEKISI
+komba ehenhla
+komba ehansi
+rhendzeleka
+BODO ra wena
+ra NDLELA ri komba:
+NONOKA
+ekusuhi na vona!
+tshikilela X
+YIMA eka tiroboto to tshwuka!
+HAKELO YA RIENDZO
+Chayela thekisi, u kuma Tirhandi
+Xififi xi hela hi 20:00
+tindlela / rivilo
+yimisa
+D-pad ximatsi/xinene: cinca ndlela
+EHENHLA = hatlisa, EHANSI = yimisa
+NDLELA ya wena
+mukhandziyi
+SWA FAMBELANA! N'wi teke
+Teka minkombo ya mavoko leyi fambelanaka
+Languta bodo ra wena ra NDLELA
+nonoka
+PHOO!
+Ndlela ya tlhelo, kutani u nonoka
+Ba huta hi A ku va vitana
+\"Short left!\"  Yima hi le ximatsini
+Tshikilela X kumbe u khumba CHIKA
+Ku tshwuka = YIMA
+kumbe u hakela nhlawulo wa R50
+Ku onhaka ka 3 = KLAAR
+Yima eka tiroboto to tshwuka!
+Papalata migodi, mimovha, timbuti
+TINHLAYO TA LE HENHLA
+Ka ha ri hava tinhlayo!
+Famba u ya kuma Tirhandi, muchayeri.
+VACHAYERI VA LE HENHLA
+Holo ya Ndzhuniso ya Lekker Lines
+VITO RA WENA, MUCHAYERI?
+D-pad + A, kumbe u khumba
+XIFIFI XI HERILE!
+Eish, ku onhaka kanharhu. Tlhelela erenkeni.
+Ku chayela ko nandziha! U huma hi 20:00.
+TINHLAYO LETINTSHWA TA LE HENHLA!
+MALI YA NAMUNTLHA
+Tihakelo ni swithipi
+Bonasi ya ndzhuniso (tinyeleti ta %d)
+Bonasi ya xififi hinkwaxo
+NHLAYO HINKWAYO
+Vakhandziyi %d   Lava chikiweke %d   Tithekisi leti teleke %d
+Khombo yo antswa x%d   Minhlawulo %d   Swihumelelo %d
+Chayela nakambe
+Masungulo
+A: yisa emahlweni
+Tlanga
+Ndlela yo tlanga
+Tinhlayo ta le henhla
+Huma
+YO ANTSWA: %s (%s)
+Avuxeni! U lunghekele ku chayela?
+Lekker Studios - Hi ku tinyungubyisa ka Afrika Dzonga

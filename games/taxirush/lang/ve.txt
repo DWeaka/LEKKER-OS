@@ -1,0 +1,110 @@
+Ndaa mureili! MONDE/TSHANḒA TSHA U ḼA shandukisani nḓila, NṰHA = ṱavhanyani, FHASI = imani.
+Vhaṋameli vha sumbedza ZWIGA ZWA ZWANḒA. Dzhiani fhedzi vhane vha tshimbilelana na bodo yaṋu ya NḒILA!
+Dzhenani kha NḒILA YA THUNGO tsini navho ni fare FHASI u ṱahedza.
+SHORT LEFT! Dzhenani kha nḓila ya MONDE, ṱahedzani ni kwame X / TSITSA.
+Roboto tswuku! Imani PHANḒA ha mutalo mutshena kana ni ḓo badelisa.
+Lidzani huta nga A (kana ni kwame HUTA) u ṱavhanyisa vhaṋameli na zwipuka!
+Mugodi! Ni u rwa nga u ṱavhanya ni ḓo tshinyadza thekisi. Eish!
+YO TSHINYALA! %d/3
+PHOO PHOO!
+KHOMBO x%d
+EISH! NḒILA I SI YONE
+THEKISI YO ḒALA! +R50
+Hai zwino - nga murahu ha roboto!
+A hu na ane a ṱoḓa u tsa, mureili
+Dzhenani kha nḓila ya MONDE!
+Ṱahedzani u thoma!
++R%d SHARP SHARP!
+TSHIFHINGA TSHA MATSHELONI
+ROBOTO TSWUKU! NDATISO -R50
+Fhano! Nga murahu ha roboto!
+Eish, yo ḓala!
+HAYIBO! THOGOMELANI!
+EISH! THEKISI YA MUFHIRIFHANI!
+EISH! BAKKIE!
+EISH! KHOMBO!
+EISH! ZWIṰUMBELO ZWI PFUKAHO!
+EISH! MUGODI!
+Ouch! Muṱana wanga!
+EISH! MISHUMO YA NḒILA!
+EISH! THOGOMELANI MBUDZI!
+EISH! THOGOMELANI KHOLOMO!
+Short left!
+Nga murahu ha roboto!
+EISH! TSHITITSHI TSHANGA!
+MASIARI
+TSHIFHINGA TSHA MADEKWANA
+SHIFUTHI YO FHELA! 20:00
+NḒILA ṰHUKHU: %s
+X = TSITSA
+SHARP! TUWANI!
+ZWIDULO %d/15
+GOLOI
+SHORT LEFT!
+ZWO IMISWA
+Awelani zwiṱuku, mureili
+Bvelaphanḓa
+Thoma hafhu
+Humela mathomoni
+Murahu
+ZWIGA ZWA ZWANḒA ZWA THEKISI
+sumba nṱha
+sumba fhasi
+mona
+BODO yaṋu
+ya NḒILA i sumbedza:
+ṰAHEDZANI
+tsini navho!
+kwamani X
+IMANI kha dziroboto tswuku!
+MUTENGO WA LWENDO
+Reilani thekisi, ni wane Dziranda
+Shifuthi i fhela nga 20:00
+nḓila / tshivhindi
+imisa
+D-pad monde/tshanḓa tsha u ḽa: shandukisani nḓila
+NṰHA = ṱavhanyani, FHASI = imani
+NḒILA yaṋu
+muṋameli
+ZWI A TSHIMBILELANA! Mu dzhieni
+Dzhiani zwiga zwa zwanḓa zwi tshimbilelanaho
+Sedzani bodo yaṋu ya NḒILA
+ṱahedzani
+PHOO!
+Nḓila ya thungo, nga murahu ni ṱahedze
+Lidzani huta nga A u vha vhidza
+\"Short left!\"  Imani nga monde
+Kwamani X kana ni kwame TSITSA
+Tswuku = IMANI
+kana ni badele ndatiso ya R50
+Zwitshinyalo zwa 3 = KLAAR
+Imani kha dziroboto tswuku!
+Iledzani migodi, goloi, mbudzi
+ZWIKORO ZWA NṰHA
+A hu athu u vha na zwikoro!
+Iyani ni wane Dziranda, mureili.
+VHAREILI VHA NṰHA
+Holo ya Vhuḓi ya Lekker Lines
+DZINA ḼAṊU, MUREILI?
+D-pad + A, kana ni kwame
+SHIFUTHI YO FHELA!
+Eish, zwitshinyalo zwiraru. Humelani renkeni.
+U reila ho nakaho! Ni bva nga 20:00.
+ZWIKORO ZWIṄWE ZWA NṰHA!
+MBUELO YA ṊAMUSI
+Mitengo na dzithiphi
+Bonasi ya vhuḓi (naledzi dza %d)
+Bonasi ya shifuthi yoṱhe
+ZWOṰHE
+Vhaṋameli %d   Vho tsitswaho %d   Dzithekisi dzo ḓalaho %d
+Khombo ya khwine x%d   Ndatiso %d   Khombo %d
+Reilani hafhu
+Mathomo
+A: bvelaphanḓa
+Tamba
+Nḓila ya u tamba
+Zwikoro zwa nṱha
+Bva
+YA KHWINE: %s (%s)
+Ndaa! No ḓilugisela u reila?
+Lekker Studios - Nga u ḓikukumusa ha Afrika Tshipembe

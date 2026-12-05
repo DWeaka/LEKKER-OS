@@ -1,0 +1,117 @@
+Umgwaco weJacaranda ePitoli
+Kujikeleta kwedolobha laseGoli
+Lugu lwelwandle eThekwini
+Kushayela ebusuku eSoweto
+Umgwaco welugu eKapa
+Indlela yesafari eKruger
+Umgwaco welutfuli eKaroo
+Umgwaco wetintsaba Drakensberg
+Indebe yeBiltong
+Indebe yeBoerewors
+Kushayela kwaSonto
+Sikhatsi sekuphitsitela
+Indlela yelitekisi
+Kulula futsi kuphumulile
+Tikhathi letishesha, timbangi letibukhali
+Ngelijubane lonkhe, kute sihawu!
+Libhakhi
+Sitfututfu
+Litekisi
+=
+=
+Lugandaganda
+Sikuta
+=
+Emandla eBiltong
+Biltong kantsatfu
+Umbila
+Umbila kantsatfu
+=
+Umgodzi
+=
+Lihawu leProtea
+Imfene
+Kucinywa kwagesi
+Kugijima kwengulule
+Lijubane
+Kushesha
+Sisindvo
+Kuphatsa
+Ngaphandle kwemgwaco
+LIJIKO
+HAMBA!
+GESI UCIMILE!
+KUPHELILE!
+=
+LIJIKO LEKUGCINA!
+START: misa
+Chubeka
+Cala umjaho kabusha
+Phuma
+KUMISIWE
+Kucala kwerokhethi! Lekker!
+Kumile! Eish!
+INDLELA LENGASIYO!
+Plontsi! Bhukuda, bru!
+Eina! Umgodzi!
+=
+Umbila!
+Litekisi! Caphela!
+Eish! Tilwane tiyawela!
+Imfene yebe intfo yakho!
+Imfene itfole: %s
+Iyalayisha...
+A: khetsa   B: emuva
+Khetsa umshayeli wakho
+Khetsa umgwaco
+Sikhatsi lesihle
+Lijiko lelihle
+=
+Kuhlolwa kwesikhatsi
+Umjaho lokhululekile
+Indlela yekudlala
+Emarekhodi
+Khetsa indebe
+Jaha futsi
+Imenyu lenkhulu
+Umgwaco lolandzelako
+LIREKHODI LELISHA!
+KUHLOLWA KWESIKHATSI
+Sikhatsi
+Umjaho %d kuta-4
+Lekker! Unqobile!
+Kushayela lokuhle!
+Esiteji!
+Chubeka uzama, bru!
+Kuma kwemaphuzu
+Mphetsa! Indebe yegolide!
+Indebe yesiliva!
+Indebe yelitfusi!
+Kute indebe kulesikhatsi
+Emaphuzu: %d
+Tindebe
+Tikhatsi letinhle
+Ngekutigcabha ngeNingizimu Afrika
+Emajiko la-3. Ba ngewekucala!
+Tinhlansi letiluhlata...
+Tinhlansi letisawolintji!
+Emabhokisi eLekker
+Tintfo taseNingizimu Afrika
+Imigodzi!
+Tilwane tiyawela
+10 8 6 5 4 3 2 1 emaphuzu
+liphetroli
+libhuleki
+jika
+A = liphetroli, B = libhuleki
+D-pad ngesencele/ngesekudla kujika
+Bamba R ujike kuze ushelele
+Yekela etinhlansini letisawolintji = EMANDLA
+Shayela ngemabhokisi utfole tintfo
+L nome X kusebentisa. Bamba PHANSI ujikijele emuva
+Usemuva? Utfola tintfo letincono!
+Kugijima kwengulule kuyakushayelela
+Imigodzi, tindonga netilwane tikwehlisa
+Kucinywa kwagesi = shayela ebumnyameni!
+Imijaho le-4 endebeni. Emaphuzu lamanyenti ayanqoba
+Labo-3 bekucala = indebe. Lekker!

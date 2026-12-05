@@ -1,0 +1,186 @@
+Lekker Studios  -  Hi ku tinyungubyisa ka Afrika Dzonga
+GOLI!
+Makumu ya Komitsi ya Misava
+Ntlhontlho wo raha
+Ku titoloveta
+Ku raha ka 5. Ko hetelela ku hlula hinkwaswo.
+A swi heli. U hoxe kanharhu u humile.
+Hlawula ndhawu yin'wana na yin'wana, moya wun'wana na wun'wana.
+Timinete ta 20 to hetelela hi lwa na All Blacks. Ku raha ka ntlhanu ku suka etindhawini to tika - ko hetelela wachi yi ri yo tshwuka!
+Yisa emahlweni u nghenisa loko ku raha ku ya ekule, ku anama naswona ku ri ni moya. Ku landzelelana ku nyika ku fika eka x5. Ku hoxa kanharhu = wa huma.
+Ku titoloveta loku ntshunxekeke. Khumba mepe kumbe u tirhisa d-pad ku veka bolo, hlawula moya hi X, raha siku hinkwaro.
+Tikomitsi leti hluriweke: %d
+Tinhlayo to antswa: %d
+Goli yo leha swinene: %dm
+HLAWULA MUTLANGO WA WENA
+Endzhaku
+Exikarhi ka tiphosta
+TINHLAYO TA 3!
+RAHA!
+Swayipa EHENHLA hi bolo
+Ku swayipa loku lehaka = matimba yo tala
+kongomisa
+khoma...
+yi tshike!
+D-pad ya kongomisa, khoma A ku kuma matimba
+Tshika A ku raha!
+kongomisa laha
+Moya wu susumeta bolo
+Kongomisa EMOYENI!
+Ehenhla ka bara = GOLI
+Yi bile phosta? 50/50!
+START = yimisa
+Tlula bara leyi tsemakanyaka
+kutani u nghena exikarhi ka tiphosta
+Ku raha ka 5 ku hlula komitsi
+A swi heli - ku hoxa ka 3 u humile
+Ndhawu yin'wana ni yin'wana, moya wun'wana ni wun'wana
+Tindlela tinharhu to tlanga
+HOLO YA NDZHUNISO
+Komitsi ya Misava a yi si hluriwa
+Tikomitsi ta Misava leti hluriweke: %d
+Makumu lama tlangiweke: %d
+Ku landzelelana ko antswa: %d   Goli yo leha: %dm
+NTLHONTLHO WO RAHA - VA 5 VA LE HENHLA
+Ka ha ri hava tinhlayo!
+Huma u sungula ku raha, bru.
+Tigoli: %d
+=
+AVUXENI, MURAHI!
+Tlanga
+Ndlela yo tlanga
+Tinhlayo ta le henhla
+Huma
+Ayoba! Exikarhi ka tiphosta hakunene!
+Lekker! Ya tlula!
+Sharp sharp! Yi lulamile!
+I ku raha! Ntshungu wa penga!
+Exikarhi kahle, bru!
+Avuxeni! Leyi i yinene!
+Vuswikoti byo basa!
+Bam! Ehenhla ka xitiko xa ntima!
+Ooh, yi bile phosta... kutani YI NGHENILE!
+Doink! Yi nyerhela ehenhla! Nkateko!
+Yi bile phosta yi hundza - jislaaik!
+Yi khumba bara... kutani yi tlula!
+Yi bile bara YI TLULA! Phew!
+Ooh, yi bile phosta!
+Doink! Eish, ekusuhi swinene!
+Yi bile phosta! E-e!
+Yi bile bara! A swi lulamanga.
+Yi bile bara yi tlhelela endzhaku. Eish!
+Eish, yi humile hi le ximatsini.
+Yi kokiwe hi le ximatsini, khombo.
+Yi hambukela hi le ximatsini. E-e!
+Eish, yi humile hi le xineneni.
+Yi susumetiwe hi le xineneni, e-e.
+Yi hambukela hi le xineneni. Khombo, wanuna.
+Eish, a yi fikanga!
+Matimba a ma ringananga, bru.
+A ku ri hava matimba lama ringaneke eka leyi.
+Ehansi ka bara! A swi lulamanga.
+Yi le hansi swinene - ehansi ka bara!
+Tiko hinkwaro ri khome moya...
+Ku miyerile ebaleni...
+U languta ehenhla eka tiphosta...
+Hi ku olova sweswi, kahle...
+Hefemula swinene... maendlelo...
+TINHLAYO
+KU LANDZELELANA %d  x%d
+KU TITOLOVETA
+NKOVA %d
+YIMISIWILE
+Yima katsongo, refari!
+START / B: tlhelela emutlangweni
+Yisa emahlweni
+Sungula nakambe
+Tlhelela eku sunguleni
+MATIMBA
+NKOMBO
+Swayipa EHENHLA hi bolo  -  kumbe u khoma A
+KONGOMISA %s%d.%d
+SWINENE!
+Swayipa EHENHLA
+ku raha!
+Swayipa EHENHLA swinene!
+Swayipa HI bolo!
+MOYA
+KU LEHA
+A: raha nakambe   B: cinca ndhawu
+A / khumba: yisa emahlweni
+U HOXILE
+Ku raha hi ntshikilelo: yi nghenile!
+U hoxile hi ntshikilelo...
++%d tinhlayo ta Bokke!
+Ku hava tinhlayo. Eish.
++%d (x%d)  Exikarhi kahle +50!
++%d (x%d)  Ku tlula ka nkateko +100
++%d tinhlayo  (x%d)
+Ku hoxa ka vunharhu - i huta!
+U hoxe %d eka 3
+%d eka %d eku titoloveteni
+U yi rahe hi matimba swinene!
+TINHLAYO TO HETELELA
+Ayoba! Hosi yo raha!
+Va 5 va le henhla! U wa #%d
+Ku raha ko nandziha, bru!
+A hi tinhlayo ta va 5 va le henhla
+Eish. Tlhelela ebaleni ro titoloveta!
+TINHLAYO LETINTSHWA TA LE HENHLA!
+NKARHI WU HERILE
+Tigoli: %d
+Ku landzelelana ko antswa: %d
+Goli yo leha: %dm
+Tlanga nakambe
+Tlhelela eku sunguleni
+NKARHI WU HERILE - MAKUMU YA KOMITSI YA MISAVA
+Yi hluriwe hi ku raha ka rifu ra xihatla!
+Ku raha loku ngheneke: %d eka %d
+TINHENHA TA MISAVA!
+Bokke ya Lekker yi hlula Komitsi ya Misava!
+Mzansi ya cina etindleleni!
+EKUSUHI SWINENE...
+All Blacks yi hlula Komitsi ya Misava
+Tlakusa nhloko, bru. Ku tshama ku ri ni nkarhi lowu taka.
+Ringeta nakambe
+RAHA 1/5: KHONVESHENI - TINHLAYO 2
+RAHA 2/5: XIGWEVO - TINHLAYO 3
+RAHA 3/5: KHONVESHENI YO ANAMA - 2
+RAHA 4/5: XIGWEVO - TINHLAYO 3
+RAHA 5/5: XIGWEVO KU HLULA!
+60'  THIRAYI BOKKE!
+Mpapa wu tlulela ekhoneni! Bokke 15, All Blacks 20. Sweswi engetela tinhlayo...
+64'  XIGWEVO XA ALL BLACKS
+All Blacks yi nghenisa xigwevo. Eish, yi engetela ku rhangela.
+70'  THIRAYI YA ALL BLACKS
+All Blacks yi kuma thirayi ehansi ka tiphosta yi tlhela yi yi hundzula. Tinhlayo ta nkombo. Jislaaik!
+72'  THIRAYI BOKKE!
+Ayoba! Bokke yi tlherisa hi thirayi etlhelweni. Khonvesheni yo tika ya ta...
+79'  ALL BLACKS YI KHOMELELA
+All Blacks yi khoma bolo... wachi ya famba. Eish.
+79'  DROP GOAL?
+All Blacks yi ringeta drop goal... YI HUMILE! Phew! Refari u nyika Bokke xigwevo...
+Nkarhi wa Bokke wu herile.
+Ku ringana! Raha leyi u hlula Komitsi ya Misava!
+Endzhaku hi 2 - ku raha loku ku hlula Komitsi!
+Endzhaku hi 3 - raha ku kuma rifu ra xihatla!
+All Blacks yi khomelela yi hlula.
+RIFU RA XIHATLA - RAWUNDI %d
+Ku ringana emakumu! Mphikizano wo raha wa rifu ra xihatla, rawundi %d. Nghenisa u tshemba leswaku All Blacks yi ta hoxa!
+RIFU RA XIHATLA
+Murahi wa All Blacks wa tshinela... %s
+kutani YI NGHENILE.
+kutani WA HOXA! Eish eka vona!
+KU RAHA KA ALL BLACKS
+All Blacks yi hlula mphikizano wo raha wa rifu ra xihatla.
+RAHA %d  -  KU HOXA %d/3
+YI TIMILE
+KATSONGO
+MATIMBA
+XIN'WANA NA XIN'WANA
+NDHAWU
+X: Moya
+A: Raha!
+Khumba mepe kumbe u tirhisa d-pad
+Hlawula ndhawu: d-pad kumbe u khumba mepe
+KU TITOLOVETA  -  B: famba ni bolo

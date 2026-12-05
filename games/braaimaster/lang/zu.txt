@@ -1,0 +1,164 @@
+Itshop yewundlu
+Isidlo sasemini ngoMgqibelo
+Usuku 1
+Usuku 2
+Usuku 3
+Usuku 4
+Usuku 5
+Iwors namatshop omndeni.\nKancane kancane!
+Ibraai yomndeni ngeSonto
+Okusha: umbila uphendulwa kane futhi\nibhodwe lephuthu kufanele lixutshwe!
+Iphathi yokubuka umbhoxo
+Abalandeli bafuna amasosatie!\nImvula ingacima umlilo...
+Ibraai yangoLwesihlanu ebusuku
+Amabraaibroodjie ngaphansi kwezinkanyezi.\nUgesi uyacishwa namhlanje ebusuku!
+Umgubho woSuku Lwamagugu
+Ibraai enkulu kunazo zonke onyakeni!\nNoma yini ingenzeka.
+Imodi yephathi
+Ayipheli
+Qhubeka nephathi isikhathi\neside ngangokunokwenzeka!
+Yoh, kumnandi!
+Manje sesikhuluma!
+Kuphelele, bhuti!
+Ithiphu esheshayo!
+Ikhombo x%d
+Sawubona!
+Heyi bru!
+Eish, ngilambile kakhulu!
+Shesha, bhuti!
+Sekuvuthiwe yini?
+Hhayi bo, woza!
+Isisu sami siyabhodla!
+Eish! Ngiya ekhaya!
+Kusaluhlaza!
+Kushile! Nika inja
+Ibhodi ligcwele!
+Kuphelele!
+Kuvuthwe kakhulu
+Inja enhle!
+Ukudla kwenja!
+Whoosh!
+Iphuthu selivuthiwe!
+UJakkals uthathe i-%s!
+iwors
+isinekhi
+UJakkals untshontshe egridini!
+Akukho okwebiwayo... *uyahogela*
+Eish, liyana!
+Gcina lowo mlilo uvutha!
+Imvula iyekile
+Sharp, sibuyela ekubraaieni!
+UGESI UCISHIWE!
+Pheka ngokukhanya kwamalahle!
+Ugesi ubuyile!
+Kushile!
+Kukhiyiwe
+Hhayi namuhla
+Igridi igcwele!
+Azikho izinkuni
+IPHATHI Izg%d
+USUKU %d
+Hudula IBOEREWORS usuke ethreyini uyibeke egridini!
+Kuvuthwa ngaphansi kuphela. Uma ibha engaphansi iba GOLIDE, YITHEPHE uyiphendule!
+Lekker! Manje pheka olunye uhlangothi luze lube golide...
+Izinhlangothi zombili zigolide! Yihudulele ebhodini LOKUPHAKELA.
+Sharp! Gcina umlilo ushisa: hudula ugodo emalahleni noma uhlikihle amalahle ngokushesha.
+Hawu, kushile! Kuhudulele esitsheni senja uzame futhi.
+PHENDULA!
+KUVUTHIWE
+XUBA
+linda...
+Umlilo uphansi! Faka ugodo / hlikihla amalahle
+Kushisa kakhulu!
+Thepha uyixoshe!
+IMODI YEPHATHI
+Okuhlosiwe: R%d
+Izinhliziyo ezi-3 - ungabekezela isikhathi esingakanani?
+Izinga %d!
+Kufika izivakashi ezilambile eziningi
+Ilanga liyashona...
+Sawubona ekuseni!
+Izibani zivuliwe!
+Iphathi iyaqhubeka
+Ama-oda okugcina!
+Kusele imizuzwana engu-20
+Isikhathi siphelile!
+Ibraai emnandi, mpetha!
+Iphathi iphelile!
+Izivakashi zigoduke zilambile!
+Thepha ukuze uqale!
+KUMISIWE
+Inyama iyakulinda, bhuti
+Qhubeka
+Qala kabusha
+Buyela ekuqaleni
+Dlala
+Indlela yokudlala
+Amaphuzu aphezulu
+Phuma
+v1.0  -  Ngokuziqhenya saseNingizimu Afrika
+PHANSI
+KUHLE
+KUSHISA
+Phakela zonke izivakashi ezilambile
+ngaphambi kokuba ziphelelwe isineke
+Shaya inani losuku
+Hudula inyama uyibeke egridini
+usuka ethreyini ngakwesobunxele
+thatha + beka
+Luhlaza
+Phakathi
+GOLIDE!
+Kakhulu
+Kushile
+Thepha uphendule uma kugolide
+Izinhlangothi zombili zigolide = KUPHELELE!
+phendula
+uhlangothi 2
+uhlangothi 1
+KUPHELELE!
+Hudula ukudla okuvuthiwe uye EKUPHAKELENI
+Kushile? Nika inja
+Umlilo uphansi? Hudula ugodo
+noma uhlikihle amalahle ngokushesha
+ugodo
+hlikihla
+WHOOSH!
+hlikihla hlikihla hlikihla!
+uhlangothi 1 > 2 > 3 > 4
+Umbila: phendula zonke izinhlangothi ezi-4
+Iphuthu: hlikihla ibhodwe ukuze uxube
+xuba
+kuyaxutshwa...
+IPHUTHU LIVUTHIWE! Izingxenye ezi-3
+Imvula ipholisa umlilo
+pheka ngokukhanya kwamalahle
+Thepha inja uyixoshe!
+Intshontsha inyama yakho!
+Imodi yephathi
+Usuku %d
+AMAPHUZU APHEZULU
+Ompetha bebraai abahlanu abaphezulu
+Awekho amaphuzu okwamanje!
+Basa ibraai usethe elakho.
+Emuva
+Okuhlosiwe R%d   -   %d:%02d
+Thola inkanyezi osukwini olwandulelayo!
+Ayikho iwashi - iphathi iyaqhubeka! Imini iba ubusuku, imvula nokucishwa kukagesi kuyeza kuhambe. Lahlekelwa izivakashi ezi-3 iphathi iphele.
+Vula: thola inkanyezi oSukwini 3
+KHETHA IBRAAI YAKHO
+Usuku olulandelayo
+Dlala futhi
+Imenyu enkulu
+Eish! Akukafiki...
+Usuku luphothuliwe!
+Iphathi ithathe %d:%02d
+%s - okuhlosiwe R%d
+Izivakashi eziphakelwe: %d
+Ukudla okuphelele: %d    Amathiphu: R%d
+Izivakashi ezithukuthele: %d
+AMAPHUZU AMASHA APHEZULU!
+Ayoba! Ibraai enhle kakhulu!
+Mpetha weBraai! Sharp sharp!
+Zama futhi, uzokwazi!
+Yeka ijol!

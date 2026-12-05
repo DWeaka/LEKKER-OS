@@ -1,0 +1,206 @@
+Lwendo lwa matsheloni
+Lwendo lwa masiari
+Lwendo lwa vhusiku
+Ndau
+Nngwe
+Ndou
+Nari
+Thembele
+Thuda
+Mbidi
+Mvuvhu
+Ḓadzi
+Mmbwa ya ḓaka
+Mmbwa ya ḓaka
+Ṱholo
+Phala
+Phaḓi
+Goha ḽa mulomo wa ḽiṱaḓa
+Goha
+Goni ḽa mulambo
+Goni
+I a zwamula!
+I a ḓisumbedza!
+I a lila!
+I a nwa!
+I a gidima!
+I a shavha!
+Yo ṱhogomela!
+I a fhufha!
+I a fhufha muyani!
+Khosi i lala u swika awara dza 20 nga ḓuvha. U rora hu pfala 8 km ḓakani!
+I na ṱhoni nahone i a ḓidzumba - ine ya vha yo kalulaho vhukuma kha Vhaṱanu Vhahulwane. Eish, ni na mashudu!
+Tshipuka tshihulwane-hulwane shangoni. Tshi nwa u swika litha dza 200 dza maḓi nga ḓuvha.
+Dzinari dzi tshimbila nga mitshwaka mihulwane. Vhaṱhogomeli vha vhidza dzinzhou dza kale 'dagga boys'.
+Dzithembele tshena dzi fula nga milomo yadzo yo anḓaho. Dzi a ṱhogomelwa - dzi tsireledzeni!
+U nwa, thuda i fanela u phaṱalala milenzhe yayo milapfu - zwine na fanela u zwi dzhia tshifanyiso!
+A hu na mbidi mbili dzi re na mitalo i fanaho - u nga khoudu ya ḓaka.
+U 'zwamula' ha mvuvhu ndi tsevhudzo. Maṋo ayo ndi mahulwane, heyi!
+Tshipuka tshi ṱavhanyaho vhukuma: 0 u ya kha 100 km/h nga sekondo tharu!
+Mmbwa dza ḓaka dzi zingela sa tshigwada. Dzi khomboni nahone u dzi vhona zwi a khetheha.
+Dzinḓou dza ṱholo dzi aluwa ṋanga dzo monaho luvhili na hafu.
+Phala dzi nga fhufha 3 m nṱha na 10 m kule - vhatambi vha vhukuma vha ḓaka!
+Phaḓi dzi gidima mitshila yo ima u nga dzieriyala ṱhukhu dza radio.
+'Banana i fhufhaho' ya ḓaka. I funa zwisalela zwa braai yo nakaho.
+Mukosi wayo ndi ipfi ḽa vhukuma ḽa mulambo na madzivha a Afrika.
+Radio: \"%s yo vhonala phanḓa, vulani maṱo!\"
+Eish! No ṱavhanya vhukuma - no dzi ofhisa dza shavha!
+Ag shame, mutukana o eḓelaho! U zwamula ho nakaho.
+U sedzana na nngwe - eish!
+Pfani phalaphala iyo! Ayoba!
+Milenzhe yo phaṱalalaho maḓini - zwo naka!
+Maṋo ayo, yoh! U zwamula ha vhukuma.
+Sedzani nḓila ine a tshimbila ngayo! Sharp sharp!
+Tshigwada tsha mmbwa dza ḓaka tshi a zingela!
+Nḓevhe na ṋanga dzenedzo, heyi!
+U fhufha! U fhufha ho nakaho!
+Banana i fhufhaho! Lekker.
+Ipfi ḽa Afrika ḽi a fhufha!
+Dzivhani
+Eish, hatsi na lutombo fhedzi!
+Zwi a vhonala zwavhuḓi... fhedzi tshipuka tshi ngafhi?
+Ḓaka ḽo nakaho. Fhedzi a hu na zwipuka, buti.
+A hu na tshipuka kha tshifanyiso
+ - tsha u thoma!
+Hu a swifha vhukuma, eish! Livhisani lambi khatsho.
+Zwo swifhala! Imisani bakkie u wana zwifanyiso zwi vhonalaho.
+Eish, tsho ḓidzumba nga murahu ha muri!
+Eish, mutshila fhedzi!
+Kule vhukuma, khonani yanga. Sendedzani!
+Tsini vhukuma - no tshi dzhenisa!
+Tshi vheeni vhukati tshifhinga tshi ḓaho, buti.
+Ayoba, ndi tshifanyiso!
+Sharp sharp! Itsho ndi tsha luvhondo lwa lodge!
+Hayibo! Tshi fanela khavhara ya magazini!
+Tshifanyiso tsho nakaho, heyi!
+Zwino itsho ndi u vhona ha vhukuma!
+Zwo naka! A zwi vhifhi na luthihi.
+Tshifanyiso tshavhuḓi - tshi hulisei u wana zwinzhi!
+Muṱa woṱhe! Sendelani, heyi.
+Ee, ndi mathomo... bvelaphanḓa ni tshi lingedza!
+ Tshipuka tsha bonasi na tsho tshi kha tshifanyiso!
+TSHISWA: %s!
+VHAṰANU VHAHULWANE VHO FHELELA!
+Ayoba!! No dzhia zwifanyiso zwa Vhaṱanu Vhahulwane vhoṱhe! No wana bedzhi!
+Ndaa! Ndi Muṱhogomeli Thabo. Vhonani zwipuka nṱha ri tshi reila.
+Kokodzani kha tshivhoni kana ni shumise D-pad u livhisa.
+Kwamani SNAP kana ni kwame A u dzhia tshifanyiso. Zwifanyiso zwa 24 kha rolo!
+Kwamani L u ṱahedza kana u IMA - zwifanyiso zwi tshimbilaho zwi a swifhala!
+B i sendedza luraru kha zwipuka zwa kule. Ḓadzani tshifanyiso!
+Bonasi ya zwifanyiso zwa nyito - na u vhona u thoma!
+zwikoro
+MURAHU
+ṰAHEDZA
+REILA
+ṰAVHANYA
+II IMISA
+AF KHIYA
+LAMBI
+ZWI A TSUKUNYEA! IMA
+SENDEDZA %dx
+A: i tevhelaho
+Bvelaphanḓa
+Thoma lwendo hafhu
+Humela mathomoni
+ZWO IMISWA
+Lwendo lwa vhusiku! Lambi ḽi tevhela khamera yaṋu - ṱoḓani maṱo a penyaho.
+Ndi matsheloni! Ḓaka ḽi a vuwa. Kha ri wane zwipuka.
+Awara ya golodo, khonani yanga. Tshedza tsho fhelelaho tsha zwifanyiso!
+Eish, filimu yo fhela! Humelani kamphani ni wane tshinwiwa tshi rothaho.
+Filimu yo fhela!
+Tshifhinga tsho fhela - humelani kamphani. Ndi vhusiku vhu ngafhani!
+Lwendo lwo fhela - humelani kamphani!
+TSHIPIKWA
+LIVHISA
+WANANI ZWIKORO ZWINZHI
+LWENDO LWA VHUSIKU
+DZITHIPHI DZA MUṰHOGOMELI
+Dzhiani zwifanyiso zwo nakaho zwa zwipuka
+Kokodzani kha tshivhoni
+Kwamani SNAP kana ni kwame A
+L / R kana ni kwame dzigiya
+Tshihulu, vhukati, tshi tshi ita tshiṅwe!
+Lambi ḽi a ni tevhela
+Wanani tshaka dzoṱhe dza 15
+Zwifanyiso zwa 24 - zwavhuḓi zwi a kunda
+kana ni shumise D-pad u livhisa
+B i a sendedza: 2x kana 3x
+IMANI u wana zwifanyiso zwi vhonalaho
+Zwipuka zwo kalulaho zwi ṋea vhukuma
+Ṱoḓani maṱo a penyaho!
+Vhaṱanu Vhahulwane = bedzhi!
+= zwikoro!
+kana
+sendedza
+ZWI A TSUKUNYEA = zwo swifhala!
+zwi tsukunyea zwiṱuku
+zwo dzika = zwi a vhonala
+I a fhufha!  x1.6
+Tsho vhonwa u thoma!  x1.5
+TSHO KALULA!
+tsho ḓoweleaho
+ALIBAMU YA U VHONA
+Imisani bakkie nahone
+ni lindele - zwi a ḓa!
+< Murahu
+Murahu
+Phanḓa >
+Fhedza
+Tshifanyiso tsha khwine
+Tsho vhonwa - a hu na tshifanyiso
+A tshi athu u vhonwa
+VHAṰANU VHAHULWANE
+U VHONA HO KALULAHO
+Ndeme: %d
+Tsha khwine: %d zwikoro
+Dzhiani tshifanyiso tsha tshipuka itshi kha lwendo lwa zwipuka u vula siaṱari ḽatsho.
+Vhaṱanu Vhahulwane
+ALIBAMU YA U VHONA  %d/%d
+Murahu (B)
+= Vhaṱanu Vhahulwane
+ZWIKORO ZWA NṰHA
+A hu athu u vha na zwikoro!
+Iyani ni dzhie zwifanyiso zwa zwipuka, muṱhogomeli!
+BUGU YA MUṰHOGOMELI
+Lwendo lwa zwipuka: %d
+Zwifanyiso zwo dzhiiwaho: %d
+Alibamu: %d kha %d dza tshaka
+Vhaṱanu Vhahulwane: VHO FHELELA!
+Vhaṱanu Vhahulwane: hu kha ḓi ṱoḓiwa...
+06:00  Zwi leluwa - zwinzhi zwi fulaho
+15:30  Tshedza tsha golodo, dzikatsi dzo kalulaho
+19:30  Lambi fhedzi - zwi a konḓa!
+Zwikoro zwa khwine: %d
+A hu na zwikoro - vhani wa u thoma!
+NANGANI LWENDO LWAṊU LWA ZWIPUKA
+ZWIKORO ZWIṄWE ZWA NṰHA!
+%d zwikoro
+Vhuimo #%d kha 5
+Dzhenisani maḽeḓere aṋu, muṱhogomeli!
+MAḼEḒERE AṊU
+Hafhu
+Mathomo
+FILIMU YO FHELA!
+LWENDO LWO FHELA
+Zwifanyiso: %d
+Tshaka: %d x 50 = +%d
+LWENDO LWA VHAṰANU VHAHULWANE: +1000!
+Lwendo lwa Vhaṱanu Vhahulwane: -
+Zwiswa kha alibamu: %d
+ZWOṰHE
+Eish, ḓuvha ḽo konḓaho
+Bvelaphanḓa!
+A zwi vhifhi!
+Lwendo lwo nakaho!
+Ayoba muṱhogomeli!
+MUKUNDI WA ḒAKA!
+A hu na zwifanyiso zwa zwipuka lwonolu.
+Thiphi: imisani bakkie ni ḓadze tshifanyiso!
+ZWIFANYISO ZWA KHWINE ZWA LWENDO
+mutambo wa Lekker Studios
+Nga u ḓikukumusa ha Afrika Tshipembe
+Tamba
+Nḓila ya u tamba
+Alibamu
+Zwikoro zwa nṱha
+Bva

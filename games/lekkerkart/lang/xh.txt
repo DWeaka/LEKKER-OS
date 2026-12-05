@@ -1,0 +1,117 @@
+Indlela yeJacaranda ePitoli
+Ujikelezo lwesixeko saseRhawutini
+Unxweme lwaseThekwini
+Ukuqhuba ebusuku eSoweto
+Indlela yonxweme eKapa
+Umzila wesafari eKruger
+Indlela yothuli eKaroo
+Indlela yeentaba eDrakensberg
+Indebe yeBiltong
+Indebe yeBoerewors
+Uhambo lwangeCawa
+Ixesha lokuxinana
+Imo yeteksi
+Kulula kwaye kuthe cwaka
+Iikharti ezikhawulezayo, iimbangi ezibukhali
+Ngesantya esipheleleyo, akukho nceba!
+Ibhakkie
+Isithuthuthu
+Iteksi
+=
+=
+Itrektara
+Isikuta
+=
+Amandla eBiltong
+IBiltong kathathu
+Umbona
+Umbona kathathu
+Ing'ang'ane
+Umngxuma
+=
+Ikhaka leProtea
+Imfene
+Ukucinywa kombane
+Ukubaleka kwehlosi
+Isantya
+Ukukhawulezisa
+Ubunzima
+Ukulawula
+Ngaphandle kwendlela
+UJIKELEZO
+HAMBA!
+UMBANE UCIMILE!
+KUGQITYIWE!
+=
+UJIKELEZO LOKUGQIBELA!
+START: nqumama
+Qhubeka
+Qala ugqatso kwakhona
+Phuma
+KUMISIWE
+Ukuqala okunjengerokethi! Lekker!
+Imile! Eish!
+INDLELA ENGALUNGANGA!
+Plontsi! Qubha, bru!
+Eina! Umngxuma!
+=
+Umbona!
+Iteksi! Lumka!
+Eish! Izilwanyana ziyawela!
+Imfene ibe into yakho!
+Imfene ifumene: %s
+Iyalayisha...
+A: khetha   B: buya
+Khetha umqhubi wakho
+Khetha umzila
+Elona xesha lihle
+Owona ujikelezo
+=
+Uvavanyo lwexesha
+Ugqatso olukhululekileyo
+Indlela yokudlala
+Iirekhodi
+Khetha indebe
+Gqatsa kwakhona
+Imenyu ephambili
+Umzila olandelayo
+IREKHODI ENTSHA!
+UVAVANYO LWEXESHA
+Ixesha
+Ugqatso %d kwezi-4
+Lekker! Uphumelele!
+Uqhubo oluhle!
+Kwiqonga!
+Qhubeka uzama, bru!
+Iindawo
+Intshatsheli! Indebe yegolide!
+Indebe yesilivere!
+Indebe yobhedu!
+Akukho ndebe ngeli xesha
+Amanqaku: %d
+Iindebe
+Awona maxesha
+Ngokuzingca ngoMzantsi Afrika
+Ujikelezo lwe-3. Yiba ngowokuqala!
+Iintlantsi eziluhlaza...
+Iintlantsi eziorenji!
+Iibhokisi zeLekker
+Izinto zoMzantsi Afrika
+Imingxuma!
+Izilwanyana ziyawela
+10 8 6 5 4 3 2 1 amanqaku
+irhasi
+ibhuleki
+jika
+A = irhasi, B = ibhuleki
+D-pad ekhohlo/ekunene ukujika
+Bamba u-R ujike ukuze utyibilike
+Yekela kwiintlantsi eziorenji = AMANDLA
+Qhuba kwiibhokisi ufumane izinto
+L okanye X ukusebenzisa. Bamba EZANTSI ujule ngasemva
+Ungasemva? Ufumana izinto ezingcono!
+Ukubaleka kwehlosi kukuqhubela
+Imingxuma, iindonga nezilwanyana zikucothisa
+Ukucinywa kombane = qhuba ebumnyameni!
+Iigqatso ezi-4 kwindebe. Awona manqaku maninzi ayaphumelela
+Aba-3 bokuqala = indebe. Lekker!
