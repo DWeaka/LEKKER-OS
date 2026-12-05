@@ -59,6 +59,12 @@
       Just the system, no games
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/DWeaka/LEKKER-OS/releases/latest/download/Add-My-Games.zip"><img src="docs/images/btn_tool.png" width="420" alt="Download Add My Games"></a><br>
+      Already installed? Get just the <b>Add My Games</b> helper (it's also inside both zips)
+    </td>
+  </tr>
 </table>
 
 ### 3️⃣ Copy it to your SD card
@@ -134,7 +140,22 @@
 
 ---
 
-## ➕ Add your own stuff
+## ➕ Add your own games: the easy way
+
+- 💳 Put the SD card in your PC (Windows)
+- 🖱️ Double-click **`Add My Games`** on the SD card
+- 📁 Pick the folder with **your** games (`.nds` `.gb` `.gbc` `.gba`)
+- ✨ It does the rest:
+  - DS games → `Home/DS Games`
+  - Game Boy games → `Home/GB Games`
+  - 🖼️ fetches **box art** for each game *(GameTDB + libretro)*
+  - 🎨 makes a **home-screen icon** for each Game Boy game
+  - ⏭️ skips games that are already on the card
+- 🔁 Run it again any time you get new games
+
+> Windows shows a security warning? → click **Run** / **More info → Run anyway**. It's a plain script you can [read here](os/tools/add-games.ps1).
+
+### ✋ Or by hand
 
 - 🎮 **DS games** → `Home/DS Games`
 - 👾 **Game Boy games** → `Home/GB Games`
@@ -151,6 +172,7 @@
 - **Can it break my DSi?** → LEKKER OS lives only on the SD card. Card out = normal DSi. *(Unlaunch: follow the guide carefully.)*
 - **Which consoles?** → Made for the **Nintendo DSi** and **DSi XL**
 - **Commercial games included?** → No. Use backups of games you own.
+- **Mac / Linux?** → Add My Games is Windows-only; copy games by hand (see above)
 - **Do I need step 1 again for updates?** → No. Just do steps 2–4.
 - **Something looks wrong?** → [Open an issue](https://github.com/DWeaka/LEKKER-OS/issues) with a photo 📷
 
@@ -169,6 +191,7 @@
 | `os/theme/LEKKER/` | The home screen theme |
 | `os/boot/` | Boot intro animation + wink sound |
 | `os/home/` | Home tile icons and covers |
+| `os/tools/` | *Add My Games* helper (Windows PowerShell) |
 | `os/twilight/` | Patch for TWiLight Menu++ v27.25.1 (intro, black fades, music playlist) |
 
 - Needs **devkitPro** (devkitARM + libnds) and **Python 3** with Pillow + numpy
